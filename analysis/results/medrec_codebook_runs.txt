@@ -1,0 +1,6 @@
+KNOWN codebook                medrec   | TEST bits/word 3.57  word-order gain +0.339  | true text: 4.06, gain +0.542 | words decoded right: 19%
+                              test sample: · · cum · · · · et · · · de · · ad · · et · · · · · et · · feniculum ·
+NONSENSE self-citation        medrec   | TEST bits/word 3.62  word-order gain -0.004
+                              test sample: et · et et et cum et et · · pone et et et aqua cum cum et et in et in cum cum et aqua et in
+VOYNICH B                     medrec   | TEST bits/word 3.97  word-order gain +0.030
+                              test sample: · · · · et et cum ad · · cum · · et et speciebus et · et et · · cum · · et · ·

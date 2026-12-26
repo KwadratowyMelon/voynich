@@ -1,0 +1,71 @@
+each text under its OWN ending-pair model (trained on its even blocks, scored on its odd blocks): the best any key can do
+  text                                 test bits    shuffled      gain   endings
+  Voynich B                                6.513       6.658     0.144   -dy -in -ey -ar -ol -al -hy -or -am -ky -ir -eo -ty -ly other
+  Voynich A                                6.949       7.005     0.056   -in -ol -or -hy -ey -dy -ar -al -ho -ky -s -am -ty -os other
+  latin                                    6.047       6.159     0.112   -um -is -us -nt -et -ue -re -es -em -os -am -se -in -it other
+  italian                                  4.969       5.083     0.115   -e -he -to -la -on -si -io -l -di -te -ra -ta -se -er other
+  german                                   6.007       6.101     0.094   -en -ch -er -nd -in -st -ie -es -ht -as -it -em -te -ir other
+  medrec                                   5.996       6.182     0.186   -um -et -is -am -ne -as -de -in -ur -us -er -ta -es -re other
+  generator, spelling classes              6.529       6.581     0.052   -dy -ey -in -ol -ar -hy -ky -or -am -al -ty -ir -ed -ly other
+  generator, hashed classes                6.539       6.564     0.025   -dy -ey -in -ar -ol -am -ky -or -al -hy -ty -ir -ed -ly other
+  generator, junction only                 6.609       6.641     0.032   -dy -ey -in -ar -ol -hy -ky -or -al -am -ty -ed -ir -ly other
+
+model latin: endings -um -is -us -nt -et -ue -re -es -em -os -am -se -in -it other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  latin itself (true key)                  6.047       6.159     0.112           -
+  Voynich B                                7.070       7.141     0.071           -         0.557           49%
+      key: -dy=other -in=-um -ey=-is -ar=-nt -ol=-et -al=-re -hy=-ue -or=-em -am=-os -ky=-se -ir=-am -eo=-in -ty=-es -ly=-it other=-us
+  Voynich A                                7.731       7.710    -0.022           -         0.782          -39%
+      key: -in=-um -ol=-is -or=-us -hy=-nt -ey=-et -dy=-ue -ar=-em -al=-am -ho=-re -ky=-se -s=-in -am=-es -ty=-os -os=-it other=other
+  latin relabeled (control)                6.047       6.159     0.112       15/15        -0.000          100%
+  italian                                  5.219       5.234     0.015           -         0.251           13%
+  german                                   6.139       6.182     0.043           -         0.132           46%
+  medrec                                   6.161       6.233     0.073           -         0.165           39%
+  generator, spelling classes              6.882       6.896     0.014           -         0.353           28%
+  generator, hashed classes                6.923       6.940     0.018           -         0.384           71%
+  generator, junction only                 6.982       6.997     0.015           -         0.373           46%
+
+model italian: endings -e -he -to -la -on -si -io -l -di -te -ra -ta -se -er other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  italian itself (true key)                4.969       5.083     0.115           -
+  Voynich B                                8.009       8.173     0.164           -         1.496          113%
+      key: -dy=other -in=-e -ey=-to -ar=-he -ol=-si -al=-on -hy=-io -or=-se -am=-l -ky=-di -ir=-ta -eo=-ra -ty=-er -ly=-te other=-la
+  Voynich A                                8.822       8.811    -0.011           -         1.873          -20%
+      key: -in=-e -ol=-to -or=-si -hy=-on -ey=-he -dy=-se -ar=-ta -al=-la -ho=-io -ky=-ra -s=-di -am=-er -ty=-l -os=-te other=other
+  latin                                    6.418       6.473     0.054           -         0.371           48%
+  italian relabeled (control)              4.969       5.083     0.115       15/15        -0.000          100%
+  german                                   6.490       6.540     0.050           -         0.483           54%
+  medrec                                   6.525       6.603     0.078           -         0.529           42%
+  generator, spelling classes              7.693       7.734     0.041           -         1.164           79%
+  generator, hashed classes                7.851       7.871     0.020           -         1.312           79%
+  generator, junction only                 7.849       7.866     0.016           -         1.240           51%
+
+model german: endings -en -ch -er -nd -in -st -ie -es -ht -as -it -em -te -ir other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  german itself (true key)                 6.007       6.101     0.094           -
+  Voynich B                                6.916       6.994     0.079           -         0.402           55%
+      key: -dy=other -in=-en -ey=-ch -ar=-nd -ol=-ie -al=-st -hy=-in -or=-ht -am=-as -ky=-es -ir=-te -eo=-it -ty=-ir -ly=-em other=-er
+  Voynich A                                7.636       7.623    -0.013           -         0.686          -23%
+      key: -in=-ch -ol=-en -or=-in -hy=-er -ey=-nd -dy=-ie -ar=-st -al=-ht -ho=-es -ky=-it -s=-as -am=-te -ty=-ir -os=-em other=other
+  latin                                    6.217       6.237     0.019           -         0.170           17%
+  italian                                  5.349       5.372     0.023           -         0.380           20%
+  german relabeled (control)               6.007       6.101     0.094       15/15        -0.000          100%
+  medrec                                   6.185       6.217     0.031           -         0.189           17%
+  generator, spelling classes              6.742       6.783     0.041           -         0.213           79%
+  generator, hashed classes                6.834       6.846     0.011           -         0.295           45%
+  generator, junction only                 6.894       6.917     0.023           -         0.285           71%
+
+model medrec: endings -um -et -is -am -ne -as -de -in -ur -us -er -ta -es -re other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  medrec itself (true key)                 5.996       6.182     0.186           -
+  Voynich B                                7.063       7.136     0.072           -         0.550           50%
+      key: -dy=other -in=-um -ey=-is -ar=-am -ol=-de -al=-ne -hy=-us -or=-as -am=-in -ky=-er -ir=-ur -eo=-re -ty=-ta -ly=-es other=-et
+  Voynich A                                7.722       7.735     0.013           -         0.773           23%
+      key: -in=-et -ol=-um -or=-is -hy=-am -ey=-as -dy=-ne -ar=-de -al=-us -ho=-er -ky=-in -s=-ur -am=-ta -ty=-re -os=-es other=other
+  latin                                    6.252       6.317     0.064           -         0.205           57%
+  italian                                  5.321       5.365     0.044           -         0.352           38%
+  german                                   6.181       6.218     0.037           -         0.174           39%
+  medrec relabeled (control)               5.996       6.182     0.186       15/15         0.000          100%
+  generator, spelling classes              6.826       6.855     0.028           -         0.297           54%
+  generator, hashed classes                6.952       6.973     0.021           -         0.413           82%
+  generator, junction only                 6.971       7.013     0.041           -         0.362          129%

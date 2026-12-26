@@ -1,0 +1,25 @@
+layer cipher: 0 of 23078 words do not split back into their letters' forms
+layer cipher: 0 of 23078 words do not split back into their letters' forms
+Voynich B: 2.60 layer runs units per word, 935 unit types; commonest: k 6770, y 5260, dy 4793, o 4037, qo 3677, t 3465, che 3107, ch 2351, ee 2230, e 2135, ol 1988, she 1596, aiin 1347, ar 1206, l 1097
+CONTROL Latin               Lat-1st layer runs        63 | train H 2.77 | TEST H 2.81  gain(word order) +1.823  gain(all order) +2.620  dict hits/1000ch  49.0 (x280.25 vs shuffled)
+                            test sample: inepariacclivitatecollisnascebaturadversushuicetcontrariuspassuscirciterccinfimusapertusabsuperiorepartesilvestrisutnonfacileintrorsusperspicipossetintraeassilv
+NONSENSE self-citation      Italian layer runs       346 | train H 3.54 | TEST H 3.67  gain(word order) -0.003  gain(all order) +1.192  dict hits/1000ch   1.4 (x3.38 vs shuffled)
+                            test sample: ltoanontialdiandoealtoltorlometentientocoltoroantiandiltirandontoantiantialtindontiraorntiandiltoleantirsaltandoaniantianerantoantiltialtialdiraltiandoaltoandoa
+VOYNICH B                   German  layer runs       289 | train H 3.27 | TEST H 3.35  gain(word order) +0.092  gain(all order) +1.339  dict hits/1000ch  11.2 (x7.26 vs shuffled)
+                            test sample: eutseeeneranneunneindenenueindeinheinenieindeintiuneithertesheinheinnunneinheinnneindeinminheiltunlheihuermisundeindendeindeinheunheinierehineinantuneueteentunu
+layer cipher: 0 of 23078 words do not split back into their letters' forms
+layer cipher: 0 of 23078 words do not split back into their letters' forms
+CONTROL Italian             Ita-70% layer runs        65 | train H 2.92 | TEST H 2.94  gain(word order) +1.593  gain(all order) +2.476  dict hits/1000ch  50.9 (x193.33 vs shuffled)
+                            test sample: atratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoinaltrocieloiloroscannichequestispirtichemo
+VOYNICH B                   Latin   layer runs       289 | train H 3.43 | TEST H 3.51  gain(word order) +0.051  gain(all order) +1.046  dict hits/1000ch   0.7 (x2.33 vs shuffled)
+                            test sample: utenuduiinciiutiiusituimiteriteriturioiruriteriertiusetusedatositurietiiuritesiiiurateriariterietiiterttesarataturiteaturituritutitosisisutrieracietiitiedeietit
+VOYNICH A                   Latin   layer runs       214 | train H 3.55 | TEST H 3.71  gain(word order) +0.001  gain(all order) +0.874  dict hits/1000ch   1.2 (x3.40 vs shuffled)
+                            test sample: stptceiantitubuuincitueitiatiaseisuteoririririaslisisintematissirmatitiseninerersantineinuriritisitesiareisuatitatisioeticateassiiseaiseoatiseresesfitesitesetet
+layer cipher: 0 of 23078 words do not split back into their letters' forms
+layer cipher: 0 of 23078 words do not split back into their letters' forms
+NONSENSE self-citation      Latin   layer runs       346 | train H 3.43 | TEST H 3.56  gain(word order) -0.005  gain(all order) +1.078  dict hits/1000ch   1.0 (x4.43 vs shuffled)
+                            test sample: uritenerituriteriaturiurinumcarneriaerisiuriasteriteriurinterieriteriteriturierierintineriteriuriumterinutumteriteiteritesnteriteriurituriturinturiterituriterit
+VOYNICH B                   Italian layer runs       289 | train H 3.59 | TEST H 3.65  gain(word order) +0.054  gain(all order) +1.259  dict hits/1000ch   2.9 (x9.56 vs shuffled)
+                            test sample: asanapaiardeiaseialecailesorecoretareairarecoreersealataeapitoletareeseiaretoleaiurecoreamitoraeseatortsonamisecamecoecarecaretasetolilaeatmeoredeaseasaepoiasis
+VOYNICH A                   Italian layer runs       214 | train H 3.66 | TEST H 3.78  gain(word order) +0.063  gain(all order) +1.000  dict hits/1000ch   1.4 (x2.11 vs shuffled)
+                            test sample: oamaestreanarerrneinarltandatroltopalconotonendoanenotealiiatoiteodanatoliteveseemeanelteeetenatonasetrestorianazanencsatieasieinnosinospratosesosoinasonasesala

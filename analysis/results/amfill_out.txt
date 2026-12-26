@@ -1,0 +1,10 @@
+Voynich B: 2322 full lines, 87 paragraph-last lines (4+ words)
+  last word -am    share of full lines  15.6%  of paragraph-last lines   8.0% | full lines: rest of line +2.58 glyphs vs page mean, last word 4.56 glyphs
+  last word -y     share of full lines  41.6%  of paragraph-last lines  58.6% | full lines: rest of line -0.57 glyphs vs page mean, last word 4.92 glyphs
+  last word other  share of full lines  42.8%  of paragraph-last lines  33.3% | full lines: rest of line -0.38 glyphs vs page mean, last word 4.56 glyphs
+Voynich A: 1339 full lines, 86 paragraph-last lines (4+ words)
+  last word -am    share of full lines   7.2%  of paragraph-last lines   8.1% | full lines: rest of line +1.36 glyphs vs page mean, last word 4.33 glyphs
+  last word -y     share of full lines  33.8%  of paragraph-last lines  38.4% | full lines: rest of line -0.78 glyphs vs page mean, last word 4.71 glyphs
+  last word other  share of full lines  59.0%  of paragraph-last lines  53.5% | full lines: rest of line +0.28 glyphs vs page mean, last word 4.66 glyphs
+Digby 94: 265 lines of 4+ words, 37 end in a lone x (14.0%)
+  lines with x: width without the x -1.05 letters vs the other lines' mean (49.8); lines without x: +0.00

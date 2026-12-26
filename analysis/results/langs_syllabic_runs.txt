@@ -1,0 +1,27 @@
+czech    syllables/word 1.99, syllable types 3599
+KNOWN syllabary                     czech    units/word 2.00 types  1538 | TEST decoded words: real words 53%  word-order gain +0.144 bits/word | true text: real 83%, gain +0.565 | syllables right 57%, words right 27%
+                                    test sample: ze o*nosti mnoho se a potova ale uce ne vsechno a obje *lani *ni a pokuny a*a velmi nepane avanene a *ne*nane ** toje o*nosti nejsem a ** se a*ka
+VOYNICH B [pre+suf]                 czech    units/word 1.96 types  1470 | TEST decoded words: real words 42%  word-order gain +0.009 bits/word
+                                    test sample: odna medy byly *ti se ale ani reni resi diti asi *le rani neni poni kona v *ni neni ale * *te ani mana tana byna aka predsi poni kona
+catalan  syllables/word 1.55, syllable types 1296
+VOYNICH B [chunks]                  catalan  units/word 2.10 types  1640 | TEST decoded words: real words 29%  word-order gain +0.023 bits/word
+                                    test sample: hi * era *y n era quela yrela ytela acay esla noras hi amala aquila no y * amala que * * quela ab acava l ende amela aquila s
+occitan  syllables/word 1.62, syllable types 1966
+NONSENSE self-citation [chunks]     occitan  units/word 1.97 types  1733 | TEST decoded words: real words 29%  word-order gain +0.003 bits/word
+                                    test sample: queli arono quede aquede acoli ali aqueli queli equeso * aquede laqueli eli queli lali dire aquede acode quede ali acoli queli aquede aquede aquede coli quede ali eli lade
+NONSENSE self-citation [chunks]     czech    units/word 1.97 types  1733 | TEST decoded words: real words 30%  word-order gain +0.000 bits/word
+                                    test sample: leni abyla lena alena aleni ani aleni leni sebyla * zalena seleni neni leni seni jeho alena alena lena ani aleni leni alena alena alena leni lena ani seni nena
+KNOWN syllabary                     catalan  units/word 1.55 types   819 | TEST decoded words: real words 69%  word-order gain +0.211 bits/word | true text: real 87%, gain +1.285 | syllables right 32%, words right 19%
+                                    test sample: *la que d aquell que es y de * poble d do li que hi ha que y *sae dey alli d pasa ada de y aixis * mes *re
+VOYNICH B [pre+suf]                 catalan  units/word 1.96 types  1470 | TEST decoded words: real words 41%  word-order gain +0.043 bits/word
+                                    test sample: della uvia ague *la n caren loque perque perla tola lola *ren deque aque aque mala l *que aque casa * *re yque pala hala ala yga mesla aque ula
+VOYNICH B [chunks]                  occitan  units/word 2.10 types  1640 | TEST decoded words: real words 21%  word-order gain -0.002 bits/word
+                                    test sample: ie * lougo *de do louno aque deaque dereque eride esque svo d emeque eloque s de * emeque l * * aque sis erise dou ala ebarque eloque dins
+VOYNICH B [chunks]                  czech    units/word 2.10 types  1640 | TEST decoded words: real words 30%  word-order gain -0.008 bits/word
+                                    test sample: jsem * toho *li te jemu zeti liciti lirati aceli zati mnenou tres abyti abyti mne li * abyti se * * neti min acena do vase aviti abyti byl
+NONSENSE self-citation [chunks]     catalan  units/word 1.97 types  1733 | TEST decoded words: real words 31%  word-order gain +0.004 bits/word
+                                    test sample: may anavan nala apala acay ay amay may quenaras * unala quenay loy may quey era anala acala mala ay acay nay anala anala amala cay nala ay quey sala
+KNOWN syllabary                     occitan  units/word 1.62 types  1333 | TEST decoded words: real words 58%  word-order gain +0.218 bits/word | true text: real 75%, gain +0.838 | syllables right 36%, words right 22%
+                                    test sample: * de rire d reslilo la *no bouli*lo laque lou beu e que que acadure doureno * de reco fari*no de l de *que eroto de elirouto la que d
+VOYNICH B [pre+suf]                 occitan  units/word 1.96 types  1470 | TEST decoded words: real words 31%  word-order gain -0.016 bits/word
+                                    test sample: arde ane ago *re un elo ela vala vato sire eto *lo enla ala ala ade l *la ala coume * *so dela arde bade ade dequeu vouto ala ade

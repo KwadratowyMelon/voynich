@@ -1,0 +1,34 @@
+KNOWN Italian Naibbe-style  true key: 2 of 101 unit types (4% of unit tokens) are not in the cipher's tables
+KNOWN Italian Naibbe-style  true key: train bits/char 3.188
+KNOWN Italian Naibbe-style  f 0.10 rep 0: start: letters right   86% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.10 rep 1: start: letters right   89% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.10 rep 2: start: letters right   89% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.25 rep 0: start: letters right   85% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.25 rep 1: start: letters right   78% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.25 rep 2: start: letters right   75% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.50 rep 0: start: letters right   55% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.50 rep 1: start: letters right   57% | local search: train 3.171, right   97% | cool anneal: train 3.171, right   97%
+KNOWN Italian Naibbe-style  f 0.50 rep 2: start: letters right   56% | local search: train 3.171, right   97% | cool anneal: train 3.415, right   15%
+KNOWN Italian Naibbe-style  f 0.75 rep 0: start: letters right   19% | local search: train 3.383, right    3% | cool anneal: train 3.386, right   21%
+KNOWN Italian Naibbe-style  f 0.75 rep 1: start: letters right   30% | local search: train 3.368, right   22% | cool anneal: train 3.396, right    3%
+KNOWN Italian Naibbe-style  f 0.75 rep 2: start: letters right   25% | local search: train 3.171, right   97% | cool anneal: train 3.398, right    8%
+KNOWN Italian Naibbe-style  f 1.00 rep 0: start: letters right    4% | local search: train 3.407, right   24% | cool anneal: train 3.406, right   23%
+KNOWN Italian Naibbe-style  f 1.00 rep 1: start: letters right    5% | local search: train 3.379, right   20% | cool anneal: train 3.417, right    7%
+KNOWN Italian Naibbe-style  f 1.00 rep 2: start: letters right    8% | local search: train 3.399, right   22% | cool anneal: train 3.171, right   97%
+KNOWN Latin Naibbe-style    true key: 3 of 102 unit types (4% of unit tokens) are not in the cipher's tables
+KNOWN Latin Naibbe-style    true key: train bits/char 3.077
+KNOWN Latin Naibbe-style    f 0.10 rep 0: start: letters right   89% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.10 rep 1: start: letters right   94% | local search: train 3.052, right   94% | cool anneal: train 3.075, right  100%
+KNOWN Latin Naibbe-style    f 0.10 rep 2: start: letters right   91% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.25 rep 0: start: letters right   67% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.25 rep 1: start: letters right   78% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.25 rep 2: start: letters right   79% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.50 rep 0: start: letters right   60% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.50 rep 1: start: letters right   47% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.50 rep 2: start: letters right   47% | local search: train 3.052, right   94% | cool anneal: train 3.052, right   94%
+KNOWN Latin Naibbe-style    f 0.75 rep 0: start: letters right   26% | local search: train 3.052, right   94% | cool anneal: train 3.318, right   12%
+KNOWN Latin Naibbe-style    f 0.75 rep 1: start: letters right   27% | local search: train 3.052, right   94% | cool anneal: train 3.382, right    1%
+KNOWN Latin Naibbe-style    f 0.75 rep 2: start: letters right   28% | local search: train 3.365, right   25% | cool anneal: train 3.353, right   16%
+KNOWN Latin Naibbe-style    f 1.00 rep 0: start: letters right    7% | local search: train 3.309, right   10% | cool anneal: train 3.364, right   16%
+KNOWN Latin Naibbe-style    f 1.00 rep 1: start: letters right    1% | local search: train 3.301, right   12% | cool anneal: train 3.075, right  100%
+KNOWN Latin Naibbe-style    f 1.00 rep 2: start: letters right    1% | local search: train 3.423, right   29% | cool anneal: train 3.380, right    1%

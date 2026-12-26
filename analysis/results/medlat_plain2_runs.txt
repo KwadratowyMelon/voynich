@@ -1,0 +1,9 @@
+medlat plain R32 s0         medlat  prefix+suffix     48 | train H 2.99 | TEST H 3.02  gain(word order) +1.665  gain(all order) +2.352  dict hits/1000ch  34.1 (x129.83 vs shuffled)
+                            test sample: flantutcutisacarnefiatseparatiospolaanseristibiisimponendopostreplentundioueinteriustalicondimentoaccipiuntisopumetpetrosillumetsaluiamaliquantulumperbullitaetm
+                            true plaintext under the same model: train H 3.06  (found key's TEST gain +1.665)
+medlat plain R32 s1         medlat  prefix+suffix     48 | train H 2.99 | TEST H 3.02  gain(word order) +1.667  gain(all order) +2.334  dict hits/1000ch  34.1 (x155.80 vs shuffled)
+                            test sample: flantutcutisacarnefiatseparatiospolaanseristibiisimponendopostreplentundioueinteriustalicondimentoaccipiuntisopumetpetrosillumetsaluiamaliquantulumperbullitaetm
+                            true plaintext under the same model: train H 3.06  (found key's TEST gain +1.667)
+medlat plain R32 s2         medlat  prefix+suffix     48 | train H 2.99 | TEST H 3.02  gain(word order) +1.637  gain(all order) +2.330  dict hits/1000ch  34.1 (x259.67 vs shuffled)
+                            test sample: flantutcutisacarnefiatseparatiospolaanseristibiisimponendopostreplentundioueinteriustalicondimentoaccipiuntisopumetpetrosillumetsaluiamaliquantulumperbullitaetm
+                            true plaintext under the same model: train H 3.06  (found key's TEST gain +1.637)

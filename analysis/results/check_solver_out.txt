@@ -1,0 +1,6 @@
+CONTROL Latin homophonic   RUST full (60000x8):   16.6s  objective     -64903.7  TEST H 2.80 gain(word) +1.955  acclivitatecollisnascebaturadversushuicetcontrariuspassuscir
+                           PY   1 restart        :   23.1s  objective     -79184.0  -> Python full ~3 min, speed-up ~11x
+CONTROL Latin glyph-subst  RUST full (60000x8):   38.1s  objective     -87677.0  TEST H 2.76 gain(word) +1.232  opinquabatconsuetudinesuacaesarvilegionesexpeditasducebatpos
+                           PY   1 restart        :   28.0s  objective     -87677.0  -> Python full ~4 min, speed-up ~6x
+VOYNICH B                  RUST full (60000x8):   29.5s  objective     -72939.6  TEST H 3.28 gain(word) +0.014  itebaltculisososatislasesesatiisesumcisatatatinosesetisesisn
+                           PY   1 restart        :   63.5s  objective     -73513.7  -> Python full ~8 min, speed-up ~17x

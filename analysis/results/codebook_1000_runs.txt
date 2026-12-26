@@ -1,0 +1,20 @@
+KNOWN Italian codebook        Ita-70%  | TEST bits/word 5.00  word-order gain +0.450  | true text: 6.12, gain +1.150 | words decoded right: 19%
+                              test sample: · e la la che · · · per che · de la dal · non e · e poi che non si fu si che che come
+NONSENSE self-citation        Italian  | TEST bits/word 5.06  word-order gain +0.008
+                              test sample: di io che che si e e di · · che ch e di piu la e e e l che di e e che io che l
+VOYNICH B                     Italian  | TEST bits/word 5.37  word-order gain +0.080
+                              test sample: a · se · si mi l e · · ch · disse e a si che · e si · · l de ma e fu mia
+VOYNICH A                     Italian  | TEST bits/word 5.05  word-order gain -0.003
+                              test sample: · · l che si mia io · per · io che · ha · · che la per · si · l · e che · si
+KNOWN Italian homophonic book Ita-70%  | TEST bits/word 4.92  word-order gain +0.448  | true text: 6.12, gain +1.139 | words decoded right: 31%
+                              test sample: · e l un che · · · quel che · de l duca · non e · e per che tanto si m e che che fece
+NONSENSE grille               Italian  | TEST bits/word 3.68  word-order gain -0.003
+                              test sample: · · e · · le e · ne · · al · · la che non · · · · e · e · e e che
+VOYNICH B                     German   | TEST bits/word 6.05  word-order gain +0.040
+                              test sample: mann · wohl · das faust der das · · der · nach und die das und · und das · · der an sein die her steigt
+KNOWN Latin codebook          Lat-1st  | TEST bits/word 5.16  word-order gain +0.229  | true text: 6.08, gain +0.582 | words decoded right: 4%
+                              test sample: ad ab in rebus cum suis · et · · eorum in se · et · galliam qui et in atque et ad bellovacos et partem ad ·
+VOYNICH B                     Latin    | TEST bits/word 6.20  word-order gain +0.072
+                              test sample: quibus · se · atque ab ad atque · · de · tanta se qui esse qui · se et · · in solum militum quod hoc ubi
+VOYNICH A                     Latin    | TEST bits/word 5.89  word-order gain +0.007
+                              test sample: · · et ad eum tamen et · id · et cum · reverti · · se auxilium ab · et · et · in ad · ad

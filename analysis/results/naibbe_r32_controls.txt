@@ -1,0 +1,12 @@
+KNOWN Italian Naibbe-style  Ita-70%  R32 seed 1000 unit types   101 one-letter words 34% | train bits/char 3.37 | TEST bits/char 3.41  word-order gain +0.180  dict hits/1000ch   2.8 (x6.00)
+                            test sample: sepodaralierrondidelarolavieresicolisisedutantalarrandicotarnfardintacaridieviseecortarodetodiemarmoetesitanduedilonforeefonticoliconcolamolavisiecote
+KNOWN Latin Naibbe-style    Lat-1st  R32 seed 1000 unit types   102 one-letter words 35% | train bits/char 3.39 | TEST bits/char 3.44  word-order gain +0.395  dict hits/1000ch   3.8 (x24.00)
+                            test sample: arcaserarederegeriateslonsabsumtosequioresadecorentaderumenesontuesetenptisominicientciagebiestesfontinipiteracerercitatecororenascerosentadertenenuie
+KNOWN Italian Naibbe-style  Ita-70%  R32 seed 2000 unit types   101 one-letter words 34% | train bits/char 3.38 | TEST bits/char 3.41  word-order gain +0.163  dict hits/1000ch   2.6 (x5.67)
+                            test sample: sepodaralierrondiselarolaviemesicolisisedutanlalarrandecotarnfardintacaridieviseecortarodetodiemarmoelesilansuedironforeefonticoriconcolamolavisiecotu
+KNOWN Latin Naibbe-style    Lat-1st  R32 seed 2000 unit types   102 one-letter words 35% | train bits/char 3.38 | TEST bits/char 3.44  word-order gain +0.413  dict hits/1000ch   4.0 (x15.40)
+                            test sample: escaseserederegeraateslonsabsumtosequioriradecosentaderumenesontteretenptitominicientciegebiestesfontinipiteracerercitatecorosenascerosintadertenemuie
+KNOWN Italian Naibbe-style  Ita-70%  R32 seed 3000 unit types   101 one-letter words 34% | train bits/char 3.39 | TEST bits/char 3.42  word-order gain +0.174  dict hits/1000ch   2.5 (x4.90)
+                            test sample: setodaralierrondideparolavierisicolisisedutanlalarrandecotarnfardintacaridieviseacortarodelodiemanmoelisilanduedironfoneefonticoriconcolamolevisiecotu
+KNOWN Latin Naibbe-style    Lat-1st  R32 seed 3000 unit types   102 one-letter words 35% | train bits/char 3.29 | TEST bits/char 3.31  word-order gain +0.252  dict hits/1000ch   5.6 (x35.33)
+                            test sample: osterusosaremereriarintustepterteneriiusenorerusisterumeceranisttunumanttiteceritionttiorepiententunteritituserimustemederemusarertuminenterintanabiii

@@ -1,0 +1,37 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+KNOWN Italian syllabary             Ita-70%  units/word 1.69 types  1066 | TEST decoded words: real words 64%  word-order gain +0.153 bits/word | true text: real 90%, gain +0.871 | syllables right 26%, words right 12%
+                                    test sample: *romorta e l altre e to* rimina seno per e to* le l erame dicementa e e dilasi e ne e i di vele dere e come lana a e
+KNOWN Italian homophonic syllabary  Ita-70%  units/word 1.69 types  1146 | TEST decoded words: real words 68%  word-order gain +0.208 bits/word | true text: real 90%, gain +0.886 | syllables right 65%, words right 41%
+                                    test sample: *resenta e e altro l to* ridice sano per che ti* de e anime argomenta e e simile a la che i si vede paro l come dice par l
+VOYNICH B [chunks]                  Latin    units/word 2.10 types  1640 | TEST decoded words: real words 21%  word-order gain -0.001 bits/word
+                                    test sample: res * rodem *re ri eorum neque retuque recoque invere aque exnis sent indique inseque ex re * indique se * * neque quid invere cum peet inmaque inseque non
+VOYNICH B [chunks]                  Italian  units/word 2.10 types  1640 | TEST decoded words: real words 34%  word-order gain -0.010 bits/word
+                                    test sample: or * veso *si me viro dito simato simoto elesi into dati com erato elito da si * erato che * * lato ond eledi io coche ecerto elito piu
+VOYNICH B [chunks]                  German   units/word 2.10 types  1640 | TEST decoded words: real words 31%  word-order gain +0.003 bits/word
+                                    test sample: mich * einer *der so einem geben derbeben dermeben ichmitder dasben dochser von ichleben undleben doch der * ichleben nicht * * geben mut undmitden du wiedie undwerben undleben mein
+VOYNICH A [chunks]                  Latin    units/word 1.91 types  1108 | TEST decoded words: real words 23%  word-order gain +0.008 bits/word
+                                    test sample: decis * re in mi nare neti pati nita referre neti que innere dinein miterrum * nerum qui vere * sere di*re sire * et ex * quibus quita conpere
+VOYNICH A [chunks]                  Italian  units/word 1.91 types  1108 | TEST decoded words: real words 36%  word-order gain -0.014 bits/word
+                                    test sample: rice * di e mi alto coche sanche lore torato coche si ecoto lacoe mirate * cote alt mato * into la*to ato * che non * altro altre tulato
+VOYNICH B [pre+suf]                 Latin    units/word 1.96 types  1470 | TEST decoded words: real words 29%  word-order gain +0.014 bits/word
+                                    test sample: uti detem itus *ta ad omnem seque temque tembus quata sebus *nem mique neque eque poti et *que neque ani * *tes atque perti perti iti atrant libus eque ceti
+VOYNICH B [pre+suf]                 Italian  units/word 1.96 types  1470 | TEST decoded words: real words 45%  word-order gain -0.004 bits/word
+                                    test sample: mento tanva alne *ta l perda esi quasi quase torta ese *da quessi disi asi rito non *si disi perche * *so cosi bito mato alto cora disse asi quanto
+KNOWN Latin syllabary               Lat-1st  units/word 2.37 types   822 | TEST decoded words: real words 52%  word-order gain +0.172 bits/word | true text: real 71%, gain +0.386 | syllables right 81%, words right 45%
+                                    test sample: in nostros equites fecerunt et facile helsis in proturbatis *redibili celeritate ad flumen decucererunt et *ne uno tempore et ad haeduo et in flumine et * in manibus nostris hostes
+NONSENSE self-citation [chunks]     Italian  units/word 2.00 types  1788 | TEST decoded words: real words 27%  word-order gain -0.001 bits/word
+                                    test sample: ecoche mio erato canche aperche erache * * erache erato erato l * erato erache rala dil mio erache erato ecoche lache eto erache alche eral perche erato ecome erache
+NONSENSE grille [chunks]            Italian  units/word 2.50 types   313 | TEST decoded words: real words 16%  word-order gain -0.001 bits/word
+                                    test sample: cosano eche aradi coce sidite dimesi ena pamensi colache vire erache quessi erali suche lola dilato amo eche dilate sito vi erane vidiche nontasi enanon ari ose arato chemoto edice
+NONSENSE self-citation [pre+suf]    Italian  units/word 1.98 types  1457 | TEST decoded words: real words 35%  word-order gain +0.003 bits/word
+                                    test sample: ete costo ela ete ciote mara *ra *do era mala ela inte *do ele lra dili perno costo mara mala lte inte cosi lra era prono vete ela *do era
+NONSENSE self-citation [chunks]     Latin    units/word 2.00 types  1788 | TEST decoded words: real words 12%  word-order gain +0.000 bits/word
+                                    test sample: contire sent intere dare eire concere * * intere concere contere est * consire incere tese deet sent concere concere incire sere inre incere more consiet ire contere contitiam intere
+NONSENSE self-citation [chunks]     German   units/word 2.00 types  1788 | TEST decoded words: real words 16%  word-order gain +0.003 bits/word
+                                    test sample: gereund am diewieder ound inunund gegenund * * diewieund gegender gewieder wenn * gesender diegenund wieich eindas am gegenund gegender diealund ichund dieder diegenund anund gesendas unund gewieder gereler diewieund
+NONSENSE grille [chunks]            Latin    units/word 2.50 types   313 | TEST decoded words: real words 6%  word-order gain -0.001 bits/word
+                                    test sample: arabus sere contene anis retique nelare etve prolore asire perbus indire rore intere utre peli nesitis convi sere nesique reque per sedites pertire exnire inveex conqui adri condique revique intinis
+NONSENSE self-citation [pre+suf]    Latin    units/word 1.98 types  1457 | TEST decoded words: real words 15%  word-order gain +0.005 bits/word
+                                    test sample: neque cuti nere ceque poque dire *re *tum nere dire nere belque *tum nerent pere arunt turum cuti dire dire peque mique inse pere cere erum adque nere *tum nere

@@ -1,0 +1,50 @@
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+CONTROL Latin 2-letter ciph Lat-1st prefix+suffix     43 | train H 2.80 | TEST H 2.82  gain(word order) +1.930  gain(all order) +2.639  dict hits/1000ch  49.1 (x224.00 vs shuffled)
+                            test sample: acclivitatecollisnascebaturadversushuicetcontrariuspassuscirciterccinfimusapertusabsuperiorepartesilvestrisutnonfacileintrorsusperspicipossetintraeassilvashoste
+VOYNICH B                   Italian glyph             31 | train H 3.47 | TEST H 3.48  gain(word order) +0.137  gain(all order) +1.471  dict hits/1000ch   2.8 (x8.18 vs shuffled)
+                            test sample: nticarmecarocarntilolaprdicoonticoontcomenodcolarapprtisicomesicoelicolaroilicomesicoerapiianolticontcarenarcartienestcoelicoecarticoolicoestcoaouiecomesicociol
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+CONTROL Italian 2-letter    Ita-70% prefix+suffix     44 | train H 2.96 | TEST H 2.96  gain(word order) +1.641  gain(all order) +2.489  dict hits/1000ch  49.6 (x125.89 vs shuffled)
+                            test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoinaltrocieloiloroscannichequestispirtiche
+VOYNICH B                   Italian prefix+suffix    543 | train H 3.34 | TEST H 3.46  gain(word order) +0.010  gain(all order) +1.498  dict hits/1000ch   0.6 (x1.56 vs shuffled)
+                            test sample: laecaentusisisiresiusirinicarlirilaadinanacatisinicadimidiericeninelalapomesoidetarititidivedatacalesicadirelanecadisemasicadecotecaenisesiaaodelentuarepegesesi
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+CONTROL Italian homophonic  Ita-70% prefix+suffix    182 | train H 3.24 | TEST H 3.27  gain(word order) +0.063  gain(all order) +1.703  dict hits/1000ch   0.3 (x1.00 vs shuffled)
+                            test sample: renoralocorelatenolapesunomeseterelaraditonesitusemacecomavamosonesetemaneleronetetuseratocovanemenomomirevasinenevagineditorateseridiraconecetusesecomodiromola
+VOYNICH B                   Italian word             930 | train H 3.84 | TEST H 4.67  gain(word order) +0.106  gain(all order) +0.146  dict hits/1000ch   0.3 (x2.00 vs shuffled)
+                            test sample: csmaonainicensataemgioasuncsileiioooueloeasaeeecaealsocglmiacoaiemeenolmietiioviincoealnaitnntsieasimiserldeetvnaoeesasoeeiteiliiaeveceaelaieidteiireaanaleneaea
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+NONSENSE self-citation      Latin   glyph             28 | train H 3.48 | TEST H 3.48  gain(word order) -0.004  gain(all order) +1.208  dict hits/1000ch   1.9 (x14.14 vs shuffled)
+                            test sample: teracituneritalaslateriatummoiateresseriateritateritaerierateressteritaeriariesciencitunteriateritaeraesaetaerialiaterienlateritateruserialaterierateressslaesri
+VOYNICH B                   German  glyph             31 | train H 3.41 | TEST H 3.42  gain(word order) +0.028  gain(all order) +1.275  dict hits/1000ch   9.0 (x7.38 vs shuffled)
+                            test sample: bensehdesehtserbenitgechansttbensttbestdebtastgeheccheninstdeinsteinstgehtninstdeinstehecfnertgenstbesehebehsehenerewesteinstesehensttinsteiestktunestdeinstsntg
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+NONSENSE self-citation      Latin   prefix+suffix    778 | train H 3.23 | TEST H 3.50  gain(word order) +0.016  gain(all order) +1.173  dict hits/1000ch   1.5 (x6.40 vs shuffled)
+                            test sample: ricoserinineeusenerecilurenetecaconenenititanererarirefuserisiunisenerineserevepatariuneselureseufunereneresesereseduneranemiturideriramoremetaturiseseberereure
+VOYNICH B                   German  prefix+suffix    543 | train H 3.43 | TEST H 3.58  gain(word order) +0.001  gain(all order) +1.077  dict hits/1000ch   6.6 (x4.83 vs shuffled)
+                            test sample: ertehtgegenunuieteiganenenerdsnenditenorarerebeienereneneiienessiehdisterenarbeieneheneneneleteieneienerenusdisterenateneneretesesehsenesenttreseigeltesetassteh
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+NONSENSE self-citation      Latin   word            1317 | train H 3.64 | TEST H 4.63  gain(word order) +0.044  gain(all order) -0.002  dict hits/1000ch   0.4 (x0.80 vs shuffled)
+                            test sample: sieeustsouidciutnoiiensseduuntssainusaeiiieueeeiittineoieimesseeereoaseusseusssaseesreosanaouesusteteenitissuusnstueetimecetieteooininissseuscsineiuseessecsssnm
+VOYNICH B                   German  word             930 | train H 3.67 | TEST H 4.53  gain(word order) +0.073  gain(all order) +0.072  dict hits/1000ch   2.2 (x1.11 vs shuffled)
+                            test sample: nertesedneseniegdeprehetensieaeaieedoteeeeiweenuietmeeraererdheeerttrsaransiaieihnnoeemmeithngseeeieinissnnehewnnhrhmesneseeeereeetweitenaartinsteisennnetsseeen
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+NONSENSE grille             Latin   prefix+suffix   1355 | train H 3.34 | TEST H 3.84  gain(word order) +0.009  gain(all order) +0.793  dict hits/1000ch   0.4 (x1.33 vs shuffled)
+                            test sample: eteteeiituhesecitanerirteeraraecuitontanaesieiridumarineetoureitietalissioassaesniecasnnininatitaarraatacitaiisateniririeemiidiedinnsuestipecietipememirantitait
+VOYNICH A                   Latin   glyph             32 | train H 3.42 | TEST H 3.42  gain(word order) +0.081  gain(all order) +1.205  dict hits/1000ch   1.4 (x4.83 vs shuffled)
+                            test sample: rtsatatisenenrtuatisvisimariatisesetattenretaeretistetaticacecatatrtiadarertetatintenteruetiostimsetuateretacereatentiosbeintistuaretaereistetateratendentenerin
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+VOYNICH B                   Latin   glyph             31 | train H 3.45 | TEST H 3.45  gain(word order) +0.068  gain(all order) +1.348  dict hits/1000ch   0.8 (x5.86 vs shuffled)
+                            test sample: scitustetusatumsciratuosditaascitaasctatesadtatusuoosciritateritaeritatusairitateritaesuopiunatcitasctusesustuscienesctaeritaetuscitaaritaerctapalietateritatiat
+VOYNICH A                   Latin   prefix+suffix    371 | train H 3.33 | TEST H 3.59  gain(word order) +0.035  gain(all order) +1.085  dict hits/1000ch   1.0 (x11.00 vs shuffled)
+                            test sample: ietussdutaratusetatatonueatensiitieniereresereriuseitereteratupedeisitenusteseurutetinitutuatarenumeretumerueesenotesiteneteteretiseteresiratenisdurateitureteme
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+VOYNICH B                   Latin   prefix+suffix    543 | train H 3.21 | TEST H 3.31  gain(word order) +0.020  gain(all order) +1.363  dict hits/1000ch   3.0 (x11.00 vs shuffled)
+                            test sample: ittavtculisusunotinlasesesatiasesumcisatatatiponesetisesinsesaninetumocerenarpiserenesesisacicumoresisatisotumatatisaterisatitaritevnesinosccrinescumcetetunitin
+VOYNICH A                   Italian glyph             32 | train H 3.46 | TEST H 3.47  gain(word order) +0.047  gain(all order) +1.403  dict hits/1000ch   2.1 (x6.43 vs shuffled)
+                            test sample: ltnataconererstiatonfononasiatonenetacterlecaelecontecacovavevasaclsiamalestecacorcerteliecoinconnetiatelecaseseasercoinpeorcontiasecaeseonsesatelatermerserelor
+text                        LM      units          types | bits/char under the LM (lower = more language-like); gains = how much worse the SAME key scores once order is shuffled
+VOYNICH B                   Latin   word             930 | train H 3.73 | TEST H 4.55  gain(word order) +0.072  gain(all order) +0.079  dict hits/1000ch   0.1 (x0.67 vs shuffled)
+                            test sample: nramimiceaueeeiuasetatiieenetesunaaerabisieeseitisarauaebatsoiiaiaaaileauieiursiussqeornatcnemmeieetntecauteeuuiuittrautestdsetttauuntaiiecmaiciatuteueraisdsneu
+VOYNICH A                   Italian prefix+suffix    371 | train H 3.37 | TEST H 3.56  gain(word order) -0.005  gain(all order) +1.353  dict hits/1000ch   1.2 (x4.33 vs shuffled)
+                            test sample: eadinevesavadirosadideroeasepmeeceomeelalotolalaeteecolamalasenevaetesomoecoraelososemetodiisolomenoloponoloeonodesonesomosesolacirosolonelacorinvolaceimelasene

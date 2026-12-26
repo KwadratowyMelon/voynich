@@ -1,0 +1,13 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN t1fit_grammar [chunks]          Latin    units/word 2.12 types   810 | TEST decoded words: real words 23%  word-order gain -0.003 bits/word
+                                    test sample: atque interri ad interbus seque interra pore intere aubi inteque se eret item incere inlique tur * que a idem quetere interbus inteque ex sesique se eret rumri * intere
+GEN t1fit_grammar [pre+suf]         Latin    units/word 1.98 types   622 | TEST decoded words: real words 15%  word-order gain +0.003 bits/word
+                                    test sample: atre nerum eabus neta mise inra vere inre lira nere aqui gatum ati mare inrent nibus *re ab coti etiam nare neta nere *tes mire aqui gatum posti caere inre
+GEN t1fit_grammar [chunks]          Italian  units/word 2.12 types   810 | TEST decoded words: real words 39%  word-order gain +0.005 bits/word
+                                    test sample: alto erate nel erase sito erado porta edita dentro edito l coso pero evolta eletto un * to tu loro todita erase edito ha sinato l coso nore * edita
+GEN t1fit_grammar [pre+suf]         Italian  units/word 1.98 types   622 | TEST decoded words: real words 43%  word-order gain -0.003 bits/word
+                                    test sample: ela dite morta diti rito eso perche eche volso dila come cenda cose nonche ele vista *che un vise cosi mache diti dila *ne rila come cenda esse tuche eche
+GEN t1fit_grammar [chunks]          German   units/word 2.12 types   810 | TEST decoded words: real words 24%  word-order gain +0.000 bits/word
+                                    test sample: istder dieichten la dieichso wieder geichchen marund gebenund keinen diebender in anter deine dieseund gerender wo * der als einem derbenund dieichso diebender hast wietoder in anter tegen * gebenund

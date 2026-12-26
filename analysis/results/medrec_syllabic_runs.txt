@@ -1,0 +1,11 @@
+medrec   syllables/word 2.16, syllable types 1046
+KNOWN syllabary                     medrec   units/word 2.20 types   728 | TEST decoded words: real words 43%  word-order gain +0.163 bits/word | true text: real 66%, gain +0.533 | syllables right 41%, words right 22%
+                                    test sample: rede assarum incipe asum nesa* *et *ramencumta et siro perpositis *de coet re* assarum ad rede frisce recipe asum salcias ponedem adtum neponatas et *et *ramencumta * uituta de cilum
+VOYNICH B [pre+suf]                 medrec   units/word 1.96 types  1470 | TEST decoded words: real words 29%  word-order gain +0.001 bits/word
+                                    test sample: bene poris bero *et uel deter incum succum sucta daet inta *ter acum pocum pocum pone et *cum pocum para * *tum etcum pone ane bene ettes morta pocum pone
+NONSENSE self-citation [chunks]     medrec   units/word 1.97 types  1733 | TEST decoded words: real words 34%  word-order gain +0.004 bits/word
+                                    test sample: pone decisum pone inpone inpone inne depone pone cumcinis * repone etpone pone pone etne satur inpone inpone pone dene depone pone inpone inpone inpone pone pone dene cumne sine
+NONSENSE self-citation [pre+suf]    medrec   units/word 1.97 types  1411 | TEST decoded words: real words 26%  word-order gain +0.004 bits/word
+                                    test sample: cane diuiti bene pone pone inde etne cane beni * pone pone ane cane cumde intes pone pone cane etcum pone bene pone pone pone bene bene etcum adde sata
+VOYNICH B [chunks]                  medrec   units/word 2.10 types  1640 | TEST decoded words: real words 19%  word-order gain +0.002 bits/word
+                                    test sample: sunt * porum *et ta bene ape etcipe etcipe indiet lipe donas ad incipe incipe do et * incipe et * * depe le indire et saet incepe incipe dum

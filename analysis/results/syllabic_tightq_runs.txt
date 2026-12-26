@@ -1,0 +1,65 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN tqfit_grammar [chunks]          Latin    units/word 2.12 types  1272 | TEST decoded words: real words 17%  word-order gain -0.005 bits/word
+                                    test sample: maque pobus * dere a * inse bel inbique sire ribus maque innasi tare inque interque inse nere indere incibus qui more innitis qui est adbus maque inribus inmore esse
+GEN tqfit_grammar [pre+suf]         Latin    units/word 1.97 types  1097 | TEST decoded words: real words 17%  word-order gain -0.003 bits/word
+                                    test sample: nese moter netum etre quibus more quidem core perrunt iti etni nese potis neti quibus inre quites nere dere lini atque ure conbus atque nare *tur nese inrum atre erat
+GEN tqfit_grammar [chunks]          Italian  units/word 2.12 types  1272 | TEST decoded words: real words 32%  word-order gain +0.003 bits/word
+                                    test sample: alte sotro * tato l * esi m emorte ato rare alte ecora perto ete erate eme dito etato enere se mato erado se le chegio alte erasi emato come
+GEN tqfit_grammar [pre+suf]         Italian  units/word 1.97 types  1097 | TEST decoded words: real words 40%  word-order gain -0.001 bits/word
+                                    test sample: dita canti dine inte come cante come monto malo ache inse dita alle lache cosi perto color lato ete anse era eto lsi era fatto *na dita perta ete altro
+GEN tqfit_grammar [chunks]          German   units/word 2.12 types  1272 | TEST decoded words: real words 18%  word-order gain +0.004 bits/word
+                                    test sample: soder gesben * istund er * ichnen am ichleder duund geben soder diebedu sieund ichder ichsender ichne einund dieistund ichleben in terund ichgeten in ihr esfuhl soder ichgegen dieterund einen
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN tqfit_grammar [chunks] s1       Latin    units/word 2.12 types  1272 | TEST decoded words: real words 15%  word-order gain +0.004 bits/word
+                                    test sample: pore letum * dere et * inri lo invere tare dique pore innita nare inre intere inrum dere indere incique qui ture interrent qui iis admis pore indique inture nori
+GEN tqfit_grammar [pre+suf] s1      Latin    units/word 1.97 types  1097 | TEST decoded words: real words 19%  word-order gain +0.006 bits/word
+                                    test sample: peter quaebus pera ire esse quaere essent resre dili atque ita peter potis deque esse inre esset dere nere lota neque mare ase neque riore *tur peter inti nere erat
+GEN tqfit_grammar [chunks] s1       Italian  units/word 2.12 types  1272 | TEST decoded words: real words 29%  word-order gain +0.010 bits/word
+                                    test sample: alche fatno * rato l * edo su etanche lato rate alche elila lato eche erache edo dito erato evete a tito etace a me nonva alche erade etito condo
+GEN tqfit_grammar [pre+suf] s1      Italian  units/word 1.97 types  1097 | TEST decoded words: real words 39%  word-order gain -0.002 bits/word
+                                    test sample: diti alre dile era inte alra inver ita vili lla esi diti quanse dila inno ato innan dita era quelsi perche parta eno perche questo *so diti ara perra come
+GEN tqfit_grammar [chunks] s1       German   units/word 2.12 types  1272 | TEST decoded words: real words 26%  word-order gain +0.004 bits/word
+                                    test sample: meder manben * wieder zu * dienen hier diepheder dender geben meder unddaden istder dieder diesender diene wieder undwieder diesieben ein tender dieleso ein mit inbens meder diegegen undtender einen
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN tqfit_grammar [chunks] s2       Latin    units/word 2.12 types  1272 | TEST decoded words: real words 15%  word-order gain +0.004 bits/word
+                                    test sample: naque porunt * terre a * intum im intoque tare teret naque insata pere inque inneque inbus dere interre inturet et rare interis et iis adrea naque interum inrare nibus
+GEN tqfit_grammar [pre+suf] s2      Latin    units/word 1.97 types  1097 | TEST decoded words: real words 13%  word-order gain +0.002 bits/word
+                                    test sample: nerum atta netum are erant atre etiam resque mara ire abus nerum cumri nere equi inse exer neque conre pabus derunt poque niqui derunt rose *tur nerum inti dere sibi
+GEN tqfit_grammar [chunks] s2       Italian  units/word 2.12 types  1272 | TEST decoded words: real words 25%  word-order gain +0.004 bits/word
+                                    test sample: mato perno * rache si * ere piu esato lche rata mato edal ache eto erato ero perche erache evita di liche erado di il nongio mato eradi eliche vero
+GEN tqfit_grammar [pre+suf] s2      Italian  units/word 1.97 types  1097 | TEST decoded words: real words 37%  word-order gain +0.006 bits/word
+                                    test sample: dito colro diti ese cosi colse come fuche conle eta ela dito riti perta come eto color perche ese ila ani quesche dime ani certo *do dito era ase vede
+GEN tqfit_grammar [chunks] s2       German   units/word 2.12 types  1272 | TEST decoded words: real words 17%  word-order gain +0.003 bits/word
+                                    test sample: siete wieben * nender ein * dieter mir diewiete dender gegen siete undmeden wieder diete dierete dieles ichder undnender dielegen ich verder diegene ich wir dusel siete diegeben undverder alles
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN tqfit_grammar [chunks] s3       Latin    units/word 2.12 types  1272 | TEST decoded words: real words 16%  word-order gain +0.004 bits/word
+                                    test sample: conque pori * tare si * inqui ac inmoque nire terunt conque inrani nare inque interque inrat nere intare incorunt et cire indetis et eo adbat conque interent incire equi
+GEN tqfit_grammar [pre+suf] s3      Latin    units/word 1.97 types  1097 | TEST decoded words: real words 16%  word-order gain +0.002 bits/word
+                                    test sample: neri metis netum ire erant mere etiam cumre ara dique iti neri porum neque equi dere exer nere pere cumti inter atre siqui inter fere *tur neri debus inre intu
+GEN tqfit_grammar [chunks] s3       Italian  units/word 2.12 types  1272 | TEST decoded words: real words 27%  word-order gain +0.003 bits/word
+                                    test sample: vito sensi * rata a * ete tu esato rota disi vito chequanro rita eto erato ede questa cherata esesi l leta econo l da nonlui vito edire cheleta condo
+GEN tqfit_grammar [pre+suf] s3      Italian  units/word 1.97 types  1097 | TEST decoded words: real words 35%  word-order gain +0.000 bits/word
+                                    test sample: ese vote eso masi vero vosi veder alto ale inla mata ese tudo ela vere dira veder eto esi dita perche quelto core perche era *na ese dite persi ani
+GEN tqfit_grammar [chunks] s3       German   units/word 2.12 types  1272 | TEST decoded words: real words 20%  word-order gain +0.001 bits/word
+                                    test sample: verte oben * sender ich * diener dem dieniete einder gegen verte undmitein wieder diete dierete diene alder undsender dielegen zu duder diegechen zu mich sosel verte diegeben undduder einen
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN tqfit_grammar [chunks] s4       Latin    units/word 2.12 types  1272 | TEST decoded words: real words 15%  word-order gain -0.000 bits/word
+                                    test sample: naque pora * tare ad * inti aut inceque etre teri naque insiet dire inque interque inti nere intare inciri bus nire inpetum bus non quirio naque interum innire conti
+GEN tqfit_grammar [pre+suf] s4      Latin    units/word 1.97 types  1097 | TEST decoded words: real words 14%  word-order gain +0.001 bits/word
+                                    test sample: tere quaeque tetis conre quita quaere quites imre loter atque conque tere pera deque quibus nere quidem dere inre roque ali nere dibus ali ferre *rum tere nese are erat
+GEN tqfit_grammar [chunks] s4       Italian  units/word 2.12 types  1272 | TEST decoded words: real words 33%  word-order gain +0.002 bits/word
+                                    test sample: lata tosno * rato si * ede ne epetta lato rate lata etanla perto eta erata ero coto erato elete se mato eare se s inni lata erati emato loro
+GEN tqfit_grammar [pre+suf] s4      Italian  units/word 1.97 types  1097 | TEST decoded words: real words 37%  word-order gain +0.001 bits/word
+                                    test sample: perli dasi perne cota era data era sanla alde rito cose perli iolo ato era eche eran ala dita mise inno quesla lra inno parche *ti perli esi inta leva
+GEN tqfit_grammar [chunks] s4       German   units/word 2.12 types  1272 | TEST decoded words: real words 21%  word-order gain +0.003 bits/word
+                                    test sample: daden nieben * sender zu * undter mit undzenden dasder geben daden dieverdas inder undden undichden undles wieder diesender undeiben ein tender undlene ein doch dubens daden undgegen dietender alles

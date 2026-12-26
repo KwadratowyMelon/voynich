@@ -1,0 +1,6 @@
+zodiac pages 12, labels per page: f70v2:30 f70v1:15 f71r:15 f71v:15 f72r1:15 f72r2:29 f72r3:29 f72v3:29 f72v2:30 f72v1:29 f73r:30 f73v:30
+  zodiac labels  n= 296  start ot- 28%  ok- 26%  o- 77%  distinct forms 83%
+  other labels   n= 716  start ot- 16%  ok- 15%  o- 52%  distinct forms 78%
+
+1. label forms on 2+ zodiac pages: 28 of 246 forms: otal(4), otaly(4), oky(4), okeey(4), okal(3), okeody(3), okeoly(2), okydy(2), otaldar(2), okody(2), okaram(2), otar(2), otalaiin(2), char(2), otaiin(2)
+2. same-position minus other-position similarity: -0.0018; shuffled null mean +0.0011 sd 0.0042; p = 0.750

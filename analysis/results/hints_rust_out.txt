@@ -1,0 +1,19 @@
+1. Sukhotin vowels (most frequent first):
+   Latin (letters)            e i u a o y
+   Italian (letters)          e a i o u h
+   Voynich B (glyph groups)   o y a e ee h c u z
+   Voynich A (glyph groups)   o y a e ee c g u
+   nonsense self-citation     o y e a ee h c
+   nonsense grille            o y a ch sh i ckh cth
+
+2. Is any glyph -> letter assignment stable? (glyph model, 6 independent solves per text)
+   KNOWN Latin glyph cipher  Lat-1st  same letter in 100% of runs, same vowel/consonant class in 100% (12 commonest units)
+      ckh=eeeeee  cth=iiiiii  cfh=aaaaaa  cph=tttttt  ch=ssssss  sh=uuuuuu  iiin=rrrrrr  iin=nnnnnn  in=oooooo  ee=mmmmmm  a=cccccc  d=llllll
+   Voynich B                 Latin    same letter in 42% of runs, same vowel/consonant class in 78% (12 commonest units)
+      o=aeieie  y=eaeeti  a=uetusa  d=strtat  e=iienrs  k=ttntem  l=nsasnr  ch=tusieu  q=rmmrdn  r=rrurut  ee=iitari  t=tnntos
+   Voynich B                 Italian  same letter in 46% of runs, same vowel/consonant class in 90% (12 commonest units)
+      o=aeeeee  y=ooaaia  a=eaioao  d=ntrtsi  e=inosor  k=drlllt  l=rsnrrs  ch=eitite  q=tpdddl  r=llsnnn  ee=iaiiar  t=srllmp
+   nonsense self-citation    Latin    same letter in 61% of runs, same vowel/consonant class in 92% (12 commonest units)
+      o=eeeeee  y=aiiiai  d=tttttt  e=issuiu  k=rsssts  a=uaaaua  q=tttnrn  l=snnssm  ee=isuiic  ch=cuiscs  t=rmmmns  r=nrrrsr
+   nonsense grille           Latin    same letter in 42% of runs, same vowel/consonant class in 64% (12 commonest units)
+      o=eeisis  y=saeese  a=tuaaat  d=usrtea  k=nttite  e=iienri  l=anstnu  ch=tiuuut  q=etsrtr  r=irneen  ee=iommmi  t=rttiti

@@ -1,0 +1,6 @@
+KNOWN codebook                medlat   | TEST bits/word 3.65  word-order gain +0.804  | true text: 3.76, gain +0.467 | words decoded right: 19%
+                              test sample: etiam accipe ouis distempera cum · postea · et cum et · et · · et · et si · et misce postmodum recipe et et et bene
+NONSENSE self-citation        medlat   | TEST bits/word 3.65  word-order gain +0.012
+                              test sample: cum · et et et et et cum · · et et et cum est cum et et cum in cum et et et et herba et in
+VOYNICH B                     medlat   | TEST bits/word 3.96  word-order gain +0.022
+                              test sample: · · · · et et in uel · · de · · et et herbe et · et et · · cum · · et · ·

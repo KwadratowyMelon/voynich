@@ -1,0 +1,30 @@
+== nbr_10_11.txt
+NONSENSE grille             Latin    unit types  1151 one-letter words 68% | train bits/char 3.21 | TEST bits/char 3.79  word-order gain -0.001  dict hits/1000ch   1.1 (x2.75)
+                            test sample: sesrarederutirsererivaeteratireareoruliansinriamreretisihrutedennuumtuoodestuunliluiriediretetecetimtouasritecitianmitetesanreredetuteteteutiestanrere
+== nbr_10_12.txt
+NONSENSE grille             Latin    unit types  1151 one-letter words 68% | train bits/char 3.21 | TEST bits/char 3.81  word-order gain +0.005  dict hits/1000ch   1.1 (x3.67)
+                            test sample: rinsesitireterritetuduecenetiditsenranisnnsareacrereremuosetesirmaairasstiiraosrepoctuuserenitinitencnaaaslsisetesudiletatestirisitesititiatesaseuriri
+== nbr_10_5.txt
+NONSENSE grille             Latin    unit types  1151 one-letter words 68% | train bits/char 3.22 | TEST bits/char 3.81  word-order gain -0.017  dict hits/1000ch   0.7 (x2.00)
+                            test sample: rentatiseritesresesiligretatimipsasruliaassuresprerereticsitesemruemduoosinrusrteueasiusereniticitenssaaemmtileteabtisatetisteresetitetitemtauutinrere
+== nbr_1_11.txt
+KNOWN Latin Naibbe-style    Lat-1st  unit types   102 one-letter words 35% | train bits/char 3.36 | TEST bits/char 3.43  word-order gain +0.306  dict hits/1000ch   2.5 (x5.33)
+                            test sample: enetteriitosideriterarirerostacinttiandarererineresisinictumertacemquedenararemeritemurinoleciintiecontereciosarttepetatiesorerantenintutadteromurvust
+== nbr_1_12.txt
+KNOWN Latin Naibbe-style    Lat-1st  unit types   102 one-letter words 35% | train bits/char 3.34 | TEST bits/char 3.39  word-order gain +0.294  dict hits/1000ch   2.0 (x9.50)
+                            test sample: enerterierosedaritetarirarestalenttiancareratineresisenirtumattalemquadenitatameridemuminomaliintiarentetariosarttererarieserementesintutadderorumvust
+== nbr_4_11.txt
+VOYNICH B                   Latin    unit types   441 one-letter words 29% | train bits/char 3.13 | TEST bits/char 3.23  word-order gain +0.018  dict hits/1000ch   3.9 (x14.00)
+                            test sample: cedabculistitesesesatiesumismatatiniesetisesitesasumuereteranitenedesesisimumotisatisumtatinetenisatitarateberenisisisotcumetetdidinesencumumesamatcit
+== nbr_4_12.txt
+VOYNICH B                   Latin    unit types   441 one-letter words 29% | train bits/char 3.13 | TEST bits/char 3.21  word-order gain +0.020  dict hits/1000ch   3.4 (x31.00)
+                            test sample: feralculiscitesesesatiesumismatatinuesetisesitesatumuereneraninesenesesisimumonisatisumvatinetesisatitaranelarenitisitoncumenetdinisesescumumetamoncin
+== nbr_9_11.txt
+NONSENSE self-citation      Latin    unit types   833 one-letter words 33% | train bits/char 3.20 | TEST bits/char 3.32  word-order gain -0.006  dict hits/1000ch   2.9 (x15.67)
+                            test sample: atpesitetetesasotatetemompetesetetesetitomitasetitatitetitesenaslesitetetitesetanenisitesatesenisesatumititimecatenesuitetetititiseritotitetatetetases
+== nbr_9_12.txt
+NONSENSE self-citation      Latin    unit types   833 one-letter words 33% | train bits/char 3.22 | TEST bits/char 3.38  word-order gain -0.004  dict hits/1000ch   1.2 (x4.00)
+                            test sample: sioseritesetesetisenetecootetenititanerenodiseseribitetedineseseataditesedesenesenereteseseseneratetinidirirotisetetasriseserereremuritiresesetesesese
+== nbr_9_5.txt
+NONSENSE self-citation      Latin    unit types   833 one-letter words 33% | train bits/char 3.21 | TEST bits/char 3.37  word-order gain -0.006  dict hits/1000ch   1.8 (x3.75)
+                            test sample: itdisitininisisatisinumardinisiteterininurotisinitatininotisisismerotininosisinisisisinisinisiserisaterotiteratinurerfitininininisabitatenininininisis

@@ -1,0 +1,12 @@
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 1000 staged unit types   101 one-letter words 34% | train bits/char 3.20 | TEST bits/char 3.21  word-order gain +0.163  dict hits/1000ch   8.4 (x4.00)
+                            test sample: didodisisisesiedidisisosisissidicosididididiesisiesiedicidieediediedimisidissidiscoodisodididissiesissidisiadindisoediesndoedicosicoecosisosisidincosi
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 1000 staged unit types   102 one-letter words 35% | train bits/char 2.95 | TEST bits/char 2.97  word-order gain +0.090  dict hits/1000ch   0.1 (x2.00)
+                            test sample: eriererererererentererierienierierenttererererereriererenerereriaerenertutienertateriaterenterietieruertttuererereraenererererererierereruererierentte
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 2000 staged unit types   101 one-letter words 34% | train bits/char 3.16 | TEST bits/char 3.16  word-order gain +0.224  dict hits/1000ch   3.7 (x3.94)
+                            test sample: didodososionsondidinosososiosidiconidididisonsosonsondicodonncondinsonosidiosidioconsosodisodiosonsoosidisondiodisonconoocondicosiconcososonosidiocosi
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 2000 staged unit types   102 one-letter words 35% | train bits/char 2.97 | TEST bits/char 2.99  word-order gain +0.062  dict hits/1000ch   0.3 (x3.00)
+                            test sample: erieraretereterentererierierierierenttetetererererieretererereriiatateriitierertateriatererterietieriertitiateretataeterereterereriatereriererierertte
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 3000 staged unit types   101 one-letter words 34% | train bits/char 3.22 | TEST bits/char 3.24  word-order gain +0.181  dict hits/1000ch   0.5 (x3.33)
+                            test sample: lalilididenediolalavidididendaladidalelalaviedidiodieladiliaevialaevididalandelandievidilavilansiesindaledialarladievienrvieladidadiedidisididalardide
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 3000 staged unit types   102 one-letter words 35% | train bits/char 2.95 | TEST bits/char 2.96  word-order gain +0.132  dict hits/1000ch   0.3 (x7.00)
+                            test sample: erierererereretenteretaerienierierenttereterenereriererererereriaetereriatierertateriatetenterietieriertitaerenereraererenererererierereraererierertte

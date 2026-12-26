@@ -1,0 +1,22 @@
+KNOWN Italian Naibbe-style  Ita-70%  R8 iters 60000 tstart 1000 seed 1000 unit types   101 one-letter words 34% | train bits/char 3.17 | TEST bits/char 3.16  word-order gain +1.586  dict hits/1000ch  35.4 (x134.40)
+                            test sample: anieealestellesecondolasentenzadiaplatonequestesonlemesieioncheneltuovellepontanoiagualeenteeperopriatratteroquellachepiuhadifielliediaserafincoluiach
+NONSENSE grille             Italian  R8 iters 60000 tstart 1000 seed 1000 unit types  1148 one-letter words 67% | train bits/char 3.30 | TEST bits/char 3.78  word-order gain -0.019  dict hits/1000ch   1.2 (x4.33)
+                            test sample: cemderovteralierpaolenoniiesanososadedererectadomonereloleesaronmorporasanelpielteriolanocesrerihesasianesonasorosorteloaanonelalortenoniananesonosale
+VOYNICH B                   German   R8 iters 60000 tstart 1000 seed 1000 unit types   441 one-letter words 29% | train bits/char 3.23 | TEST bits/char 3.33  word-order gain -0.004  dict hits/1000ch   6.5 (x4.07)
+                            test sample: deiebisterlelerererendersterdenenemierunereralerenstgereneremeneiehererereistenerenerstdeneseieioreneienunubemesenoranenisteneiweheiereiiststeneiunien
+NONSENSE self-citation      Latin    R8 iters 60000 tstart 1000 seed 1000 unit types   817 one-letter words 31% | train bits/char 3.18 | TEST bits/char 3.32  word-order gain +0.010  dict hits/1000ch   2.5 (x7.00)
+                            test sample: ituitititerititititetitereritititumatititititititumerisitititisitumatisitanumitititititumitatitatitatatititerumitatetitumuitatatititititititinatitasad
+KNOWN Latin Naibbe-style    Lat-1st  R8 iters 60000 tstart 1000 seed 1000 unit types   102 one-letter words 35% | train bits/char 3.05 | TEST bits/char 3.06  word-order gain +1.755  dict hits/1000ch  33.6 (x317.00)
+                            test sample: ricastirisdeeegerantcollisabsummoaequaliterdeclivisadfeumensabimrtettsupranominavimusvergebatabeofluminepartiaccetivitatecoelisnasctebaturadversushuic
+VOYNICH B                   Latin    R8 iters 60000 tstart 1000 seed 1000 unit types   441 one-letter words 29% | train bits/char 3.21 | TEST bits/char 3.30  word-order gain +0.011  dict hits/1000ch   3.3 (x12.00)
+                            test sample: taxercumesuetasisesariisumismererindesarisesutisetumseresareninesitesesosidumeneserisumterinatesiseritarocarebenetisutencumicetdetesesescumumetadiscin
+VOYNICH A                   Latin    R8 iters 60000 tstart 1000 seed 1000 unit types   305 one-letter words 39% | train bits/char 3.25 | TEST bits/char 3.48  word-order gain +0.022  dict hits/1000ch   1.1 (x2.25)
+                            test sample: resututeceonitenrocitunmetesereramireremutareretumumetasiutameteseviretirasusarasarisatasetasatutaretimataraseretacistireturetustisiperetiretisotitasi
+NONSENSE grille             Latin    R8 iters 60000 tstart 1000 seed 1000 unit types  1148 one-letter words 67% | train bits/char 3.23 | TEST bits/char 3.78  word-order gain +0.003  dict hits/1000ch   0.9 (x10.00)
+                            test sample: stussutiosutiatemntevitacaratetesetunutesesintuturidurinissaresepteiretalesennreuteotisibmtaocealtareatesatesetutatenriaeritiditituctediatirisiteteris
+NONSENSE self-citation      Italian  R8 iters 60000 tstart 1000 seed 1000 unit types   817 one-letter words 31% | train bits/char 3.30 | TEST bits/char 3.47  word-order gain -0.001  dict hits/1000ch   0.7 (x3.25)
+                            test sample: vanlatelecomavamararavadocolalevanoselalalatalelanorodidalevavelanoselilasinolalavatatenotasemaselesasalatadonatesatavenonlasaraleralalamatadesalasisi
+VOYNICH B                   Italian  R8 iters 60000 tstart 1000 seed 1000 unit types   441 one-letter words 29% | train bits/char 3.33 | TEST bits/char 3.43  word-order gain +0.011  dict hits/1000ch   1.2 (x3.29)
+                            test sample: rteteedimaimanaranasoeradilalvotolounasolasararatodiisecanetolanorinanalalidicamatoladintolanesolatolesesusenepamolarocaedirusenmimonanoedidinovibaela
+VOYNICH A                   Italian  R8 iters 60000 tstart 1000 seed 1000 unit types   305 one-letter words 39% | train bits/char 3.36 | TEST bits/char 3.59  word-order gain -0.007  dict hits/1000ch   1.1 (x1.80)
+                            test sample: ertiisocociamoctedisociororeraranavatapaconatacosacaronesionerorereserosanesanananasinonironenoconalonenonaniraconintisacocarociovenelatonatesidosonis

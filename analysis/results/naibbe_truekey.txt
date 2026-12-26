@@ -1,0 +1,6 @@
+KNOWN Italian Naibbe-style  true key: 2 of 101 unit types (4% of unit tokens) are not in the cipher's tables
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 1000 TRUE KEY unit types   101 one-letter words 34% | train bits/char 3.19 | TEST bits/char 3.17  word-order gain +1.606  dict hits/1000ch  36.9 (x140.20)
+                            test sample: animealestellesecondolasentenzadiaplatonequestesonledesieioncheneltuovellepontanoiagualmenteeperopriatratteroquellachepiuhadifimllimdiaserafincoluiach
+KNOWN Latin Naibbe-style    true key: 3 of 102 unit types (4% of unit tokens) are not in the cipher's tables
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 1000 TRUE KEY unit types   102 one-letter words 35% | train bits/char 3.08 | TEST bits/char 3.10  word-order gain +1.812  dict hits/1000ch  35.6 (x671.00)
+                            test sample: ricaseirisdelegerantcollisabsummoaequaliterdeclivisadflumensabimreeetsupranominavimusvergebatabeofluminepareiaccleivitatecollisnascelbaturadversushuic

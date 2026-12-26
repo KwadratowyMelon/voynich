@@ -1,0 +1,26 @@
+# hompairs250, controls only (Voynich and nonsense jobs are the same as in nomenclator_pairs_runs.txt): job 0 R8, job 1 R8, job 0 R32
+hompairs250: 238 letter forms; 0 spelled words do not split back into their letters' pairs
+hompairs250: 238 letter forms; 0 spelled words do not split back into their letters' pairs
+CONTROL Latin nomenclator    spelled-out words kept: 5628, 21 pages
+CONTROL Italian nomenclator  spelled-out words kept: 8386, 31 pages
+NONSENSE self-citation       spelled-out words kept: 8946, 33 pages
+VOYNICH B                    spelled-out words kept: 7749, 28 pages
+VOYNICH A                    spelled-out words kept: 4122, 15 pages
+CONTROL Latin nomenclator   Lat-1st glyph pairs      238 | train H 2.77 | TEST H 2.80  gain(word order) +0.029  gain(all order) +2.723  dict hits/1000ch  25.8 (x182.00 vs shuffled)
+                            test sample: conlocariquaqueopusprovideriimperiaadministraripoteranttantainiquitatefortunaequoqueeventusvariisequebanturlegionisviiiisinistraacieiconstiterantpilisemissiscur
+                            dict hits from: nostris 3%, ferre 2%, legio 2%
+hompairs250: 238 letter forms; 0 spelled words do not split back into their letters' pairs
+hompairs250: 238 letter forms; 0 spelled words do not split back into their letters' pairs
+CONTROL Italian nomenclator Ita-70% glyph pairs      235 | train H 2.96 | TEST H 2.99  gain(word order) +0.002  gain(all order) +2.393  dict hits/1000ch  42.2 (x182.00 vs shuffled)
+                            test sample: inondascaldaavvivaaffezionprofondabastirendergraziagraziavedepuoterispondaveggiosaziaintellettoillustranessunverospaziaposasiferalustragiuntogiugnerpuollosarebb
+                            dict hits from: parve 1%, beatrice 1%, mostra 1%
+hompairs250: 238 letter forms; 0 spelled words do not split back into their letters' pairs
+hompairs250: 238 letter forms; 0 spelled words do not split back into their letters' pairs
+CONTROL Latin nomenclator    spelled-out words kept: 5628, 21 pages
+CONTROL Italian nomenclator  spelled-out words kept: 8386, 31 pages
+NONSENSE self-citation       spelled-out words kept: 8946, 33 pages
+VOYNICH B                    spelled-out words kept: 7749, 28 pages
+VOYNICH A                    spelled-out words kept: 4122, 15 pages
+CONTROL Latin nomenclator   Lat-1st glyph pairs      238 | train H 2.77 | TEST H 2.80  gain(word order) +0.020  gain(all order) +2.734  dict hits/1000ch  25.8 (x136.50 vs shuffled)
+                            test sample: conlocariquaqueopusprovideriimperiaadministraripoteranttantainiquitatefortunaequoqueeventusvariisequebanturlegionisviiiisinistraacieiconstiterantpilisemissiscur
+                            dict hits from: nostris 3%, ferre 2%, legio 2%

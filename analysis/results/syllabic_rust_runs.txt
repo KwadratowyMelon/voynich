@@ -1,0 +1,37 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+KNOWN Italian syllabary             Ita-70%  units/word 1.69 types  1066 | TEST decoded words: real words 65%  word-order gain +0.118 bits/word | true text: real 90%, gain +0.867 | syllables right 21%, words right 9%
+                                    test sample: *rocorta e e altra e to* rivisi sere in e te* so e chename dicementa che e lamili che de e a la seso tura e come esi con e
+NONSENSE grille [chunks]            Italian  units/word 2.50 types   326 | TEST decoded words: real words 15%  word-order gain -0.002 bits/word
+                                    test sample: asche etutche eli araro elite ese cherala erito cherache ora nala neto cheseta dirata sila ela aro maso cherache efatche elete checo coce l faradi dicodi pa ridi e inredi
+NONSENSE grille [chunks]            Latin    units/word 2.50 types   326 | TEST decoded words: real words 7%  word-order gain +0.001 bits/word
+                                    test sample: eare aatse inni contibus inniret ata setire inrarent senere quodti cire nique retatum renetis quire ere conbus adte renere abase inderet sedi ditus si quaedere redire es rare a itere
+VOYNICH B [chunks]                  German   units/word 2.10 types  1640 | TEST decoded words: real words 22%  word-order gain +0.003 bits/word
+                                    test sample: nur * pheter *und es alles einder undverder undreder diebeund erder mitne denn diesender zuleder mit und * diesender ist * * wieder ab zubeden du dasich zulieder zuleder was
+VOYNICH B [pre+suf]                 Italian  units/word 1.96 types  1470 | TEST decoded words: real words 47%  word-order gain -0.013 bits/word
+                                    test sample: parla perle eda *ta l cosi dito certo cerdo suota dido *si ito eto ato lla non *to eto cosi * *de dito quella vola ela dini quando ato perla
+KNOWN Italian homophonic syllabary  Ita-70%  units/word 1.69 types  1146 | TEST decoded words: real words 69%  word-order gain +0.336 bits/word | true text: real 90%, gain +0.870 | syllables right 72%, words right 49%
+                                    test sample: *resenta e l altro che to* ridice sano e che ti* de e anime agomenta l e simile a cio che i si vede pero che come dice par che
+NONSENSE self-citation [pre+suf]    Italian  units/word 1.97 types  1411 | TEST decoded words: real words 47%  word-order gain -0.004 bits/word
+                                    test sample: mara rende dira ela el perte dira mara foto * vera sara era mara vite perche era ela mara come al dira era era era dil dira come parte questa
+NONSENSE self-citation [pre+suf]    Latin    units/word 1.97 types  1411 | TEST decoded words: real words 19%  word-order gain +0.005 bits/word
+                                    test sample: quire portu are eri nere inta dire quire sato * more pore sire quire mita item nere neri quire esse nere are nere nere ere are are esse cita atque
+VOYNICH A [chunks]                  Latin    units/word 1.91 types  1108 | TEST decoded words: real words 20%  word-order gain -0.002 bits/word
+                                    test sample: diris * que in lo rare neti iti erat retere neti re innere sinein loniri * neri e lere * sere si*re conre * ex ad * etiam erat midere
+KNOWN Latin syllabary               Lat-1st  units/word 2.37 types   822 | TEST decoded words: real words 53%  word-order gain +0.185 bits/word | true text: real 71%, gain +0.390 | syllables right 81%, words right 46%
+                                    test sample: in nostros equites fecerunt et facile helsis ac proturbatis *redibili celeritate in flumen decucarerunt ad *ne uno tempore et in sarem et in flumine et * in manibus nostris hostes
+NONSENSE self-citation [chunks]     Latin    units/word 1.97 types  1733 | TEST decoded words: real words 20%  word-order gain -0.002 bits/word
+                                    test sample: terque ititum tare indere inteque inque iterque terque etnitis * sitare setaque neque terque seque mili intare intere terre ique iteque taque intare intare interre teque tare ique etque dire
+VOYNICH B [chunks]                  Latin    units/word 2.10 types  1640 | TEST decoded words: real words 19%  word-order gain -0.003 bits/word
+                                    test sample: et * nodem *re qui eorum dere reterre remare sicire mire cumtur ad simore intere cum re * simore bus * * dere his incique et nase inlare intere et
+VOYNICH A [chunks]                  Italian  units/word 1.91 types  1108 | TEST decoded words: real words 36%  word-order gain -0.006 bits/word
+                                    test sample: tido * che e lo ridi coro quanro ale diradi coro la ecodi incoe lorate * cote a condi * sidi in*di perdi * non da * amo ale savedi
+NONSENSE self-citation [chunks]     Italian  units/word 1.97 types  1733 | TEST decoded words: real words 27%  word-order gain +0.000 bits/word
+                                    test sample: perche erado rato enato erache eche eperche perche sirare * mirato larache ache perche lache come erato erato perto eche erache rache erato erato eperto rache rato eche siche dito
+NONSENSE self-citation [chunks]     German   units/word 1.97 types  1733 | TEST decoded words: real words 20%  word-order gain -0.003 bits/word
+                                    test sample: genund diereten bender geverder gewieund geund diegenund genund nichtdenten * dasbender ichbenund inund genund ichund eine gebender gewieder gender dieund diewieund benund gebender gebender gegender wieund bender dieund nichtund istder
+VOYNICH B [chunks]                  Italian  units/word 2.10 types  1640 | TEST decoded words: real words 31%  word-order gain -0.005 bits/word
+                                    test sample: s * vere *e no altre lato emoto etanto chevere conto chsa d cherito dinato ch e * cherito se * * lato ch diverra de mal divolto dinato poi
+VOYNICH B [pre+suf]                 Latin    units/word 1.96 types  1470 | TEST decoded words: real words 23%  word-order gain -0.003 bits/word
+                                    test sample: atque hosset atret *ta ex intus pere vere verum bita perum *tus quire nere sere cumque ad *re nere inte * *ra dere suaque esque atque derat dorum sere quaeque

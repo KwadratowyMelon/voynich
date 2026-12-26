@@ -1,0 +1,11 @@
+1. per scribe (paragraph text only)
+hand  lang   words  lines |  junction inside  across |  line-first p- mid p- |  line-last -am mid -am
+1     A      10481   1477 |            0.175  -0.000 |           5.4%   0.4% |           6.5%    0.9%
+2     B      10800   1228 |            0.235   0.013 |          10.2%   0.4% |          11.6%    0.5%
+3     B      10908   1100 |            0.219   0.042 |          14.8%   0.7% |          19.6%    0.5%
+5     B        873     94 |            0.082  -0.090 |          12.1%   0.3% |          16.5%    0.9%
+
+2. o- in zodiac labels: is what follows o- an ordinary paragraph word?
+  zodiac labels    o-words    226: remainder after o- is a paragraph word (seen 3+ times) 35%; the o-word itself is 43%
+  other labels     o-words    355: remainder after o- is a paragraph word (seen 3+ times) 44%; the o-word itself is 45%
+  paragraph words  o-words   6042: remainder after o- is a paragraph word (seen 3+ times) 77%; the o-word itself is 80%

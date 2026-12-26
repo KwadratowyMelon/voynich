@@ -1,0 +1,196 @@
+each text under its OWN ending-pair model (trained on its even blocks, scored on its odd blocks): the best any key can do
+  text                                 test bits    shuffled      gain   endings
+  Voynich B                                6.513       6.658     0.144   -dy -in -ey -ar -ol -al -hy -or -am -ky -ir -eo -ty -ly other
+  Voynich A                                6.949       7.005     0.056   -in -ol -or -hy -ey -dy -ar -al -ho -ky -s -am -ty -os other
+  latin                                    6.047       6.159     0.112   -um -is -us -nt -et -ue -re -es -em -os -am -se -in -it other
+  italian                                  4.969       5.083     0.115   -e -he -to -la -on -si -io -l -di -te -ra -ta -se -er other
+  german                                   6.007       6.101     0.094   -en -ch -er -nd -in -st -ie -es -ht -as -it -em -te -ir other
+  czech                                    4.818       4.868     0.050   -se -a -ne -ho -ti -ni -li -em -na -ze -ci -ch -ou -al other
+  catalan                                  5.266       5.459     0.193   -y -ue -la -as -es -lo -de -ra -a -na -en -an -ia -va other
+  occitan                                  5.108       5.262     0.154   -de -ou -ue -la -un -en -li -e -re -to -ro -nt -eu -do other
+  greek                                    5.721       5.902     0.181   -ou -ia -ai -ei -to -us -ta -ki -os -na -es -an -as -on other
+  hebrew                                   4.344       4.416     0.072   -ym -at -ny -mr -al -wr -yv -nh -kl -ky -ty -hm -nv -rc other
+  arabic                                   5.912       6.070     0.158   -ia -lh -hm -mn -ma -yn -in -km -an -la -na -ly -ha -tm other
+  generator, spelling classes              6.529       6.581     0.052   -dy -ey -in -ol -ar -hy -ky -or -am -al -ty -ir -ed -ly other
+  generator, hashed classes                6.539       6.564     0.025   -dy -ey -in -ar -ol -am -ky -or -al -hy -ty -ir -ed -ly other
+  generator, junction only                 6.609       6.641     0.032   -dy -ey -in -ar -ol -hy -ky -or -al -am -ty -ed -ir -ly other
+
+model latin: endings -um -is -us -nt -et -ue -re -es -em -os -am -se -in -it other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  latin itself (true key)                  6.047       6.159     0.112           -
+  Voynich B                                7.070       7.141     0.071           -         0.557           49%
+      key: -dy=other -in=-um -ey=-is -ar=-nt -ol=-et -al=-re -hy=-ue -or=-em -am=-os -ky=-se -ir=-am -eo=-in -ty=-es -ly=-it other=-us
+  Voynich A                                7.731       7.710    -0.022           -         0.782          -39%
+      key: -in=-um -ol=-is -or=-us -hy=-nt -ey=-et -dy=-ue -ar=-em -al=-am -ho=-re -ky=-se -s=-in -am=-es -ty=-os -os=-it other=other
+  latin relabeled (control)                6.047       6.159     0.112       15/15        -0.000          100%
+  italian                                  5.219       5.234     0.015           -         0.251           13%
+  german                                   6.139       6.182     0.043           -         0.132           46%
+  czech                                    5.082       5.089     0.007           -         0.265           14%
+  catalan                                  5.469       5.509     0.040           -         0.203           21%
+  occitan                                  5.372       5.410     0.038           -         0.264           25%
+  greek                                    5.865       5.929     0.063           -         0.144           35%
+  hebrew                                   4.710       4.711     0.001           -         0.365            2%
+  arabic                                   6.094       6.145     0.051           -         0.182           32%
+  generator, spelling classes              6.882       6.896     0.014           -         0.353           28%
+  generator, hashed classes                6.923       6.940     0.018           -         0.384           71%
+  generator, junction only                 6.982       6.997     0.015           -         0.373           46%
+
+model italian: endings -e -he -to -la -on -si -io -l -di -te -ra -ta -se -er other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  italian itself (true key)                4.969       5.083     0.115           -
+  Voynich B                                8.009       8.173     0.164           -         1.496          113%
+      key: -dy=other -in=-e -ey=-to -ar=-he -ol=-si -al=-on -hy=-io -or=-se -am=-l -ky=-di -ir=-ta -eo=-ra -ty=-er -ly=-te other=-la
+  Voynich A                                8.822       8.811    -0.011           -         1.873          -20%
+      key: -in=-e -ol=-to -or=-si -hy=-on -ey=-he -dy=-se -ar=-ta -al=-la -ho=-io -ky=-ra -s=-di -am=-er -ty=-l -os=-te other=other
+  latin                                    6.418       6.473     0.054           -         0.371           48%
+  italian relabeled (control)              4.969       5.083     0.115       15/15        -0.000          100%
+  german                                   6.490       6.540     0.050           -         0.483           54%
+  czech                                    4.885       4.903     0.018           -         0.068           35%
+  catalan                                  5.410       5.483     0.073           -         0.144           38%
+  occitan                                  5.188       5.291     0.103           -         0.080           67%
+  greek                                    5.925       5.982     0.058           -         0.203           32%
+  hebrew                                   4.439       4.486     0.048           -         0.094           66%
+  arabic                                   6.207       6.260     0.053           -         0.295           33%
+  generator, spelling classes              7.693       7.734     0.041           -         1.164           79%
+  generator, hashed classes                7.851       7.871     0.020           -         1.312           79%
+  generator, junction only                 7.849       7.866     0.016           -         1.240           51%
+
+model german: endings -en -ch -er -nd -in -st -ie -es -ht -as -it -em -te -ir other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  german itself (true key)                 6.007       6.101     0.094           -
+  Voynich B                                6.916       6.994     0.079           -         0.402           55%
+      key: -dy=other -in=-en -ey=-ch -ar=-nd -ol=-ie -al=-st -hy=-in -or=-ht -am=-as -ky=-es -ir=-te -eo=-it -ty=-ir -ly=-em other=-er
+  Voynich A                                7.636       7.623    -0.013           -         0.686          -23%
+      key: -in=-ch -ol=-en -or=-in -hy=-er -ey=-nd -dy=-ie -ar=-st -al=-ht -ho=-es -ky=-it -s=-as -am=-te -ty=-ir -os=-em other=other
+  latin                                    6.217       6.237     0.019           -         0.170           17%
+  italian                                  5.349       5.372     0.023           -         0.380           20%
+  german relabeled (control)               6.007       6.101     0.094       15/15        -0.000          100%
+  czech                                    5.191       5.196     0.005           -         0.374           10%
+  catalan                                  5.549       5.592     0.043           -         0.283           22%
+  occitan                                  5.455       5.517     0.062           -         0.347           40%
+  greek                                    6.006       6.046     0.040           -         0.285           22%
+  hebrew                                   4.763       4.780     0.017           -         0.419           24%
+  arabic                                   6.166       6.196     0.029           -         0.254           19%
+  generator, spelling classes              6.742       6.783     0.041           -         0.213           79%
+  generator, hashed classes                6.834       6.846     0.011           -         0.295           45%
+  generator, junction only                 6.894       6.917     0.023           -         0.285           71%
+
+model czech: endings -se -a -ne -ho -ti -ni -li -em -na -ze -ci -ch -ou -al other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  czech itself (true key)                  4.818       4.868     0.050           -
+  Voynich B                                8.025       8.103     0.079           -         1.511           54%
+      key: -dy=other -in=-ne -ey=-ho -ar=-se -ol=-ti -al=-a -hy=-na -or=-em -am=-ou -ky=-ni -ir=-ze -eo=-al -ty=-ci -ly=-ch other=-li
+  Voynich A                                8.832       8.798    -0.034           -         1.883          -60%
+      key: -in=-ne -ol=-ho -or=-se -hy=-ti -ey=-li -dy=-a -ar=-na -al=-ni -ho=-em -ky=-ze -s=-ci -am=-ou -ty=-ch -os=-al other=other
+  latin                                    6.443       6.508     0.065           -         0.396           58%
+  italian                                  5.049       5.091     0.042           -         0.080           37%
+  german                                   6.532       6.585     0.053           -         0.526           56%
+  czech relabeled (control)                4.818       4.868     0.050       15/15         0.000          100%
+  catalan                                  5.411       5.474     0.063           -         0.145           32%
+  occitan                                  5.193       5.267     0.074           -         0.085           48%
+  greek                                    5.938       6.011     0.073           -         0.217           40%
+  hebrew                                   4.427       4.450     0.023           -         0.083           32%
+  arabic                                   6.215       6.260     0.045           -         0.303           29%
+  generator, spelling classes              7.704       7.749     0.045           -         1.175           86%
+  generator, hashed classes                7.866       7.892     0.026           -         1.327          103%
+  generator, junction only                 7.878       7.894     0.016           -         1.269           51%
+
+model catalan: endings -y -ue -la -as -es -lo -de -ra -a -na -en -an -ia -va other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  catalan itself (true key)                5.266       5.459     0.193           -
+  Voynich B                                7.733       7.849     0.115           -         1.220           80%
+      key: -dy=other -in=-ue -ey=-la -ar=-y -ol=-na -al=-es -hy=-en -or=-ra -am=-a -ky=-ia -ir=-an -eo=-de -ty=-va -ly=-lo other=-as
+  Voynich A                                8.486       8.474    -0.012           -         1.537          -22%
+      key: -in=-ue -ol=-la -or=-y -hy=-as -ey=-na -dy=-es -ar=-ra -al=-en -ho=-de -ky=-an -s=-va -am=-lo -ty=-a -os=-ia other=other
+  latin                                    6.359       6.427     0.068           -         0.312           60%
+  italian                                  5.077       5.156     0.079           -         0.109           69%
+  german                                   6.368       6.446     0.078           -         0.361           83%
+  czech                                    4.964       4.992     0.028           -         0.146           56%
+  catalan relabeled (control)              5.266       5.459     0.193       15/15         0.000          100%
+  occitan                                  5.238       5.340     0.102           -         0.130           66%
+  greek                                    5.910       6.007     0.097           -         0.189           53%
+  hebrew                                   4.515       4.567     0.052           -         0.171           72%
+  arabic                                   6.199       6.286     0.087           -         0.287           55%
+  generator, spelling classes              7.450       7.493     0.043           -         0.921           83%
+  generator, hashed classes                7.628       7.637     0.008           -         1.090           34%
+  generator, junction only                 7.600       7.646     0.046           -         0.991          143%
+
+model occitan: endings -de -ou -ue -la -un -en -li -e -re -to -ro -nt -eu -do other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  occitan itself (true key)                5.108       5.262     0.154           -
+  Voynich B                                7.909       7.996     0.087           -         1.396           60%
+      key: -dy=other -in=-un -ey=-ou -ar=-en -ol=-re -al=-de -hy=-eu -or=-nt -am=-la -ky=-e -ir=-to -eo=-ro -ty=-do -ly=-li other=-ue
+  Voynich A                                8.740       8.701    -0.040           -         1.791          -71%
+      key: -in=-re -ol=-un -or=-ue -hy=-en -ey=-ou -dy=-de -ar=-la -al=-eu -ho=-nt -ky=-do -s=-e -am=-ro -ty=-to -os=-li other=other
+  latin                                    6.398       6.444     0.046           -         0.351           41%
+  italian                                  5.055       5.115     0.061           -         0.086           53%
+  german                                   6.480       6.527     0.047           -         0.473           50%
+  czech                                    4.906       4.920     0.014           -         0.089           27%
+  catalan                                  5.399       5.470     0.072           -         0.133           37%
+  occitan relabeled (control)              5.108       5.262     0.154       15/15         0.000          100%
+  greek                                    5.928       5.975     0.047           -         0.207           26%
+  hebrew                                   4.471       4.512     0.041           -         0.127           57%
+  arabic                                   6.190       6.261     0.070           -         0.278           44%
+  generator, spelling classes              7.629       7.672     0.043           -         1.100           82%
+  generator, hashed classes                7.800       7.811     0.011           -         1.261           43%
+  generator, junction only                 7.811       7.823     0.012           -         1.202           38%
+
+model greek: endings -ou -ia -ai -ei -to -us -ta -ki -os -na -es -an -as -on other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  greek itself (true key)                  5.721       5.902     0.181           -
+  Voynich B                                7.432       7.542     0.110           -         0.919           76%
+      key: -dy=other -in=-ou -ey=-ia -ar=-ai -ol=-to -al=-ei -hy=-an -or=-os -am=-us -ky=-na -ir=-as -eo=-es -ty=-ki -ly=-on other=-ta
+  Voynich A                                8.149       8.159     0.010           -         1.200           18%
+      key: -in=-ai -ol=-ou -or=-ei -hy=-ia -ey=-ta -dy=-an -ar=-es -al=-us -ho=-to -ky=-na -s=-os -am=-on -ty=-ki -os=-as other=other
+  latin                                    6.237       6.299     0.061           -         0.190           55%
+  italian                                  5.136       5.162     0.026           -         0.167           22%
+  german                                   6.282       6.334     0.052           -         0.276           55%
+  czech                                    4.987       5.006     0.019           -         0.169           38%
+  catalan                                  5.415       5.477     0.062           -         0.149           32%
+  occitan                                  5.263       5.328     0.065           -         0.155           42%
+  greek relabeled (control)                5.721       5.902     0.181       15/15         0.000          100%
+  hebrew                                   4.584       4.610     0.026           -         0.240           36%
+  arabic                                   6.115       6.172     0.057           -         0.203           36%
+  generator, spelling classes              7.173       7.200     0.027           -         0.644           52%
+  generator, hashed classes                7.288       7.290     0.002           -         0.749            8%
+  generator, junction only                 7.318       7.335     0.017           -         0.709           53%
+
+model hebrew: endings -ym -at -ny -mr -al -wr -yv -nh -kl -ky -ty -hm -nv -rc other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  hebrew itself (true key)                 4.344       4.416     0.072           -
+  Voynich B                                8.034       8.146     0.112           -         1.521           77%
+      key: -dy=other -in=-ym -ey=-at -ar=-mr -ol=-yv -al=-al -hy=-nh -or=-hm -am=-ky -ky=-kl -ir=-ty -eo=-rc -ty=-nv -ly=-wr other=-ny
+  Voynich A                                9.033       9.000    -0.033           -         2.084          -59%
+      key: -in=-ym -ol=-ny -or=-mr -hy=-at -ey=-al -dy=-yv -ar=-wr -al=-kl -ho=-nv -ky=-ty -s=-rc -am=-ky -ty=-nh -os=-hm other=other
+  latin                                    6.536       6.574     0.038           -         0.489           34%
+  italian                                  5.120       5.161     0.041           -         0.151           36%
+  german                                   6.538       6.602     0.063           -         0.532           67%
+  czech                                    4.931       4.943     0.012           -         0.114           23%
+  catalan                                  5.508       5.573     0.065           -         0.242           34%
+  occitan                                  5.297       5.385     0.088           -         0.189           57%
+  greek                                    6.062       6.149     0.087           -         0.341           48%
+  hebrew relabeled (control)               4.344       4.416     0.072       15/15         0.000          100%
+  arabic                                   6.405       6.439     0.034           -         0.493           22%
+  generator, spelling classes              7.711       7.740     0.029           -         1.182           55%
+  generator, hashed classes                7.829       7.849     0.020           -         1.290           80%
+  generator, junction only                 7.871       7.895     0.023           -         1.262           72%
+
+model arabic: endings -ia -lh -hm -mn -ma -yn -in -km -an -la -na -ly -ha -tm other
+  text (key fitted on train blocks)    test bits    shuffled      gain   key right bits over own     gain kept
+  arabic itself (true key)                 5.912       6.070     0.158           -
+  Voynich B                                7.312       7.407     0.094           -         0.799           65%
+      key: -dy=other -in=-ia -ey=-hm -ar=-lh -ol=-an -al=-km -hy=-in -or=-yn -am=-mn -ky=-la -ir=-na -eo=-tm -ty=-ha -ly=-ly other=-ma
+  Voynich A                                8.012       7.987    -0.025           -         1.063          -45%
+      key: -in=-lh -ol=-ia -or=-an -hy=-hm -ey=-km -dy=-ma -ar=-mn -al=-yn -ho=-in -ky=-na -s=-la -am=-ha -ty=-tm -os=-ly other=other
+  latin                                    6.265       6.317     0.053           -         0.218           47%
+  italian                                  5.184       5.210     0.025           -         0.216           22%
+  german                                   6.272       6.321     0.048           -         0.265           51%
+  czech                                    5.027       5.046     0.019           -         0.210           38%
+  catalan                                  5.453       5.509     0.056           -         0.188           29%
+  occitan                                  5.331       5.381     0.050           -         0.224           32%
+  greek                                    5.861       5.938     0.078           -         0.139           43%
+  hebrew                                   4.666       4.676     0.009           -         0.322           13%
+  arabic relabeled (control)               5.912       6.070     0.158       15/15        -0.000          100%
+  generator, spelling classes              7.186       7.181    -0.006           -         0.657          -11%
+  generator, hashed classes                7.247       7.271     0.024           -         0.708           97%
+  generator, junction only                 7.273       7.306     0.033           -         0.664          102%

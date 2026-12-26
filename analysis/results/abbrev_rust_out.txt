@@ -1,0 +1,64 @@
+
+Voynich B: 2409 lines of 4+ words, 9.5 words per line
+position  tokens  length  grammar   hapax  unseen cut-short cut-front
+first       2409    4.53    76.0%   25.4%   42.2%      2.7%      5.1%
+second      2409    4.05    87.4%   11.0%   16.8%      1.7%      2.4%
+middle      6639    4.17    86.8%   11.3%   17.7%      1.3%      2.7%
+penult      2409    4.15    85.9%   12.3%   18.1%      1.0%      3.0%
+last        2409    4.14    76.9%   24.2%   39.4%      1.5%      5.6%
+
+Voynich A: 1425 lines of 4+ words, 7.6 words per line
+position  tokens  length  grammar   hapax  unseen cut-short cut-front
+first       1425    4.23    75.9%   28.6%   47.9%      3.2%      6.5%
+second      1425    3.63    82.5%   16.2%   26.2%      2.2%      2.7%
+middle      2592    3.70    84.0%   15.9%   27.3%      2.4%      4.3%
+penult      1425    3.68    81.1%   18.5%   30.6%      2.4%      3.6%
+last        1425    3.80    72.1%   27.9%   42.7%      2.7%      6.2%
+
+nonsense (self-citation, own lines): 2414 lines of 4+ words, 9.5 words per line
+position  tokens  length  grammar   hapax  unseen cut-short cut-front
+first       2414    4.64    69.4%    9.3%   22.5%      1.6%      4.2%
+second      2414    4.72    68.8%   11.4%   23.6%      1.9%      4.4%
+middle      6630    4.67    69.9%   10.2%   22.5%      1.6%      4.0%
+penult      2414    4.66    70.5%    9.8%   21.5%      1.9%      3.7%
+last        2414    4.68    68.8%    9.7%   20.8%      1.4%      3.9%
+
+Caesar wrapped at 56 characters: 2691 lines of 4+ words, 7.6 words per line
+position  tokens  length  grammar   hapax  unseen cut-short cut-front
+first       2691    7.17     nan%   22.8%   41.9%      2.3%      0.7%
+second      2691    6.03     nan%   17.5%   32.9%      2.1%      1.1%
+middle      4890    5.68     nan%   14.9%   29.1%      2.1%      1.0%
+penult      2691    5.88     nan%   16.4%   31.3%      2.7%      1.1%
+last        2691    5.96     nan%   16.7%   31.7%      2.4%      0.9%
+
+Dante wrapped at 56 characters: 9291 lines of 4+ words, 11.0 words per line
+position  tokens  length  grammar   hapax  unseen cut-short cut-front
+first       9291    5.00     nan%   12.3%   20.3%      1.4%      1.3%
+second      9291    3.85     nan%    7.0%   12.1%      1.0%      0.9%
+middle     32420    3.87     nan%    6.5%   12.2%      1.2%      1.0%
+penult      9291    3.95     nan%    7.2%   12.7%      1.2%      0.9%
+last        9291    3.79     nan%    6.1%   11.2%      1.1%      0.8%
+
+Voynich B: endings, share among middle words -> among line-last words (ratio)
+  om 0.0%->1.7% (x65.0)  am 0.5%->15.3% (x27.9)  an 0.1%->0.5% (x3.4)  y 7.4%->17.5% (x2.4)  dy 4.0%->7.4% (x1.8)  chy 1.2%->1.4% (x1.2)  as 0.2%->0.2% (x1.1)  other 9.9%->10.9% (x1.1)  al 6.0%->6.1% (x1.0)  aiiin 0.4%->0.4% (x1.0)  ody 2.3%->2.1% (x0.9)  or 3.4%->3.0% (x0.9)  ain 5.8%->4.6% (x0.8)  ol 7.1%->4.6% (x0.6)  aiin 10.1%->5.9% (x0.6)  os 0.6%->0.3% (x0.6)  edy 13.5%->6.9% (x0.5)  ar 8.4%->4.2% (x0.5)  ey 6.2%->2.8% (x0.4)  shy 0.5%->0.2% (x0.4)  oiin 0.2%->0.1% (x0.4)  eedy 5.8%->2.2% (x0.4)  eey 6.3%->1.7% (x0.3)
+  family a-: share of all words 31.7% middle -> 37.2% last;  its -m member 0.5% -> 15.3%;  other members 31.2% -> 21.8%
+  family o-: share of all words 11.3% middle -> 9.7% last;  its -m member 0.0% -> 1.7%;  other members 11.3% -> 8.0%
+  line-final -m words whose stem also appears mid-line with another a/o ending (stem+iin/in/r/l/s/n): 352 of 434 (81%);  same stem + m mid-line: 200 of 434
+
+Voynich A: endings, share among middle words -> among line-last words (ratio)
+  am 1.1%->7.3% (x6.5)  om 0.6%->3.4% (x5.5)  an 0.5%->1.7% (x3.7)  dy 2.2%->7.5% (x3.4)  ain 1.9%->3.2% (x1.7)  y 10.1%->16.5% (x1.6)  al 3.6%->5.5% (x1.5)  aiin 10.7%->14.9% (x1.4)  ar 4.7%->5.3% (x1.1)  ody 3.9%->4.1% (x1.0)  other 15.8%->16.1% (x1.0)  os 1.4%->0.8% (x0.5)  oiin 0.8%->0.4% (x0.5)  shy 1.4%->0.7% (x0.5)  chy 4.9%->2.2% (x0.5)  ey 5.5%->2.0% (x0.4)  ol 15.9%->4.2% (x0.3)  or 10.2%->2.5% (x0.2)  eey 4.2%->0.6% (x0.2)
+  family a-: share of all words 22.8% middle -> 38.5% last;  its -m member 1.1% -> 7.3%;  other members 21.7% -> 31.2%
+  family o-: share of all words 29.0% middle -> 11.3% last;  its -m member 0.6% -> 3.4%;  other members 28.4% -> 7.9%
+  line-final -m words whose stem also appears mid-line with another a/o ending (stem+iin/in/r/l/s/n): 130 of 163 (80%);  same stem + m mid-line: 79 of 163
+
+Voynich B: stems before line-final -am (369 words), similarity to stems before each ending mid-line (cosine; top stems at line end: -, d, ot, qok, ok, r)
+  aiin 0.94  ar 0.94  al 0.90  am 0.82  ain 0.75  or 0.72  ol 0.72  y 0.56  eedy 0.49  eey 0.47  dy 0.40  edy 0.32  ey 0.23
+  baseline, same ending line end vs mid-line: aiin 0.91  ar 0.85  al 0.87  edy 0.92  y 0.56
+
+Voynich A: stems before line-final -am (104 words), similarity to stems before each ending mid-line (cosine; top stems at line end: d, -, al, ch, ot, s)
+  aiin 0.91  ain 0.89  al 0.85  ar 0.81  am 0.81  dy 0.45  or 0.43  ol 0.41  y 0.32  eey 0.24  eedy 0.22  ey 0.16  edy 0.02
+  baseline, same ending line end vs mid-line: aiin 0.99  ar 0.70  al 0.87  edy 0.00  y 0.85
+Voynich B: stems before line-final -y (422 words) vs stems before mid-line endings: al 0.62  aiin 0.61  ar 0.56  y 0.56  eedy 0.50  eey 0.45  ol 0.42  edy 0.24  dy 0.24  ey 0.16
+Voynich B: stems before line-final -dy (179 words) vs stems before mid-line endings: ol 0.76  dy 0.68  ar 0.59  aiin 0.56  al 0.46  y 0.34  ey 0.29  edy 0.27  eey 0.17  eedy 0.10
+Voynich A: stems before line-final -y (235 words) vs stems before mid-line endings: y 0.85  ar 0.41  dy 0.35  eey 0.35  al 0.33  ey 0.33  ol 0.26  eedy 0.19  aiin 0.16  edy 0.06
+Voynich A: stems before line-final -dy (107 words) vs stems before mid-line endings: dy 0.97  ar 0.61  y 0.50  ol 0.29  al 0.23  aiin 0.18  eey 0.06  ey 0.06  eedy 0.05  edy 0.00

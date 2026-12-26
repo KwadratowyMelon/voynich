@@ -1,0 +1,80 @@
+seed 1  KNOWN Italian codebook        Ita-70%  | TEST bits/word 4.11  word-order gain +0.453  | true text: 4.73, gain +0.863 | words decoded right: 31%
+seed 1                                test sample: · e l di che · · · piu che · de l · · non e · e poi che non si m per che che ·
+seed 1  NONSENSE self-citation        Italian  | TEST bits/word 4.10  word-order gain +0.006
+seed 1                                test sample: si · e la per che che si · · ne che e si non la che e per la di l che che e qual e la
+seed 1  VOYNICH B                     Italian  | TEST bits/word 4.44  word-order gain +0.067
+seed 1                                test sample: · · · · a la l ogne · · io · · e e de e · e a · · l · · e · ·
+seed 1  VOYNICH A                     Italian  | TEST bits/word 4.23  word-order gain +0.004
+seed 1                                test sample: · · che che fu mia a · la · a per · · · · non tutti e · e · l · l si · per
+seed 1  KNOWN Italian homophonic book Ita-70%  | TEST bits/word 3.81  word-order gain +0.400  | true text: 4.73, gain +0.881 | words decoded right: 45%
+seed 1                                test sample: · e l un che · · · quella che · de l · · non e · a quel che · si com pero che che ·
+seed 1  NONSENSE grille               Italian  | TEST bits/word 2.59  word-order gain +0.001
+seed 1                                test sample: · · e · · la si · · · · del · · e non piu · · · · la · che · · · ·
+seed 1  VOYNICH B                     German   | TEST bits/word 4.96  word-order gain +0.055
+seed 1                                test sample: · · · · auf mein die mit · · was · · und die auf ich · und in · · das · · du · ·
+seed 1  KNOWN Latin codebook          Lat-1st  | TEST bits/word 3.86  word-order gain +0.165  | true text: 4.21, gain +0.370 | words decoded right: 14%
+seed 1                                test sample: in eo ut sibi se galliam · et · · · in castra · et · obsides quos et in eius et in · et periculo in ·
+seed 1  VOYNICH B                     Latin    | TEST bits/word 5.06  word-order gain +0.055
+seed 1                                test sample: · · · · ut ex in bellum · · non · · cum et quo qui · cum atque · · ad · · esse · ·
+seed 1  VOYNICH A                     Latin    | TEST bits/word 4.75  word-order gain +0.055
+seed 1                                test sample: · · se ad eum bellum et · propter · et cum · · · · se ex ut · et · in · in ad · cum
+seed 2  KNOWN Italian codebook        Ita-70%  | TEST bits/word 4.11  word-order gain +0.406  | true text: 4.73, gain +0.876 | words decoded right: 30%
+seed 2                                test sample: · e l un che · · · piu che · de l · · non e · e poi che non si com si che che ·
+seed 2  NONSENSE self-citation        Italian  | TEST bits/word 4.08  word-order gain +0.014
+seed 2                                test sample: non · e che per che che non · · se si e non li che che e di la a a che che di se e la
+seed 2  VOYNICH B                     Italian  | TEST bits/word 4.43  word-order gain +0.035
+seed 2                                test sample: · · · · si che la mi · · l · · e a quel a · e si · · l · · e · ·
+seed 2  VOYNICH A                     Italian  | TEST bits/word 4.22  word-order gain +0.009
+seed 2                                test sample: · · di che si mi a · si · a che · · · · da s di · si · l · la la · che
+seed 2  KNOWN Italian homophonic book Ita-70%  | TEST bits/word 3.81  word-order gain +0.394  | true text: 4.73, gain +0.870 | words decoded right: 46%
+seed 2                                test sample: · e l un che · · · poi che · de l · · non e · a pero che · si che si che come ·
+seed 2  NONSENSE grille               Italian  | TEST bits/word 2.60  word-order gain +0.005
+seed 2                                test sample: · · e · · la e · · · · le · · in e non · · · · che · che · · · ·
+seed 2  VOYNICH B                     German   | TEST bits/word 4.95  word-order gain +0.036
+seed 2                                test sample: · · · · sich der das im · · ihr · · mit und in ich · mit in · · der · · mir · ·
+seed 2  KNOWN Latin codebook          Lat-1st  | TEST bits/word 3.89  word-order gain +0.165  | true text: 4.21, gain +0.395 | words decoded right: 17%
+seed 2                                test sample: in eos ad suos ex sine · et · · · ad aut · et · apud eum et ad a et in · et sua in ·
+seed 2  VOYNICH B                     Latin    | TEST bits/word 5.07  word-order gain +0.059
+seed 2                                test sample: · · · · caesar est in parte · · ex · · et ab qui in · et quod · · in · · quod · ·
+seed 2  VOYNICH A                     Latin    | TEST bits/word 4.75  word-order gain +0.077
+seed 2                                test sample: · · in ad se hominum et · propter · et et · · · · se fuit eo · et · se · in quam · cum
+seed 3  KNOWN Italian codebook        Ita-70%  | TEST bits/word 4.10  word-order gain +0.438  | true text: 4.73, gain +0.867 | words decoded right: 26%
+seed 3                                test sample: · e la su che · · · per che · de la · · non e · e poi che l si va per che che ·
+seed 3  NONSENSE self-citation        Italian  | TEST bits/word 4.12  word-order gain -0.004
+seed 3                                test sample: l · di che si che che l · · se la e l la l che che di la di per che che si che di la
+seed 3  VOYNICH B                     Italian  | TEST bits/word 4.41  word-order gain +0.075
+seed 3                                test sample: · · · · a la l il · · s · · e e de e · e a · · l · · e · ·
+seed 3  VOYNICH A                     Italian  | TEST bits/word 4.21  word-order gain +0.003
+seed 3                                test sample: · · e e che questo che · la · che che · · · · che disse di · che · l · la non · per
+seed 3  KNOWN Italian homophonic book Ita-70%  | TEST bits/word 3.82  word-order gain +0.395  | true text: 4.73, gain +0.875 | words decoded right: 46%
+seed 3                                test sample: · e l · che · · · si che · de l · · non e · a tanto che qui si nel poi che che ·
+seed 3  NONSENSE grille               Italian  | TEST bits/word 2.61  word-order gain +0.008
+seed 3                                test sample: · · o · · suo cosi · · · · la · · si che qual · · · · non · a · · · ·
+seed 3  VOYNICH B                     German   | TEST bits/word 4.96  word-order gain +0.061
+seed 3                                test sample: · · · · auf wir die vom · · s · · mephistopheles und aus nicht · mephistopheles in · · der · · und · ·
+seed 3  KNOWN Latin codebook          Lat-1st  | TEST bits/word 3.89  word-order gain +0.152  | true text: 4.21, gain +0.386 | words decoded right: 12%
+seed 3                                test sample: in de qui possent cum solum · et · · · in ad · et · magnum eorum et in re et in · et quos in ·
+seed 3  VOYNICH B                     Latin    | TEST bits/word 5.04  word-order gain +0.065
+seed 3                                test sample: · · · · et in in causa · · iis · · qui ut ut neque · qui et · · in · · quod · ·
+seed 3  VOYNICH A                     Latin    | TEST bits/word 4.75  word-order gain +0.028
+seed 3                                test sample: · · et ad caesarem rhenum ut · esset · ut cum · · · · se illi a · atque · quod · in in · si
+seed 4  KNOWN Italian codebook        Ita-70%  | TEST bits/word 4.12  word-order gain +0.436  | true text: 4.73, gain +0.868 | words decoded right: 29%
+seed 4                                test sample: · e l di che · · · piu che · de l · · non e · e poi che non si com per che che ·
+seed 4  NONSENSE self-citation        Italian  | TEST bits/word 4.10  word-order gain +0.016
+seed 4                                test sample: che · a si non che che che · · che si e che ne che che si di che di si che che per si a che
+seed 4  VOYNICH B                     Italian  | TEST bits/word 4.44  word-order gain +0.066
+seed 4                                test sample: · · · · de la l il · · si · · e e de e · e a · · di · · e · ·
+seed 4  VOYNICH A                     Italian  | TEST bits/word 4.24  word-order gain +0.010
+seed 4                                test sample: · · di che si lor e · nel · e che · · · · ne ch si · la · l · la e · e
+seed 4  KNOWN Italian homophonic book Ita-70%  | TEST bits/word 3.80  word-order gain +0.381  | true text: 4.73, gain +0.870 | words decoded right: 30%
+seed 4                                test sample: · e l qual che · · · piu che · de la · · non e · e per che tutto si poco per che che ·
+seed 4  NONSENSE grille               Italian  | TEST bits/word 2.61  word-order gain +0.001
+seed 4                                test sample: · · e · · s e · · · · le · · si di noi · · · · ma · che · · · ·
+seed 4  VOYNICH B                     German   | TEST bits/word 4.96  word-order gain +0.069
+seed 4                                test sample: · · · · in der das zum · · so · · ist die aus ihr · ist in · · die · · wie · ·
+seed 4  KNOWN Latin codebook          Lat-1st  | TEST bits/word 3.86  word-order gain +0.184  | true text: 4.21, gain +0.387 | words decoded right: 15%
+seed 4                                test sample: in eo in facere ad castra · et · · · in eos · et · per fidem et in ex et in · et propter in ·
+seed 4  VOYNICH B                     Latin    | TEST bits/word 5.04  word-order gain +0.072
+seed 4                                test sample: · · · · qui est in suo · · in · · se ab et ex · se quod · · in · · et · ·
+seed 4  VOYNICH A                     Latin    | TEST bits/word 4.71  word-order gain +0.061
+seed 4                                test sample: · · quod ad eum id et · propter · et et · · · · se in de · cum · cum · et ad · cum

@@ -1,0 +1,30 @@
+CONTROL Latin 2-letter + 0% nulls       Lat-1st  nulls called by round 2% 0% 0% 0% test 0% | train H 3.10 | TEST, nulls removed: H 3.10 gain(word order) +0.275 dict/1000ch   3.4 | TEST as is: gain +0.276 dict   3.1
+                                                test sample: acelivitaticoletenaserererereviteremutereconetatirepasereciteterecetamimusapitereresupitiseraretisilereteterenonareterin
+CONTROL Latin 2-letter + 40% nulls      Lat-1st  nulls called by round 3% 1% 1% 1% test 0% | train H 3.17 | TEST, nulls removed: H 3.18 gain(word order) +0.020 dict/1000ch   1.9 | TEST as is: gain +0.006 dict   1.8
+                                                test sample: isetesadiletecerunetererinererasitatinatisusitatiratisereratitepitimepeneruserumasinanetitisinerititereritereretisecuter
+CONTROL Latin homoph 2-letter + 30% nullsLat-1st  nulls called by round 3% 1% 0% 0% test 0% | train H 3.19 | TEST, nulls removed: H 3.23 gain(word order) +0.050 dict/1000ch   2.9 | TEST as is: gain +0.043 dict   2.9
+                                                test sample: asesatiteneterititerimatemesinatutumesererisutasinenutiriterenemumatimuteritulereritisarerinaterimutisitimimereratumidit
+CONTROL Italian 2-letter + 20% nulls    Ita-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 3.34 | TEST, nulls removed: H 3.35 gain(word order) +0.044 dict/1000ch   0.5 | TEST as is: gain +0.035 dict   0.5
+                                                test sample: ranosetosifesirataropilanelatirepireranorirotoselotadisemacosemediranolocoseralatasisiredicoserudidimipiroconemalotarati
+CONTROL Italian homoph 2-letter + 0% nullsIta-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 3.31 | TEST, nulls removed: H 3.33 gain(word order) +0.184 dict/1000ch   1.2 | TEST as is: gain +0.188 dict   1.2
+                                                test sample: esemecemaridinotedisosilavagatosereneceroditirolaparerovaconalalalinosuratisilatosolapenovaroritasivadititocesetiticotis
+CONTROL Latin 2-letter + 20% nulls      Lat-1st  nulls called by round 3% 0% 0% 0% test 0% | train H 3.15 | TEST, nulls removed: H 3.16 gain(word order) +0.093 dict/1000ch   2.2 | TEST as is: gain +0.075 dict   2.1
+                                                test sample: erenerisetitabetusisisetitaresecisinitutinitisitovelereraserititurecasetumereneritureneresarecinaseserutitutasesereratir
+CONTROL Latin homoph 2-letter + 0% nullsLat-1st  nulls called by round 2% 0% 0% 0% test 0% | train H 3.13 | TEST, nulls removed: H 3.14 gain(word order) +0.184 dict/1000ch   2.7 | TEST as is: gain +0.168 dict   2.7
+                                                test sample: enireseseseneratiresitutamitiserimibinanerarereminesimineritaninituseseseneramitureneretitatisereratisitimareratitanerar
+CONTROL Latin homoph 2-letter + 40% nullsLat-1st  nulls called by round 3% 1% 0% 0% test 0% | train H 3.19 | TEST, nulls removed: H 3.19 gain(word order) +0.031 dict/1000ch   3.0 | TEST as is: gain +0.019 dict   2.9
+                                                test sample: odinaretesasaniturititerititereraresesererenaretaneratiterosiberemisiliteratumaresarineserepitiresatatesatinesireravitit
+CONTROL Italian 2-letter + 30% nulls    Ita-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 3.39 | TEST, nulls removed: H 3.40 gain(word order) +0.024 dict/1000ch   0.2 | TEST as is: gain +0.017 dict   0.1
+                                                test sample: lotonepicaliporalotadariderasotalatononodiladivecarerodisasereretavememinarelepelorasenolapatagecorademireditesapanosesi
+CONTROL Italian homoph 2-letter + 20% nullsIta-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 3.33 | TEST, nulls removed: H 3.35 gain(word order) +0.026 dict/1000ch   0.9 | TEST as is: gain +0.030 dict   0.9
+                                                test sample: nedilanilogacorerenilosevisenonaloraredinorerilasirimopatemipataconedisesicanesemetaconacominanecocotolonisuratedimenero
+CONTROL Latin 2-letter + 30% nulls      Lat-1st  nulls called by round 3% 1% 1% 1% test 1% | train H 3.21 | TEST, nulls removed: H 3.23 gain(word order) +0.033 dict/1000ch   2.6 | TEST as is: gain +0.014 dict   2.5
+                                                test sample: etideretiniriterarinemarimipenararumidosisetaratenitaretetinonitamureterisaratitinetetasiseterinatareteremetitisarumecer
+CONTROL Latin homoph 2-letter + 20% nullsLat-1st  nulls called by round 3% 0% 0% 0% test 0% | train H 3.09 | TEST, nulls removed: H 3.11 gain(word order) +0.072 dict/1000ch   2.4 | TEST as is: gain +0.072 dict   2.5
+                                                test sample: erenerusetitibetisusisetitaceseritunititusitusitecelererasecititureratotumeceneraticeseresacerinateserutitutasetoreratar
+CONTROL Italian 2-letter + 0% nulls     Ita-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 2.95 | TEST, nulls removed: H 2.95 gain(word order) +1.679 dict/1000ch  50.1 | TEST as is: gain +1.654 dict  50.0
+                                                test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesuelequelgiovannicheprendervuoliiodicononmarianonhannoina
+CONTROL Italian 2-letter + 40% nulls    Ita-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 3.40 | TEST, nulls removed: H 3.41 gain(word order) +0.010 dict/1000ch   0.5 | TEST as is: gain +0.012 dict   0.5
+                                                test sample: telatarenodimemaneronaresisolalanarapalatopevecicovecacocilepamelesotemarinacinilaralalacisesonedovemenatepeladoperacidi
+CONTROL Italian homoph 2-letter + 30% nullsIta-70%  nulls called by round 1% 0% 0% 0% test 0% | train H 3.36 | TEST, nulls removed: H 3.39 gain(word order) +0.009 dict/1000ch   0.2 | TEST as is: gain -0.004 dict   0.2
+                                                test sample: coleremilolimesonocodosidinosecalocelarodicadiditonenedivomesisecoreresipasecamenanovepocamocogitafederisidicavomopamemi

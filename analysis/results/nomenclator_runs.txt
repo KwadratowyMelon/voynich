@@ -1,0 +1,25 @@
+CONTROL Latin nomenclator    spelled-out words kept: 4949, 18 pages
+CONTROL Italian nomenclator  spelled-out words kept: 7785, 29 pages
+NONSENSE self-citation       spelled-out words kept: 8946, 33 pages
+VOYNICH B                    spelled-out words kept: 7749, 28 pages
+VOYNICH A                    spelled-out words kept: 4122, 15 pages
+CONTROL Latin nomenclator   Lat-1st glyph             25 | train H 2.95 | TEST H 2.94  gain(word order) +0.006  gain(all order) +2.661  dict hits/1000ch  18.3 (x116.67 vs shuffled)
+                            test sample: exanimatosvulneribusqueconfectosatrebatesobveneratcompuleruntconantesinsecutigladiispbpqimpeditaminterfeceruntdubitaveruntiniquumprogressiresistentesredintegrat
+NONSENSE self-citation      Italian glyph             27 | train H 3.57 | TEST H 3.62  gain(word order) -0.007  gain(all order) +1.283  dict hits/1000ch   1.9 (x3.43 vs shuffled)
+                            test sample: trtriopdatisenaidsttiseggrotsticopraisenaisenatriseggrcopdatrisenatrisenaicopdarionosoncopiatiseggrtrtrirenatiopraiosisictrtrisenaicotttiseggrtrtristricotttictr
+VOYNICH B                   German  glyph             32 | train H 3.36 | TEST H 3.37  gain(word order) +0.012  gain(all order) +1.127  dict hits/1000ch   9.5 (x6.85 vs shuffled)
+                            test sample: ersentiererestinsefsegenieselenierleinsererserlerserreehhrenentstintiehrenierteeritbenserleingtbeselrrereseltenegeerelereselerserrenestutegerselteeginseeesunedt
+CONTROL Italian nomenclator Ita-70% glyph             25 | train H 3.15 | TEST H 3.14  gain(word order) +0.002  gain(all order) +2.276  dict hits/1000ch  34.4 (x69.00 vs shuffled)
+                            test sample: uraumdubbiosommopingecollocolloinvitaassicurareverenzadimandarviveritaoscuravosapersodisfarvivotimanchibenistaterasienparviguardopienifavilledivinivintadierenip
+VOYNICH B                   Latin   glyph             32 | train H 3.56 | TEST H 3.59  gain(word order) +0.029  gain(all order) +1.149  dict hits/1000ch   0.9 (x2.71 vs shuffled)
+                            test sample: anteritenanutitstertecertuterustenmatsterantermanternieoorususititsiteorusteniuentitustermaticituternranuteriisacuareranuteranternisatipiicanteriiactstauitpladi
+VOYNICH A                   Latin   glyph             32 | train H 3.71 | TEST H 3.70  gain(word order) +0.019  gain(all order) +1.199  dict hits/1000ch   1.6 (x8.00 vs shuffled)
+                            test sample: arteacertaletarestacieslataeniioresapeerebtieoceraterietartiescrumteretaetetatretartetanteatreaeusensatrcaetiadeaerureriiopertetaerumtenenspertiepeiiapeariiapei
+NONSENSE self-citation      Latin   glyph             27 | train H 3.66 | TEST H 3.71  gain(word order) -0.002  gain(all order) +1.109  dict hits/1000ch   1.4 (x17.50 vs shuffled)
+                            test sample: ititaensciaruscasriiarummneiriatenttaruscaruscitarummntenscitaruscitaruscatensctaeserestenaciarummnititatusciaentcaeraratititaruscateiiiarummnititaritateiiiatit
+VOYNICH B                   Italian glyph             32 | train H 3.64 | TEST H 3.61  gain(word order) +0.027  gain(all order) +1.252  dict hits/1000ch   3.6 (x4.73 vs shuffled)
+                            test sample: ancositonanecitrcorcomostecolertontatrcosancostancosneossserericitritossertonieontipercostatrmipecolnsanecolierameasolanecolancosneracidiemancolieamtrcaeecduavi
+VOYNICH A                   Italian glyph             32 | train H 3.59 | TEST H 3.60  gain(word order) +0.029  gain(all order) +1.226  dict hits/1000ch   2.8 (x5.40 vs shuffled)
+                            test sample: asteacestamerasentacienmaraeriiavenadeesebtieocesatesierastiencsonteseraeteratserasteratteatseaeonernarscaetiapeaesolesiiadesteraesoltererndestiedeiiadeasiiadei
+NONSENSE self-citation      German  glyph             27 | train H 3.33 | TEST H 3.32  gain(word order) -0.003  gain(all order) +1.202  dict hits/1000ch  13.1 (x7.09 vs shuffled)
+                            test sample: trtreehdstenensednttenellietntegehrsenensenenstrenelligehdstrenenstrenensegehdsreenenengehestenellitrtrerensteehrseenenegtrtrenensegetttenellitrtrentregetttegtr

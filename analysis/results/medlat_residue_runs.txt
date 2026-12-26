@@ -1,0 +1,72 @@
+GENERATOR efit_grammar seed 101medlat  glyph             28 | train H 3.39 | TEST H 3.40  gain(word order) +0.118  gain(all order) +1.344  dict hits/1000ch   1.6 (x5.07 vs shuffled)
+                            test sample: reisstrenorenerinpreisteistasturastasriteneasturasturinporaetiturtaseteasetisturisetaturiteoneetaturindeasristureaetristurereistaseturiseturinetiseturinetaeture
+                            dict hits from: istis 68%, paste 11%, pasta 4%
+GENERATOR efit_grammar seed 101medlat  prefix+suffix    682 | train H 3.37 | TEST H 3.68  gain(word order) +0.034  gain(all order) +1.142  dict hits/1000ch   0.3 (x0.86 vs shuffled)
+                            test sample: minetesamesarededeseremetenaecarienaretetaposeretedecorisecumeratitatitaricoricoturosearipituritarerenumumeairieresumitetiritarirearicuranimisamanitacunatitidit
+                            dict hits from: tamen 40%, potes 20%, nimis 20%
+GENERATOR gfit_grammar seed 101medlat  glyph             28 | train H 3.40 | TEST H 3.37  gain(word order) +0.131  gain(all order) +1.295  dict hits/1000ch   7.0 (x26.58 vs shuffled)
+                            test sample: etsaletuoaetitametetametieiaeturisatenetsturtatummetsenistaeruooreturetsametunistametenruretiierurtsaletuametiametsentseretisameturisameturialetucuretisaturetia
+                            dict hits from: tamen 57%, etiam 26%, aliis 3%
+GENERATOR gfit_grammar seed 101medlat  prefix+suffix    731 | train H 3.37 | TEST H 3.65  gain(word order) +0.060  gain(all order) +1.109  dict hits/1000ch   0.4 (x4.50 vs shuffled)
+                            test sample: seaseraeeruetiresanonutisealuriinomearereliseeliinoserisetelireseacitureemigiseinoseociseracerenerapanerateretisenecilapanetatunucinoserereracisisatereletearere
+                            dict hits from: salis 37%, etiam 25%, debet 12%
+GENERATOR jfit_junction seed 101medlat  glyph             29 | train H 3.43 | TEST H 3.44  gain(word order) +0.106  gain(all order) +1.298  dict hits/1000ch   6.8 (x60.20 vs shuffled)
+                            test sample: mendaetureteisaturerentamelisamestetsetietoametaentiacetsenturtantietoantsetoamentametturururetsetoataesetstunetelettiaetaentaisameltaetatditaetatisaisaesetsene
+                            dict hits from: tamen 63%, etiam 21%, pista 4%
+GENERATOR jfit_junction seed 101medlat  prefix+suffix    670 | train H 3.40 | TEST H 3.68  gain(word order) +0.062  gain(all order) +1.127  dict hits/1000ch   0.9 (x2.83 vs shuffled)
+                            test sample: retisatemisisesneuecusadidideeemecrimiedeisasaesmesarodeneirosaediresanerneridedosarepetinetinepetilisaeadimamoretesededetitadinocutesateenetisitedinomitecunecu
+                            dict hits from: aliter 18%, totum 12%, sicut 12%
+VOYNICH B seed 101          medlat  glyph             31 | train H 3.34 | TEST H 3.32  gain(word order) +0.149  gain(all order) +1.431  dict hits/1000ch   2.1 (x14.71 vs shuffled)
+                            test sample: disturmeturatumdistacuoristaadistaaditamedaitacuruooriststametstaetstacuraststametstaeruorsunacistadituredurturiseneditaetstaeturistaatstaetitaiapsetametstatsac
+                            dict hits from: tamen 47%, etiam 14%, istis 11%
+VOYNICH B seed 101          medlat  prefix+suffix    528 | train H 3.37 | TEST H 3.54  gain(word order) +0.145  gain(all order) +1.336  dict hits/1000ch   1.9 (x6.00 vs shuffled)
+                            test sample: siriloassatenenamataaserenelistereciitebisilitenanemitedenaoreleadicimisitosiletorerereredemutisiremotelitemocipalitesadetelitalipomosedetemeiiinemossairosabela
+                            dict hits from: aliter 24%, salis 19%, sicut 9%
+GENERATOR efit_grammar seed 102medlat  glyph             28 | train H 3.38 | TEST H 3.39  gain(word order) +0.124  gain(all order) +1.268  dict hits/1000ch   7.0 (x31.20 vs shuffled)
+                            test sample: entisaenurerureturentsantiaisameisaisetaturisameisameturceitatameristanistatsametitaiametancurtaiametuorisetsameritaetsamenentsaiitametstametunatstametunaitamer
+                            dict hits from: tamen 74%, etiam 16%, istis 2%
+GENERATOR efit_grammar seed 102medlat  prefix+suffix    682 | train H 3.35 | TEST H 3.65  gain(word order) +0.046  gain(all order) +1.131  dict hits/1000ch   0.8 (x5.33 vs shuffled)
+                            test sample: sinatetasesirepelenemetetusaetamieseretecaponeretuletumitetusemetitatitamitumituramitealipitaritamemesatateaimiemetatitecisiramiresmiturasilitisesitituricicidit
+                            dict hits from: tamen 20%, potes 20%, debet 13%
+GENERATOR gfit_grammar seed 102medlat  glyph             28 | train H 3.59 | TEST H 3.54  gain(word order) +0.111  gain(all order) +1.390  dict hits/1000ch   0.7 (x4.38 vs shuffled)
+                            test sample: astipacuoiastrinasacinastatiasuletisamastrumrirumnactametrialuoolaculastinasumetrinaramlumasttalumctipacuinactinactamstalasttinasuletinasuleipasudumasttisumasti
+                            dict hits from: etiam 58%, malum 17%, istis 8%
+GENERATOR gfit_grammar seed 102medlat  prefix+suffix    731 | train H 3.35 | TEST H 3.63  gain(word order) +0.099  gain(all order) +1.175  dict hits/1000ch   0.3 (x2.00 vs shuffled)
+                            test sample: seesupeaenautimitetanatiseetariinadeemamimisaeroinasanisatiliceseesaminaetorabeinaseisasereruretanedetacerenamisetalitedetateritalinaserecerelisitesucetutuereme
+                            dict hits from: salis 40%, sicut 20%, nimis 20%
+GENERATOR jfit_junction seed 102medlat  glyph             29 | train H 3.37 | TEST H 3.37  gain(word order) +0.114  gain(all order) +1.325  dict hits/1000ch   5.2 (x38.67 vs shuffled)
+                            test sample: meniaetureteisaturerentamedisamestetsetsetoametaentiacetsenturtantsetoantsetoamentamettururuletsetoataesetstunetedettsaetaentaisamedtaetatistaetatisaisaesetsene
+                            dict hits from: tamen 82%, pista 7%, etiam 4%
+GENERATOR jfit_junction seed 102medlat  prefix+suffix    670 | train H 3.38 | TEST H 3.68  gain(word order) +0.045  gain(all order) +1.161  dict hits/1000ch   0.3 (x1.75 vs shuffled)
+                            test sample: tetimucatimosetnauelisepadideeeteslidiedeesumaattemaseranaacemaadirenanetnarideremacebatanatinatetisinaeediduneretemecadetatudinelitemataanetimotedineditelinali
+                            dict hits from: simul 16%, salis 16%, modum 16%
+VOYNICH B seed 102          medlat  glyph             31 | train H 3.52 | TEST H 3.51  gain(word order) +0.081  gain(all order) +1.460  dict hits/1000ch  10.6 (x74.29 vs shuffled)
+                            test sample: sterumdirumarulstenatuomperaasteraastradisapratumuoomteceradiceraineratumaeneradiceraimuoteusatterastrumisumrumteisistrainerairumteraaneraictraoareiradicerareat
+                            dict hits from: radice 59%, inter 8%, misce 8%
+VOYNICH B seed 102          medlat  prefix+suffix    528 | train H 3.34 | TEST H 3.51  gain(word order) +0.146  gain(all order) +1.320  dict hits/1000ch   1.1 (x6.00 vs shuffled)
+                            test sample: tiralaasnoteseserateoseresemisberecoitebitilitupesenitedepeureleepicosinitusiluturerurerepedutinosemutelitepicotalitesaderelitamisinanatetemeiiipemusnoirinapera
+                            dict hits from: aliter 21%, sicut 13%, salis 13%
+GENERATOR efit_grammar seed 103medlat  glyph             28 | train H 3.39 | TEST H 3.40  gain(word order) +0.119  gain(all order) +1.351  dict hits/1000ch   1.6 (x5.92 vs shuffled)
+                            test sample: reisstrenorenerinpreisteistasturastasriteneasturasturinporaetiturtaseteasetisturisetaturiteoneetaturindeasristureaetristurereistaseturiseturinetiseturinetaeture
+                            dict hits from: istis 68%, paste 11%, pasta 4%
+GENERATOR efit_grammar seed 103medlat  prefix+suffix    682 | train H 3.37 | TEST H 3.67  gain(word order) +0.048  gain(all order) +1.176  dict hits/1000ch   1.2 (x11.50 vs shuffled)
+                            test sample: metesisimapataranedinararisieleneamoterelitudeterinalinasalimanoreremerenalinalitinasaisesatiterenanemisisaienaanesisemitacetenetennalitomesesamomemalitatetarer
+                            dict hits from: salis 22%, tamen 18%, totum 4%
+GENERATOR gfit_grammar seed 103medlat  glyph             28 | train H 3.42 | TEST H 3.40  gain(word order) +0.113  gain(all order) +1.345  dict hits/1000ch   9.6 (x48.67 vs shuffled)
+                            test sample: etiasetuoaetitametetametieiaeturciatenetiturtatummetiencitaeruooreturetiametuncitametenruretiierurtiasetuametiametientieretiiameturciameturcasetusuretiiaturetia
+                            dict hits from: etiam 55%, tamen 41%, unciam 0%
+GENERATOR gfit_grammar seed 103medlat  prefix+suffix    731 | train H 3.33 | TEST H 3.60  gain(word order) +0.084  gain(all order) +1.225  dict hits/1000ch   0.5 (x5.00 vs shuffled)
+                            test sample: teatepaeedoutirinetasasiteeloliinatearerimiteeleinateditesisiseteelimideecelaseinateulitereperetadesetaseredemitetacimesetataricocinatereserecitinedusemetuarere
+                            dict hits from: modis 22%, totum 11%, salis 11%
+GENERATOR jfit_junction seed 103medlat  glyph             29 | train H 3.56 | TEST H 3.58  gain(word order) +0.087  gain(all order) +1.349  dict hits/1000ch   1.3 (x4.83 vs shuffled)
+                            test sample: nameiasumaraetisumalamsinapetinatrastastaseinariamseidastamrumrimstaseimstaceinamsinascululumastaseiriatastrumasaparstiariamrietinapsiarisetriaricetietiatastama
+                            dict hits from: etiam 57%, malum 17%, alias 7%
+GENERATOR jfit_junction seed 103medlat  prefix+suffix    670 | train H 3.35 | TEST H 3.66  gain(word order) +0.064  gain(all order) +1.157  dict hits/1000ch   0.4 (x4.50 vs shuffled)
+                            test sample: cetitanetitunelseeemonodadideeemesliliedeinetuelteturetesearetuedirenotaxserideteturametasetiteratisinoaodicemeratatecedetatedisemitatuteesatitutadisalitamosemo
+                            dict hits from: misce 25%, tamen 12%, salis 12%
+VOYNICH B seed 103          medlat  glyph             31 | train H 3.52 | TEST H 3.52  gain(word order) +0.094  gain(all order) +1.463  dict hits/1000ch   4.4 (x27.25 vs shuffled)
+                            test sample: stumandimanemanstonepaintumeestumeestmedisetmepanaiintucumedicumeinumepaneunumedicumeinaibuaseptumestmanisanmantoisistmeinumeimantumeenumeictmereruimedicumemoep
+                            dict hits from: comedi 57%, dictum 13%, istis 8%
+VOYNICH B seed 103          medlat  prefix+suffix    528 | train H 3.31 | TEST H 3.47  gain(word order) +0.143  gain(all order) +1.379  dict hits/1000ch   1.8 (x5.86 vs shuffled)
+                            test sample: mirimaeinatenenuretuateretelisberepoitebisimitetutelitetebuuremeumiposinisutimeturerareretebatinotetutemitepiponemiteteteremitelicilasasetemeiiibetuinairinenere
+                            dict hits from: ponas 30%, aliter 22%, potes 20%

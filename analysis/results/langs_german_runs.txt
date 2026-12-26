@@ -1,0 +1,20 @@
+CONTROL glyph-subst         german  glyph             26 | train H 2.85 | TEST H 2.88  gain(word order) +1.221  gain(all order) +2.867  dict hits/1000ch  52.7 (x210.22 vs shuffled)
+                            test sample: rkatzinundlatsiedurchsehensiehdurchdassieberkennstdudendiebunddarfstihnnichtnennenmephistophelessichdemfeuernaherndunddiesertopfkaterundkatzinderalbernetropferk
+NONSENSE self-citation      german  prefix+suffix    758 | train H 3.33 | TEST H 3.60  gain(word order) +0.035  gain(all order) +1.024  dict hits/1000ch   4.3 (x2.37 vs shuffled)
+                            test sample: ieinhenereieneieiedereleieieinrereiestrehererenehehestnedegereieierestererererestrereienenestnerenererererereneeiestnereseiestinhereseherererenenedereherertrene
+VOYNICH B                   german  word             930 | train H 3.65 | TEST H 4.62  gain(word order) +0.039  gain(all order) +0.004  dict hits/1000ch   0.6 (x0.46 vs shuffled)
+                            test sample: motderegnilindetehkeigemanrdeeaaneeeaenehedeheemhhtseenrnteeiieisteeeiutanseahneaettrnsneetennniendehidbrrnetsirshshdesendeehineeewieeeenefheedieemersrsendbhrrs
+NONSENSE self-citation      german  word            1308 | train H 3.57 | TEST H 4.59  gain(word order) +0.003  gain(all order) +0.017  dict hits/1000ch   2.5 (x1.29 vs shuffled)
+                            test sample: rhegieererernieesinieerheieseerneinnenieesrgirneneneernigeeeihentnreeerenesherieinndnssihehninheeddnnistsiesndenedieiesneeengueinnieiasirneenieieerisedsnnnnaine
+CONTROL homophonic          german  prefix+suffix     78 | train H 3.27 | TEST H 3.27  gain(word order) +0.836  gain(all order) +1.808  dict hits/1000ch  12.6 (x12.00 vs shuffled)
+                            test sample: meheieroheilieweielerelerewerdieichdinitfescharzinkonnsernuniereinslitsoseszinindeseinhabendiedeneinmeinkarzreinmeseiningnieneueilgescieltundnilleneiehereindere
+VOYNICH B                   german  glyph             31 | train H 3.26 | TEST H 3.25  gain(word order) +0.012  gain(all order) +1.247  dict hits/1000ch  14.8 (x5.98 vs shuffled)
+                            test sample: steiergeiernierstehnmeurdeinnsteinnstingesndinmereuurteseingeseineheinmerneheingeseinereuoeennmteinstiereserierteenebtineheineierteinnheinestinfnueeingeseinienm
+CONTROL 2-letter            german  prefix+suffix     52 | train H 2.88 | TEST H 2.84  gain(word order) +1.967  gain(all order) +2.840  dict hits/1000ch  51.2 (x77.93 vs shuffled)
+                            test sample: mephistopheleswieglucklichwurdesichderaffeschatzenkonnternurauchinslottosetzenindessenhabendiedungenmeerkatzchenmiteinergroenkugelgespieltundrollensiehervorderk
+NONSENSE self-citation      german  glyph             28 | train H 3.32 | TEST H 3.35  gain(word order) -0.002  gain(all order) +1.203  dict hits/1000ch  21.0 (x13.12 vs shuffled)
+                            test sample: reindersaatrenerenereineindereinreindenrsatgeuenrenenreinheinreineninsterenerenrendeindereinreinerenerenerenreinrendeindeninindenrenerenreinrsterendeinmersudere
+VOYNICH B                   german  prefix+suffix    528 | train H 3.41 | TEST H 3.57  gain(word order) +0.020  gain(all order) +1.111  dict hits/1000ch   4.3 (x3.96 vs shuffled)
+                            test sample: enewehifagenenettietgenenenendwnenautenineneneiatenenenenetienertosausterenereieieiemenenenesetauuieienenenemaudieneheieiuneneienemeheieherenttrereifautemeierei
+CONTROL word-homoph         german  word              38 | train H 2.84 | TEST H 2.84  gain(word order) +2.875  gain(all order) +2.925  dict hits/1000ch  50.1 (x190.67 vs shuffled)
+                            test sample: dochverfluchtepuppenwasuirltihrindembreiherumdietierewirkochenbreitebettelsuppenmephistophelesdahabtihreingropublikumderkatermachtsichherbeiundschmeicheltdemmep

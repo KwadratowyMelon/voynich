@@ -1,0 +1,27 @@
+CONTROL Latin glyph + nulls anywhereLat-1st glyph         nulls: 3 of 24 edge types = 11% of edge tokens, 11.4% of all | no nulls: TEST H 3.33 gain +0.795 dict 22.9 | with nulls: TEST H 2.77 gain +1.235 dict 50.8/1000
+                                    null units: b j z
+                                    test sample: sarvilegionesexpeditasducebatposteastotiusexercitusimpedimentaconlocaratindeduaelegionesquaeproximeconscriptaeeranttotumagmenclaudebantpraesidioqueimp
+NONSENSE self-citation              Italian glyph         nulls: 8 of 28 edge types = 4% of edge tokens, 4.1% of all | no nulls: TEST H 3.54 gain -0.002 dict 1.0 | with nulls: TEST H 3.49 gain +0.006 dict 5.4/1000
+                                    null units: c ckh cph cth h i p s
+                                    test sample: mesicolarleiomeiolesiosicomesimesiconmardeenleionlesitesimesionsiaroleioleimeicosicolesilesioleioleiomeilesileicosiconsisiconleioleimesimanoleicosioma
+VOYNICH B                           German  glyph         nulls: 14 of 31 edge types = 11% of edge tokens, 11.4% of all | no nulls: TEST H 3.39 gain +0.023 dict 8.9 | with nulls: TEST H 3.28 gain +0.054 dict 17.9/1000
+                                    null units: c cfh ckh cth g h i j n p q s sh x
+                                    test sample: stderederideusthiertdiistdiisdieidiererststdiestdiehtdierithtdiestdieretenistdisdereerderstenegsdiehtdiederstdiihtdiessdiitediestdidtiendiestdererstee
+CONTROL Italian glyph + nulls anywhereIta-70% glyph         nulls: 4 of 25 edge types = 11% of edge tokens, 11.3% of all | no nulls: TEST H 3.34 gain +0.688 dict 27.1 | with nulls: TEST H 2.92 gain +1.020 dict 50.9/1000
+                                    null units: b j q z
+                                    test sample: posciadintellettodegnoperquestolascritturacondescendeavostrafacultateepiediemanoattribuisceadioealtrointendeesantachiesaconaspettoumanogabrielemichelv
+VOYNICH B                           Latin   glyph         nulls: 8 of 31 edge types = 4% of edge tokens, 4.0% of all | no nulls: TEST H 3.32 gain +0.132 dict 12.5 | with nulls: TEST H 3.41 gain -0.041 dict 9.0/1000
+                                    null units: c cfh g h i j sh x
+                                    test sample: dianumpenumtnubdiertcumanttdianttdintpedtntcumumiarantperanterantcumtarantperantemuaustciantdinumedumnumieeselinterantenumianttranterinttnaentperantne
+VOYNICH A                           Latin   glyph         nulls: 15 of 32 edge types = 12% of edge tokens, 12.3% of all | no nulls: TEST H 3.42 gain +0.052 dict 2.3 | with nulls: TEST H 3.39 gain +0.065 dict 3.3/1000
+                                    null units: b c cfh ckh cph cth e ee f g h i j m p
+                                    test sample: rtcataminesesrtatininiaratinenetamtesremaeremintemamiaeatamrtaarertemamismestereminmicetateremaereatesmineismintaremaereintetateratesesteserismestatem
+NONSENSE self-citation              Latin   glyph         nulls: 12 of 28 edge types = 16% of edge tokens, 16.3% of all | no nulls: TEST H 3.42 gain +0.001 dict 13.4 | with nulls: TEST H 3.32 gain +0.006 dict 18.9/1000
+                                    null units: ch ckh cph cth f h i n p q s sh
+                                    test sample: ranterumrateriterintenterantrantesrumaasratesrantantrantesntumerateritratenterintranteraterateratrintratentesntntesrateritrantrumeratenteruerintertera
+VOYNICH B                           Italian glyph         nulls: 12 of 31 edge types = 10% of edge tokens, 9.6% of all | no nulls: TEST H 3.52 gain +0.134 dict 2.7 | with nulls: TEST H 3.47 gain +0.126 dict 1.7/1000
+                                    null units: c cfh ch ckh cph cth g h i j s x
+                                    test sample: picalmecalocarpidoalticoopicoopcomepotcoalalisicomesicoedicoaloidicomesicoelaianoicopcalepalcalienevcoedicoecalicoodicoescooiecomesicocioancoesiceleli
+VOYNICH A                           Italian glyph         nulls: 15 of 32 edge types = 16% of edge tokens, 16.2% of all | no nulls: TEST H 3.50 gain +0.044 dict 2.2 | with nulls: TEST H 3.53 gain +0.047 dict 9.6/1000
+                                    null units: b c cfh ckh cph cth e ee g h i j s sh z
+                                    test sample: lieiecoranandieiososoredeiosasaiecianlacealacosiacecoeaeecleeladiaceconcanialacoscoraieialacepadaeancosaoncosiedaceadaoraeialeianananaloncanieiacanani

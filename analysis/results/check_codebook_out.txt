@@ -1,0 +1,4 @@
+KNOWN Italian codebook   RUST 6 restarts:   14.5s objective   -53274.9 words decoded right 30%
+                         PY   1 restart :   10.7s objective   -53524.6 words decoded right 24%  -> Python 6 restarts ~1 min, speed-up ~4x
+VOYNICH B                RUST 6 restarts:   14.7s objective   -62204.8 
+                         PY   1 restart :    7.7s objective   -62285.5   -> Python 6 restarts ~1 min, speed-up ~3x

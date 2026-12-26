@@ -1,0 +1,60 @@
+latin homophonic R8 s0      latin   prefix+suffix     70 | train H 3.11 | TEST H 3.12  gain(word order) +0.231  gain(all order) +1.563  dict hits/1000ch   1.8 (x4.67 vs shuffled) | tstart 1000
+                            test sample: tinatatatacitarerutinepeseresatireramenesitusititeratireritineserineratimitatiserepimatitereneracitaserareresutuleneretusitireratiratitatireserareteritaseratise
+                            dict hits from: satis 31%, rerum 24%, itinere 17%
+                            true plaintext under the same model: train H 2.78  (found key's TEST gain +0.231)
+occitan homophonic R8 s0    occitan prefix+suffix     72 | train H 2.90 | TEST H 2.93  gain(word order) +1.750  gain(all order) +2.696  dict hits/1000ch  43.4 (x990.00 vs shuffled) | tstart 1000
+                            test sample: entdinssalonoebarbelantpereudejitapourresounestrambordguiheneusescampihodunsautquefaiencodivenicianoesadreissantditresalamaibrunoduquessodeberriievensutilemescu
+                            dict hits from: coume 3%, ounte 2%, mount 1%
+                            true plaintext under the same model: train H 2.90  (found key's TEST gain +1.750)
+greek homophonic R8 s0      greek   prefix+suffix     76 | train H 2.87 | TEST H 2.84  gain(word order) +1.923  gain(all order) +2.781  dict hits/1000ch  45.2 (x171.83 vs shuffled) | tstart 1000
+                            test sample: miatoushaptoplomouqakatebeisstonadhsouglismenoseipekieftusmiakontariatouzafteisthnaspidakaitoplotouisadiabhkethfwtobolaaspidakaimesstamastrodouleftatoucwqhketsa
+                            dict hits from: stous 2%, totes 2%, ompros 1%
+                            true plaintext under the same model: train H 2.87  (found key's TEST gain +1.923)
+hebrew homophonic R8 s0     hebrew  prefix+suffix     72 | train H 3.30 | TEST H 3.32  gain(word order) +1.089  gain(all order) +1.363  dict hits/1000ch  42.1 (x64.00 vs shuffled) | tstart 1000
+                            test sample: rryvalhwmvtbnygrwvmlbnyvwmoyvbnyqhtomrmvychrvxbrvnvozyalbnymrrymxlyvmwyvalhmwpxvthlvylabvtyhmlgrwvmlbnybnvyxtbnvzmhbnvyvaxbnvodvbnvzrxbnvyatrybnvbnyqhtomyndbbnv
+                            dict hits from: ywral 7%, alhym 3%, lywral 3%
+                            true plaintext under the same model: train H 3.30  (found key's TEST gain +1.089)
+arabic homophonic R8 s0     arabic  prefix+suffix     80 | train H 3.09 | TEST H 3.11  gain(word order) +0.077  gain(all order) +0.657  dict hits/1000ch  14.6 (x5.30 vs shuffled) | tstart 1000
+                            test sample: nabalamamaiadolalatamaialaialamaiomaiatalalhnalalkmanhmalananktalalananananalalalalalalanalaranylalhmabatylalalanamanalylktamalanalalytanolalamaialynalalynamaia
+                            dict hits from: alyma 37%, alyna 32%, abana 15%
+                            true plaintext under the same model: train H 3.19  (found key's TEST gain +0.077)
+latin homophonic R8 s1      latin   prefix+suffix     70 | train H 3.17 | TEST H 3.20  gain(word order) +0.220  gain(all order) +1.570  dict hits/1000ch   2.5 (x9.50 vs shuffled) | tstart 1000
+                            test sample: lisatatilititarenilisecenoreratunonamesesitisututonatinonisusenerisedasamitatusonecimatusereserititadenirenositibeseretisutunonatunatitatinenediretenitadenatine
+                            dict hits from: itinere 33%, misit 16%, satis 10%
+                            true plaintext under the same model: train H 2.78  (found key's TEST gain +0.220)
+occitan homophonic R8 s1    occitan prefix+suffix     72 | train H 3.30 | TEST H 3.34  gain(word order) +0.183  gain(all order) +1.886  dict hits/1000ch   1.4 (x8.00 vs shuffled) | tstart 1000
+                            test sample: aricadetonororisenanorilanauesirisiseteresedalinolisecouagaraueselaliriseuetouipeseradelocalaralasesatoceralereverinalonaladitedocepesetocananeradedetevanalaleu
+                            dict hits from: areno 35%, canau 19%, voues 16%
+                            true plaintext under the same model: train H 2.90  (found key's TEST gain +0.183)
+greek homophonic R8 s1      greek   prefix+suffix     76 | train H 2.87 | TEST H 2.84  gain(word order) +1.909  gain(all order) +2.792  dict hits/1000ch  45.2 (x147.29 vs shuffled) | tstart 1000
+                            test sample: miatoushaptoplomouqakatebeisstonadhsouglismenoseipekieftusmiakontariatouzafteisthnaspidakaitoplotouisadiabhkethfwtobolaaspidakaimesstamastrodouleftatoucwqhketsa
+                            dict hits from: stous 2%, totes 2%, ompros 1%
+                            true plaintext under the same model: train H 2.87  (found key's TEST gain +1.909)
+hebrew homophonic R8 s1     hebrew  prefix+suffix     72 | train H 3.30 | TEST H 3.32  gain(word order) +1.077  gain(all order) +1.353  dict hits/1000ch  42.1 (x50.53 vs shuffled) | tstart 1000
+                            test sample: rryvalhwmvtbnygrwvmlbnyvwmoyvbnyqhtomrmvychrvxbrvnvozyalbnymrrymxlyvmwyvalhmwpxvthlvylabvtyhmlgrwvmlbnybnvyxtbnvzmhbnvyvaxbnvodvbnvzrxbnvyatrybnvbnyqhtomyndbbnv
+                            dict hits from: ywral 7%, alhym 3%, lywral 3%
+                            true plaintext under the same model: train H 3.30  (found key's TEST gain +1.077)
+arabic homophonic R8 s1     arabic  prefix+suffix     80 | train H 3.09 | TEST H 3.10  gain(word order) +0.084  gain(all order) +0.657  dict hits/1000ch   8.1 (x3.05 vs shuffled) | tstart 1000
+                            test sample: ianalananalapylalamkraiklaialanatynaiaialalafalalanaiamalanatomalalamymamanalalylalalalamalanamalklamanabalylhlanankmalaloianalamalalamanalalanalalafalhlamanaih
+                            dict hits from: alyna 44%, alyma 21%, abana 17%
+                            true plaintext under the same model: train H 3.19  (found key's TEST gain +0.084)
+latin homophonic R8 s2      latin   prefix+suffix     70 | train H 2.78 | TEST H 2.80  gain(word order) +1.935  gain(all order) +2.665  dict hits/1000ch  49.2 (x224.80 vs shuffled) | tstart 1000
+                            test sample: acclivitatecollisnascebaturadversushuicetcontrariuspassuscirciterccinfimusapertusabsuperiorepartesilvestrisutnonfacileintrorsusperspicipossetintraeassilvashoste
+                            dict hits from: atque 3%, erant 2%, neque 2%
+                            true plaintext under the same model: train H 2.78  (found key's TEST gain +1.935)
+occitan homophonic R8 s2    occitan prefix+suffix     72 | train H 3.28 | TEST H 3.31  gain(word order) +0.266  gain(all order) +1.983  dict hits/1000ch   1.9 (x22.50 vs shuffled) | tstart 1000
+                            test sample: semenenodisesapalosodemeneselabamatouelanouenemedepolevenosesenanidetabolerodemquagarariserineniraronodelarenarelamesedidedipeueseuquanosesoselanacarouenosesete
+                            dict hits from: veses 47%, areno 29%, tenes 11%
+                            true plaintext under the same model: train H 2.90  (found key's TEST gain +0.266)
+greek homophonic R8 s2      greek   prefix+suffix     76 | train H 3.28 | TEST H 3.30  gain(word order) +0.083  gain(all order) +1.819  dict hits/1000ch   2.6 (x7.50 vs shuffled) | tstart 1000
+                            test sample: sakathratanesototwgemasadatoratotolothmotosaneratakataraiosatatonasatatwbarakanaloposanematataseneiaranakolakalalatotopenatokakasaroneseraseneiokananeiolulakare
+                            dict hits from: esena 30%, totes 23%, emena 13%
+                            true plaintext under the same model: train H 2.87  (found key's TEST gain +0.083)
+hebrew homophonic R8 s2     hebrew  prefix+suffix     72 | train H 3.46 | TEST H 3.49  gain(word order) +0.185  gain(all order) +0.692  dict hits/1000ch   8.2 (x5.67 vs shuffled) | tstart 1000
+                            test sample: vryayhvhvathvhyrwavmbnyawmyhyhvhyhtovrvaytvrymbrvnvolhymbnymvrymymyavhyayhvmwhyathlayhyhvmyhvmyrwavmbnyhvaymthvalmvhvayaymbnyolabnvhvmbnvhymvhbnvhvhyhtovhvdbhva
+                            dict hits from: hymym 24%, alhym 18%, owrym 9%
+                            true plaintext under the same model: train H 3.30  (found key's TEST gain +0.185)
+arabic homophonic R8 s2     arabic  prefix+suffix     80 | train H 3.09 | TEST H 3.11  gain(word order) +0.081  gain(all order) +0.636  dict hits/1000ch  15.5 (x6.21 vs shuffled) | tstart 1000
+                            test sample: naiaiananaiadaiabamhmalhlalalanatanalalabalafalalananamalanaikmalalamamamanalalalalalabamalanamylhlamaiatylolhlananhmalylklanalamalalymanalabanaialyfalhlymanalh
+                            dict hits from: alyna 43%, alyma 28%, abana 10%
+                            true plaintext under the same model: train H 3.19  (found key's TEST gain +0.081)

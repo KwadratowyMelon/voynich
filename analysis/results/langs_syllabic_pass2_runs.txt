@@ -1,0 +1,9 @@
+czech    syllables/word 1.99, syllable types 3599
+catalan  syllables/word 1.55, syllable types 1296
+occitan  syllables/word 1.62, syllable types 1966
+NONSENSE self-citation [pre+suf]    czech    units/word 1.97 types  1411 | TEST decoded words: real words 40%  word-order gain +0.001 bits/word
+                                    test sample: seho jaky seni veni neby ale jeho seho vsichny * zeni neho aho seho zale aby neni neni seni nami neby seho neni neni veni seby seni nami zale vati
+NONSENSE self-citation [pre+suf]    catalan  units/word 1.97 types  1411 | TEST decoded words: real words 30%  word-order gain +0.009 bits/word
+                                    test sample: aque faren ala ana ylo sere caque aque velra * ala nque aque aque are mane yla yna ala una delo aque yla yla ala alo ala una pare yy
+NONSENSE self-citation [pre+suf]    occitan  units/word 1.97 types  1411 | TEST decoded words: real words 29%  word-order gain +0.003 bits/word
+                                    test sample: aque bello enla aque aco eli aque aque vere * ala aque aque aque cali emai ala aque ala louse aco enque ala ala ala enco enla louse touli ero

@@ -1,0 +1,128 @@
+## groups=I seed 1000
+groups by $I: H = 32 pages, 3456 words | B = 19 pages, 6240 words | S = 23 pages, 10836 words
+KNOWN Italian $I=H        Ita-70%  R8 tstart 1000 words  3456 unit types  107 | train bits/char 3.36 | TEST bits/char 3.58  word-order gain +0.108  dict hits/1000ch   2.2 (x7.00)
+                          test sample: taseloamesontanonnonmapiaciteedicocourociacoditamiriseadilveecatidesoconmocarivitianediseasiacitenreelconosedireldidiamiatocoudencondegetisosorallivig
+VOYNICH B $I=H            Latin    R8 tstart 1000 words  3456 unit types  138 | train bits/char 3.22 | TEST bits/char 3.59  word-order gain +0.023  dict hits/1000ch   4.0 (x8.00)
+                          test sample: iaeruerarereriserseriteroterereritsciaseratararesiareritersiteranetitencearetlariipeteretiiietierutiseratisururincbiterurcutsissetxetcumunutasubdpusii
+KNOWN Italian $I=B        Ita-70%  R8 tstart 1000 words  6240 unit types   96 | train bits/char 3.33 | TEST bits/char 3.40  word-order gain +0.071  dict hits/1000ch   2.2 (x4.00)
+                          test sample: laepeenialodeviroradisisimannconmenlanadisoleraleriserilivaneralaraemannmedovieconsodecocopalendeloromiridinnaeletaditacoasisocolelevevipirotivisialia
+VOYNICH B $I=B            Latin    R8 tstart 1000 words  6240 unit types  182 | train bits/char 3.17 | TEST bits/char 3.37  word-order gain +0.113  dict hits/1000ch   3.4 (x7.00)
+                          test sample: cieriinasintenatitcisdandimtuntenimerasvtetittqererarenterumaruinsinceremeriterteriturimuretinumesetintemaareraritpererineremittunorenerenamsenierusit
+KNOWN Italian $I=S        Ita-70%  R8 tstart 1000 words 10836 unit types  104 | train bits/char 3.19 | TEST bits/char 3.17  word-order gain +1.570  dict hits/1000ch  39.5 (x83.50)
+                          test sample: entromifeassaifedeladonnamiadividifarpiubellaecomeinfiammafavillonsivedeecomeinvocevocesidiscernequandunonefermaealtravaeriedevidimiinessaluceonltrelu
+VOYNICH B $I=S            Latin    R8 tstart 1000 words 10836 unit types  297 | train bits/char 3.21 | TEST bits/char 3.38  word-order gain +0.013  dict hits/1000ch   0.9 (x7.00)
+                          test sample: etesesememeritererineritetinusuuruisitenetsitusinetemercimememinutatameerautereserinetisesiteritererinisinamerititerinerineremiraseritiitutinatisimemu
+KNOWN Latin $I=H          Lat-1st  R8 tstart 1000 words  3456 unit types  105 | train bits/char 3.26 | TEST bits/char 3.46  word-order gain +0.133  dict hits/1000ch   2.2 (x7.00)
+                          test sample: cesinatotoneemesumeracdetutotalpetaretiinerumosininonineritesaresuniirenticareniseisicituttutonesisiucesiteiseriinitutunastftetesatsininerisiindeniale
+VOYNICH B $I=H            Italian  R8 tstart 1000 words  3456 unit types  138 | train bits/char 3.30 | TEST bits/char 3.69  word-order gain -0.012  dict hits/1000ch   0.6 (x2.00)
+                          test sample: opdindirisimitesinditomivodisisitenneradicecicidhnciditodintodirasetodaperideacioemdemimeonnmeodiletadicetalilitapoeesiliolenenpmondinlelaloragorrleet
+KNOWN Latin $I=B          Lat-1st  R8 tstart 1000 words  6240 unit types   95 | train bits/char 3.25 | TEST bits/char 3.31  word-order gain +0.083  dict hits/1000ch   2.1 (x12.00)
+                          test sample: denesinleritiiscanoniniturusuteratetuatumidiereratosisetumancistdeneraterusesericeninininitumitisanesetonutetiniuratiesosinonisitatiitarispetataretisa
+VOYNICH B $I=B            Italian  R8 tstart 1000 words  6240 unit types  182 | train bits/char 3.34 | TEST bits/char 3.52  word-order gain +0.006  dict hits/1000ch   4.4 (x4.50)
+                          test sample: nrtorsamalintaresersanpensiipantasicomaerteseircolomolesnoperorsenserlotetodinoinoliposepotesevenatesartesmolomodintotolinoteleivalotenotamertaecopale
+KNOWN Latin $I=S          Lat-1st  R8 tstart 1000 words 10836 unit types  107 | train bits/char 3.31 | TEST bits/char 3.44  word-order gain +0.264  dict hits/1000ch   1.0 (x9.00)
+                          test sample: stussenatudesititucesntitusoriarentisaanontistutitentiresntuntiteretenosrenostesesititureberituressesesulitinoseriteritustisesstuluaserioretesntecumit
+VOYNICH B $I=S            Italian  R8 tstart 1000 words 10836 unit types  297 | train bits/char 3.32 | TEST bits/char 3.43  word-order gain +0.003  dict hits/1000ch   0.4 (x0.80)
+                          test sample: petapatatapedipapeditaditadisarseunoritiperresadisatateeratasanosafalalteasitenapeditaritaditeritopedirorilasediditenovedipesadalosediegisenomenorasai
+NONSENSE self-cit $I=H    Latin    R8 tstart 1000 words  3456 unit types  164 | train bits/char 3.17 | TEST bits/char 3.41  word-order gain +0.041  dict hits/1000ch   1.3 (x4.00)
+                          test sample: ufiuiatumatusetsumumitatititateretereteteneterediuteterarirerereterseritserurassitsiiturumeriterliidetetesisesumatetqiutetsierereriesetererareserivitc
+VOYNICH B $I=H            German   R8 tstart 1000 words  3456 unit types  138 | train bits/char 3.20 | TEST bits/char 3.52  word-order gain +0.048  dict hits/1000ch   4.0 (x1.14)
+                          test sample: seeibereieiuihdeiseienuianeieieierstaereneseieieigeneieneisenerenesenenbcererienstaesuiussggursenererenesereierenbadbeientesstsounsehmeneneserlaitente
+NONSENSE self-cit $I=B    Latin    R8 tstart 1000 words  6240 unit types  260 | train bits/char 3.35 | TEST bits/char 3.74  word-order gain -0.003  dict hits/1000ch   1.4 (x6.00)
+                          test sample: umetonerititonedetumutiseremosiitemistiotenatemetemoseruromitetematetememiirisosutotoduutosemutieterediretumititisumemutedsatederemtitudetotetatimurem
+VOYNICH B $I=B            German   R8 tstart 1000 words  6240 unit types  182 | train bits/char 3.35 | TEST bits/char 3.59  word-order gain +0.020  dict hits/1000ch   2.8 (x2.00)
+                          test sample: asensenenehaenerergergargemtendeneminesmtererdtinenenergunesenterdergenesenchundunehenesenererasuserendestenenenchkenenehuneserdananerunenesdentineser
+NONSENSE self-cit $I=S    Latin    R8 tstart 1000 words 10836 unit types  515 | train bits/char 3.20 | TEST bits/char 3.35  word-order gain -0.002  dict hits/1000ch   0.8 (x6.00)
+                          test sample: itmumuerereninerunemerinetinemisatuetemuatueraterenunerineratuserutininetetetaterenereratioserominuerinenerereretatoneratetostematerateretetatinerhera
+VOYNICH B $I=S            German   R8 tstart 1000 words 10836 unit types  297 | train bits/char 3.24 | TEST bits/char 3.39  word-order gain +0.036  dict hits/1000ch   5.0 (x4.50)
+                          test sample: eserererereneiereneiereieneiergenweheieiestesereienerenderererehenenurdenteienareneienerereieneieneneieleiereneieieneheneienerereseneigeiesehesehererf
+## groups=I seed 2000
+groups by $I: H = 32 pages, 3456 words | B = 19 pages, 6240 words | S = 23 pages, 10836 words
+KNOWN Italian $I=H        Ita-70%  R8 tstart 1000 words  3456 unit types  107 | train bits/char 3.35 | TEST bits/char 3.55  word-order gain +0.164  dict hits/1000ch   0.0 (x0.33)
+                          test sample: epenoniomespenostonsoceduelostarasestanaluosalecodadasueleareopedalenensonocedadolipraladiadialertorecanonemadaneareduosianosialtonfemomolarenaceelado
+VOYNICH B $I=H            Latin    R8 tstart 1000 words  3456 unit types  138 | train bits/char 3.22 | TEST bits/char 3.64  word-order gain +0.027  dict hits/1000ch   1.7 (x2.00)
+                          test sample: iiitbimotetetucetiuteretarutitetemisiorusasatatumiasiterutierunosiserusctanimsasitaisetesiiiemiusemerusaseretenescspretessesitiberuunteresenargsieente
+KNOWN Italian $I=B        Ita-70%  R8 tstart 1000 words  6240 unit types   96 | train bits/char 3.34 | TEST bits/char 3.37  word-order gain +0.095  dict hits/1000ch   2.2 (x6.00)
+                          test sample: laetietierovidilolavidisivanncontenlatavidolelalelisililedarelalalaetarnvesodiecorsosicocotalendelomopiledintaelenadilecoeditocoremididitiloridisielie
+VOYNICH B $I=B            Latin    R8 tstart 1000 words  6240 unit types  182 | train bits/char 3.23 | TEST bits/char 3.48  word-order gain -0.019  dict hits/1000ch   1.6 (x3.50)
+                          test sample: uuetuerolemterereruerpespetcerteretitonieerertditatotasuitesettestesuatesetumintinemeneseteresusinerertessatatatumletetemiteserturanesiterasuercitener
+KNOWN Italian $I=S        Ita-70%  R8 tstart 1000 words 10836 unit types  104 | train bits/char 3.19 | TEST bits/char 3.17  word-order gain +1.539  dict hits/1000ch  39.5 (x167.00)
+                          test sample: entromifeassaifedeladonnamiadividifarpiubellaecomeinfiammafavillonsivedeecomeinvocevocesidiscernequandunonefermaealtravaeriedevidimiinessaluceonltrelu
+VOYNICH B $I=S            Latin    R8 tstart 1000 words 10836 unit types  297 | train bits/char 3.16 | TEST bits/char 3.32  word-order gain +0.026  dict hits/1000ch   2.4 (x18.00)
+                          test sample: itetitesesiterisiteresereteretuensumereritceteteritesenuesesisumetatasnetperetitineretereteretereniterenerasitereretumineritisesiniterioretumatumesisf
+KNOWN Latin $I=H          Lat-1st  R8 tstart 1000 words  3456 unit types  105 | train bits/char 3.22 | TEST bits/char 3.49  word-order gain +0.191  dict hits/1000ch   0.7 (x3.00)
+                          test sample: sturedemimeocitesitibentumiredesletitearetisemererurerutionteditumearitususditureorereresessemeturaameturioreciareresemetangstitudesseresionasentuudec
+VOYNICH B $I=H            Italian  R8 tstart 1000 words  3456 unit types  138 | train bits/char 3.36 | TEST bits/char 3.77  word-order gain -0.024  dict hits/1000ch   2.3 (x2.50)
+                          test sample: ueelpecilalolctaldolerolerolalalecditinonamalalotienelerolderovinameronhiavecienuicemolomuiiocuonocenonemenolovenhicdalonaomdidlordostosonolaneimeorie
+KNOWN Latin $I=B          Lat-1st  R8 tstart 1000 words  6240 unit types   95 | train bits/char 3.25 | TEST bits/char 3.32  word-order gain +0.060  dict hits/1000ch   2.6 (x7.50)
+                          test sample: penusinpulittintenoniniteleseterareriatertsieruratosesererantiscpeseratarenusoricaninininiteritinanusetonetutinierattesosinonisitatiisaliscesatamesine
+VOYNICH B $I=B            Italian  R8 tstart 1000 words  6240 unit types  182 | train bits/char 3.35 | TEST bits/char 3.56  word-order gain +0.074  dict hits/1000ch   1.8 (x4.00)
+                          test sample: nntanceposentemocorconnencindentecilapingtocoruladapadesradomancencerdatotasirarrasidacodatocenoritocertouvadavasintataseratosornesateratevoeteeladiso
+KNOWN Latin $I=S          Lat-1st  R8 tstart 1000 words 10836 unit types  107 | train bits/char 2.96 | TEST bits/char 3.00  word-order gain +1.833  dict hits/1000ch  38.3 (x104.67)
+                          test sample: suntfaciuntacsubitoomnibusportiseruptionefactanequecognoscendiquidfieretnesesuicolligendihostitbusfacultatemrelinquuntittitcommutatafortunaeosquiinspe
+VOYNICH B $I=S            Italian  R8 tstart 1000 words 10836 unit types  297 | train bits/char 3.28 | TEST bits/char 3.46  word-order gain +0.015  dict hits/1000ch   0.9 (x7.00)
+                          test sample: colacalalacomecacomelamelamerarrordiselecoesoramenalalonsalanadiratalatloerelotacomelasilameloselocomesiseranomemelodicomeconamarenomelferoditodisanas
+NONSENSE self-cit $I=H    Latin    R8 tstart 1000 words  3456 unit types  164 | train bits/char 3.23 | TEST bits/char 3.57  word-order gain -0.024  dict hits/1000ch   0.9 (x3.00)
+                          test sample: ohloiuserusenisierorerisererusitisatesemanisetemuesisetutatitetisetditerditetunderdueteteriteretsuamisisenuienerisisuiesisiuetetittinasetetutanattuers
+VOYNICH B $I=H            German   R8 tstart 1000 words  3456 unit types  138 | train bits/char 3.23 | TEST bits/char 3.58  word-order gain +0.005  dict hits/1000ch   4.5 (x4.50)
+                          test sample: eleileheieiuisdeiseienuianeieieiersndereneseieielteneieneisenerenesenenbcererieneszesuiusettureenererenesereierenbthbeientessssaunterkenenelerathwense
+NONSENSE self-cit $I=B    Latin    R8 tstart 1000 words  6240 unit types  260 | train bits/char 3.26 | TEST bits/char 3.61  word-order gain -0.020  dict hits/1000ch   1.4 (x3.00)
+                          test sample: iteniremeneniretenitinuseretuspptetestcinerenetiretisumiritenenetenunetetceresisininituirisutirperumeteronitenenesitetinetgoneterettoriterinoreretiret
+VOYNICH B $I=B            German   R8 tstart 1000 words  6240 unit types  182 | train bits/char 3.29 | TEST bits/char 3.47  word-order gain +0.047  dict hits/1000ch   2.8 (x4.00)
+                          test sample: sderdinemalgenesistingengitkengeniterendmesisdierererenserenertinlinterenercheideiaheiineresinanenesindenderererchgereralerenasdanuienerenenfenterenas
+NONSENSE self-cit $I=S    Latin    R8 tstart 1000 words 10836 unit types  515 | train bits/char 3.17 | TEST bits/char 3.29  word-order gain +0.003  dict hits/1000ch   4.2 (x9.33)
+                          test sample: umtintereretatetitenetatetatenabumterentumterumereniteraterumiserimataterererumerenererumioseronatteratatererererumoterumetosienumerumerererumaterueru
+VOYNICH B $I=S            German   R8 tstart 1000 words 10836 unit types  297 | train bits/char 3.22 | TEST bits/char 3.33  word-order gain +0.018  dict hits/1000ch  12.6 (x7.42)
+                          test sample: ererereneneiunereiunerunerunerdengstenenerdererulerenendenenenstererendeideneierenunereneruneienereiuneheneneiununeistenuneienurureiundanersterstenens
+## groups=H seed 1000
+groups by $H: 2 = 46 pages, 10800 words | 3 = 28 pages, 10908 words
+KNOWN Italian $H=2        Ita-70%  R8 tstart 1000 words 10800 unit types  104 | train bits/char 3.39 | TEST bits/char 3.45  word-order gain +0.301  dict hits/1000ch   2.8 (x4.17)
+                          test sample: acaloniolancononiostosediolertalononbenarionarasefedariemsoramiocodacenontonosedoderichemaviafialostesitanonedefelsalediolianoneruacentonpedaderarenes
+VOYNICH B $H=2            Latin    R8 tstart 1000 words 10800 unit types  264 | train bits/char 3.21 | TEST bits/char 3.36  word-order gain +0.054  dict hits/1000ch   1.5 (x6.00)
+                          test sample: xpudergleturererisceriariserisarorateririiinunanetedereruansunerisaridisarumoterisamiculorerdarunutelimeredeteretusseruanirinanutingiririmaricuuericer
+KNOWN Italian $H=3        Ita-70%  R8 tstart 1000 words 10908 unit types   96 | train bits/char 3.33 | TEST bits/char 3.37  word-order gain +0.115  dict hits/1000ch   1.2 (x6.50)
+                          test sample: rndivavecosidedicitoselansuparamaerneledasamalalaaritisesicinecodinerrtalaremecoesitoconlarlendicoeramelisotavelanelisanodedivetisidinocoacopevesusode
+VOYNICH B $H=3            Latin    R8 tstart 1000 words 10908 unit types  302 | train bits/char 3.13 | TEST bits/char 3.25  word-order gain +0.016  dict hits/1000ch   4.0 (x8.00)
+                          test sample: matitisetatumoreneneraresisenodeteresisumeriisisotutpaetetosetateteronetiserariererumatesereriumcumatumuliniritenenatpetisenetumetarsisiterumistariner
+KNOWN Latin $H=2          Lat-1st  R8 tstart 1000 words 10800 unit types  106 | train bits/char 2.99 | TEST bits/char 2.99  word-order gain +1.781  dict hits/1000ch  37.2 (x105.67)
+                          test sample: ibusincisisatseinflesiscrebrisseinlastitutdinemramisenatisestrubissentibusreinteriectiseffecerantutinstarmuraesaepesmunimentumpraeberentrononmodononii
+VOYNICH B $H=2            Italian  R8 tstart 1000 words 10800 unit types  264 | train bits/char 3.36 | TEST bits/char 3.49  word-order gain +0.024  dict hits/1000ch   0.7 (x1.00)
+                          test sample: tangrapnradatasaportaelanosalolalafatanieemedelovitavavanlormoranolaennoladililanolipopidariefimonetimilirarisasinrrsinlosinelominegsasanifapoanmanoma
+KNOWN Latin $H=3          Lat-1st  R8 tstart 1000 words 10908 unit types  108 | train bits/char 2.85 | TEST bits/char 2.87  word-order gain +2.035  dict hits/1000ch  39.9 (x349.00)
+                          test sample: mlegioneviiproximusmareoeeanuminandibuiemabatisrodiisloeisinopiafrumentieratpraefectostribunosquemilitumeompluresinfinitimascivitatesfrumenticausadier
+VOYNICH B $H=3            Italian  R8 tstart 1000 words 10908 unit types  302 | train bits/char 3.29 | TEST bits/char 3.40  word-order gain +0.046  dict hits/1000ch   0.9 (x1.33)
+                          test sample: unoromalecosicenanasenonaratacenonicamasiliaramadevenamineraposenenicinelatocodnipidisolalenoesiudidesidiramoleninacostorasatesilecorranelosiraecoliso
+NONSENSE self-cit $H=2    Latin    R8 tstart 1000 words 10800 unit types  393 | train bits/char 3.19 | TEST bits/char 3.41  word-order gain +0.010  dict hits/1000ch   3.9 (x3.75)
+                          test sample: umptaisesumesitesaomumumesastesanesesetesetisirenesititircisesinetitenitesithenaneshenutetheshcumautumenesitorcitisesitorcomitumasisetisisisomcitinite
+VOYNICH B $H=2            German   R8 tstart 1000 words 10800 unit types  264 | train bits/char 3.24 | TEST bits/char 3.40  word-order gain +0.028  dict hits/1000ch   5.2 (x2.00)
+                          test sample: swsteipzemeieieierdeiseiereiureieiemeienstunenesereheieitenteseiereisgereienerdierenesaseiengenesstesundnehereiersttenseseneneserendeieieneiespseiesei
+NONSENSE self-cit $H=3    Latin    R8 tstart 1000 words 10908 unit types  492 | train bits/char 3.22 | TEST bits/char 3.43  word-order gain +0.026  dict hits/1000ch   2.4 (x3.40)
+                          test sample: icsercsetintiinolinsitiimusiimincicolumititiimoisoininsinumiositesetcessusiimcusscoinsetcumiiuscarencsiemiciimvietciosiiedqietiiinitusietusetimetedesi
+VOYNICH B $H=3            German   R8 tstart 1000 words 10908 unit types  302 | train bits/char 3.24 | TEST bits/char 3.34  word-order gain -0.006  dict hits/1000ch   7.9 (x3.88)
+                          test sample: iunenehenensterenenerereheienereneleheistelseheianendleieneieneneneleieieiererwelelstenehererdstistuiststenereieienendeneiereisteiermeidiersteidereien
+## groups=H seed 2000
+groups by $H: 2 = 46 pages, 10800 words | 3 = 28 pages, 10908 words
+KNOWN Italian $H=2        Ita-70%  R8 tstart 1000 words 10800 unit types  104 | train bits/char 3.38 | TEST bits/char 3.42  word-order gain +0.348  dict hits/1000ch   2.7 (x8.00)
+                          test sample: ecalosiolancononeontonodiolertalononpenerionarenemedarieltaramuocadacesostononodaderichelaviamielassesutenonevemeltalediosiasoneriacensonpeveveraresen
+VOYNICH B $H=2            Latin    R8 tstart 1000 words 10800 unit types  264 | train bits/char 3.23 | TEST bits/char 3.36  word-order gain +0.112  dict hits/1000ch   1.9 (x15.00)
+                          test sample: oususequsemeretemisresnetitebineteneretesiliminateretetennistasetinesotinematedetinamudidesesnetasurilanesesetetessstesnatetinatetiutetetanemuoscetuce
+KNOWN Italian $H=3        Ita-70%  R8 tstart 1000 words 10908 unit types   96 | train bits/char 3.31 | TEST bits/char 3.37  word-order gain +0.118  dict hits/1000ch   1.9 (x4.00)
+                          test sample: rndivavecosidedicitoselarsufalapaennetedamapatataeritisasicinecodirerrtaleremecoesitoconlarlansicoerapelimotavatanelisanodedivetisisinocoecomavemusode
+VOYNICH B $H=3            Latin    R8 tstart 1000 words 10908 unit types  302 | train bits/char 3.19 | TEST bits/char 3.33  word-order gain -0.003  dict hits/1000ch   1.8 (x3.75)
+                          test sample: liseseritisumetenenatetereranenesedirerumiduerorotencsireneresitenedeneteratituededusisiritetcumcumutumumenotetenenisvaseraratusititieratituserpitenus
+KNOWN Latin $H=2          Lat-1st  R8 tstart 1000 words 10800 unit types  106 | train bits/char 3.31 | TEST bits/char 3.39  word-order gain +0.248  dict hits/1000ch   0.5 (x1.67)
+                          test sample: aretemituassistemirebesriarisisotiretutetusantiredereredesoturenturerisutunterearetidetesstiaremetiansderisiteteastulenalereaspiterererinciondesciomet
+VOYNICH B $H=2            Italian  R8 tstart 1000 words 10800 unit types  264 | train bits/char 3.32 | TEST bits/char 3.46  word-order gain +0.054  dict hits/1000ch   1.2 (x1.67)
+                          test sample: nnnacoqeconolorosirloncosirodicotofolosantdenecemalomomoacinmecosiconrsiconetanosicesiditocarfamenalidefacocarorannnrancetasecemaseatotosefosinarosibo
+KNOWN Latin $H=3          Lat-1st  R8 tstart 1000 words 10908 unit types  108 | train bits/char 3.35 | TEST bits/char 3.48  word-order gain +0.250  dict hits/1000ch   0.6 (x2.00)
+                          test sample: cioretititemiosarescenteaoodestiodiaretecenestuntiatudeotutitaaabuaressaaressreoberitusrentitunotutiarestecaderestibestituturevesasemnrecesreretutiaar
+VOYNICH B $H=3            Italian  R8 tstart 1000 words 10908 unit types  302 | train bits/char 3.32 | TEST bits/char 3.46  word-order gain +0.006  dict hits/1000ch   1.3 (x3.67)
+                          test sample: opetecanidecosararavameratolasirerisacoconihtamodininameritoresiririserisoledesriricolenanarencoecopicocotamesireraderletoviliconidertodinecotoedesera
+NONSENSE self-cit $H=2    Latin    R8 tstart 1000 words 10800 unit types  393 | train bits/char 3.20 | TEST bits/char 3.42  word-order gain -0.001  dict hits/1000ch   2.4 (x6.33)
+                          test sample: almcuiteteretenitvareraratatuatonatetisitisitiminitisinutuetitisesesisisitiscisonatcisesencatcuatbeserisatisonuenititinimuarineratitisitetitaruisisise
+VOYNICH B $H=2            German   R8 tstart 1000 words 10800 unit types  264 | train bits/char 3.26 | TEST bits/char 3.40  word-order gain +0.014  dict hits/1000ch   6.2 (x2.24)
+                          test sample: nssteipmeheieieiasgeiseieseieseieieheierstanenelereleieiiehteleieseisdeserenerdiesenabalererterelstelanfrelereierstterselerenelerenieierenerabiteiebei
+NONSENSE self-cit $H=3    Latin    R8 tstart 1000 words 10908 unit types  492 | train bits/char 3.25 | TEST bits/char 3.48  word-order gain +0.009  dict hits/1000ch   1.8 (x13.00)
+                          test sample: ccputnpuserddemvrerperconerionereaevreroserconvipvemerperercvuerinutninuinconleruevemputeeridinnamimcucunseconciiteaunieittduteaeriliniorasitonutitenc
+VOYNICH B $H=3            German   R8 tstart 1000 words 10908 unit types  302 | train bits/char 3.23 | TEST bits/char 3.34  word-order gain +0.038  dict hits/1000ch   3.2 (x3.25)
+                          test sample: wesesunerescherenenerdieneneneresebenuncheblenenaruutfereuenesfreueberereneieizebebchesenereitchscherchcheneierereneswesenelerchereitenereichenmeierei

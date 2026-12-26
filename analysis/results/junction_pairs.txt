@@ -1,0 +1,69 @@
+
+B_lines: word-pair information among the 200 commonest words beyond the edge-keeping shuffle, nats per 1000 pairs
+  same word twice        real     5.1  shuffled     2.2 +-   0.7  signal     2.9
+  one-edit neighbours    real    15.0  shuffled    10.6 +-   0.7  signal     4.4
+  other pairs            real   342.3  shuffled   326.4 +-   2.9  signal    15.9
+
+B_lines: 20600 adjacent pairs. Excess over the edge-keeping shuffle, per 1000 pairs (real - one shuffled copy = signal):
+  same word twice        real    3.5  shuffled    1.6  signal    1.9
+  one-edit neighbours    real   16.7  shuffled   13.1  signal    3.5
+  other pairs            real  644.2  shuffled  645.3  signal   -1.1
+  32 strong other pairs (seen 4+ times, at least twice the expected + 2); mean share of their occurrences in different 25-line blocks: 0.94
+             l chedy      seen  11  expected   4.2  in 10 blocks
+            ol sheey      seen  10  expected   3.3  in 9 blocks
+        sheedy qokeedy    seen   9  expected   2.6  in 9 blocks
+          aiin otar       seen   9  expected   2.7  in 9 blocks
+            or aiiin      seen   9  expected   2.9  in 8 blocks
+             y cheey      seen   7  expected   0.9  in 7 blocks
+          qoky daiin      seen   7  expected   1.2  in 7 blocks
+         otain ar         seen   7  expected   1.9  in 7 blocks
+            ol cheedy     seen   6  expected   1.3  in 6 blocks
+           qol sheedy     seen   6  expected   1.5  in 6 blocks
+          qoky chedy      seen   6  expected   1.6  in 6 blocks
+        otaiin shedy      seen   5  expected   0.8  in 4 blocks
+
+latin_lines: word-pair information among the 200 commonest words beyond the edge-keeping shuffle, nats per 1000 pairs
+  same word twice        real     0.0  shuffled     0.6 +-   0.2  signal    -0.6
+  one-edit neighbours    real     0.4  shuffled     0.6 +-   0.1  signal    -0.2
+  other pairs            real   127.1  shuffled   110.6 +-   2.5  signal    16.5
+
+latin_lines: 18322 adjacent pairs. Excess over the edge-keeping shuffle, per 1000 pairs (real - one shuffled copy = signal):
+  same word twice        real    0.0  shuffled    0.5  signal   -0.5
+  one-edit neighbours    real    0.8  shuffled    1.1  signal   -0.3
+  other pairs            real  527.2  shuffled  509.0  signal   18.2
+  25 strong other pairs (seen 4+ times, at least twice the expected + 2); mean share of their occurrences in different 25-line blocks: 0.96
+            ad caesarem   seen  21  expected   6.8  in 18 blocks
+          suas copias     seen   8  expected   0.6  in 7 blocks
+       omnibus copiis     seen   8  expected   1.7  in 8 blocks
+      pugnatum est        seen   7  expected   0.8  in 6 blocks
+            se suaque     seen   7  expected   0.8  in 7 blocks
+        suaque omnia      seen   8  expected   2.0  in 7 blocks
+       certior factus     seen   8  expected   2.1  in 8 blocks
+       populum romanum    seen   7  expected   1.5  in 7 blocks
+       milibus passuum    seen   8  expected   2.6  in 7 blocks
+           eam rem        seen   8  expected   2.6  in 7 blocks
+          eius diei       seen   7  expected   2.1  in 7 blocks
+          loco superiore  seen   7  expected   2.1  in 6 blocks
+
+italian_lines: word-pair information among the 200 commonest words beyond the edge-keeping shuffle, nats per 1000 pairs
+  same word twice        real     0.0  shuffled     0.8 +-   0.2  signal    -0.8
+  one-edit neighbours    real     2.9  shuffled     3.3 +-   0.3  signal    -0.4
+  other pairs            real   137.4  shuffled   105.4 +-   2.5  signal    32.0
+
+italian_lines: 20600 adjacent pairs. Excess over the edge-keeping shuffle, per 1000 pairs (real - one shuffled copy = signal):
+  same word twice        real    0.3  shuffled    0.4  signal   -0.1
+  one-edit neighbours    real    2.9  shuffled    3.6  signal   -0.7
+  other pairs            real  445.6  shuffled  413.7  signal   31.9
+  27 strong other pairs (seen 4+ times, at least twice the expected + 2); mean share of their occurrences in different 25-line blocks: 0.97
+             l altra      seen  23  expected   7.1  in 20 blocks
+       inferno canto      seen  20  expected   5.0  in 20 blocks
+             a lui        seen  19  expected   7.4  in 18 blocks
+          duca mio        seen  16  expected   5.7  in 16 blocks
+            mi disse      seen  16  expected   7.0  in 16 blocks
+         colui che        seen  15  expected   6.1  in 15 blocks
+       convien che        seen  15  expected   6.2  in 14 blocks
+             e come       seen  13  expected   5.1  in 12 blocks
+             l acqua      seen  11  expected   4.0  in 9 blocks
+           poi si         seen   8  expected   2.1  in 8 blocks
+            là dove       seen   8  expected   2.3  in 8 blocks
+       dinanzi a          seen   6  expected   1.1  in 6 blocks

@@ -1,0 +1,20 @@
+CONTROL glyph-subst         medrec  glyph             23 | train H 2.89 | TEST H 2.89  gain(word order) +1.203  gain(all order) +2.604  dict hits/1000ch  48.5 (x197.00 vs shuffled)
+                            test sample: umlotaetincisacumoleoetcepissubtiliterincisisnonmultumminutimsufriganturetponecumeisbonasspeciescrocumetmaioranamtrittamadbuffiendumdistemperacumpaucaaquaetadde
+NONSENSE self-citation      medrec  prefix+suffix    758 | train H 3.37 | TEST H 3.70  gain(word order) -0.001  gain(all order) +1.254  dict hits/1000ch   1.3 (x4.67 vs shuffled)
+                            test sample: nipotatasitaninitisarilinicacusasanaretitisasatatitareramirasaninesareetisisateresisanatataretatinitisatitasitaicaritataminarepotatisitarisisanitametitatitisata
+VOYNICH B                   medrec  word             930 | train H 3.76 | TEST H 4.74  gain(word order) +0.089  gain(all order) +0.112  dict hits/1000ch   0.0 (x0.50 vs shuffled)
+                            test sample: nrcuimepaimaatepetsuiaesiamtualinuuicititetateeietercasstcipioaieciiiricieseiooeusspuirriitoamcaaitidutuestaietueceomirreriitacuiiltueieeaoeierpiidoueslaomttaue
+NONSENSE self-citation      medrec  word            1308 | train H 3.70 | TEST H 4.84  gain(word order) +0.006  gain(all order) +0.022  dict hits/1000ch   0.1 (x1.00 vs shuffled)
+                            test sample: souttacsitesraeiraireeteuauiuispeaitetaierttaticiiiaitrctaeuaouipatiectiiumcetcasiiuttmatenrcioeeuuinatpilaliuiaiuaaseliaiaitnuaontiermaiieialiaiuttiautiiinraae
+CONTROL homophonic          medrec  prefix+suffix     73 | train H 3.36 | TEST H 3.41  gain(word order) +0.196  gain(all order) +1.629  dict hits/1000ch   3.5 (x14.40 vs shuffled)
+                            test sample: umeradeteranaterinalicuratadecatinadecemereretasisinecotederanapereraniticetasatecumecetotetutisitenininalacecetapecitumedaliteritacetititerinitaceturisisaturis
+VOYNICH B                   medrec  glyph             31 | train H 3.58 | TEST H 3.56  gain(word order) +0.158  gain(all order) +1.391  dict hits/1000ch   0.6 (x3.88 vs shuffled)
+                            test sample: discarmecarucamdiotutapriscuudiscuudicumeduicutarappristscumetscuetscutarustscumetscuerapisanutiscudicaredarcarioenedicuetscuecariscuutscueticuaussecumetscucout
+CONTROL 2-letter            medrec  prefix+suffix     47 | train H 2.92 | TEST H 2.95  gain(word order) +1.875  gain(all order) +2.572  dict hits/1000ch  46.1 (x234.00 vs shuffled)
+                            test sample: umestdelangustisdelangustisfacsicutdegamarisetsicabeasouadistemperenturinsalsasuacumacetoueluiridiiuredesalciciispisciumadfaciendumsalciciasdepiscibusponanturpi
+NONSENSE self-citation      medrec  glyph             28 | train H 3.66 | TEST H 3.67  gain(word order) +0.007  gain(all order) +1.252  dict hits/1000ch   1.4 (x6.08 vs shuffled)
+                            test sample: rumetacillscuearoeacomeametarumerumetasrilstupuscueascumetumerumeasmeinacueacoeruetametacomecumeacueacuearuecomecuetametasmemetascueacoerumerinacuetamedariptaco
+VOYNICH B                   medrec  prefix+suffix    528 | train H 3.35 | TEST H 3.53  gain(word order) +0.085  gain(all order) +1.431  dict hits/1000ch   1.7 (x39.00 vs shuffled)
+                            test sample: malimiespotenenaretaoneretelasderepoatetanamatecatecatesetaeremealipocalisinimetererereretesutaporetetematedepodematunesetematelisecisasuteteaaitetespoarelenere
+CONTROL word-homoph         medrec  word              37 | train H 2.94 | TEST H 2.97  gain(word order) +2.495  gain(all order) +2.522  dict hits/1000ch  47.0 (x268.50 vs shuffled)
+                            test sample: numbrodiumdegrillisgrillicumaquacalidadepilenturetmondenturininterioribusassenturetcumsalecomedanturdegamarisgamarosuiuosponeinaquabullientecumsaleetcomedecumag

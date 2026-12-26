@@ -1,0 +1,38 @@
+Voynich B: N1 removes 1056 glyphs (0.9% of all); N2 removes 4941 of 23078 words (21%)
+Voynich A: N1 removes 487 glyphs (0.9% of all); N2 removes 3107 of 11231 words (28%)
+CONTROL Latin glyph+edge nulls  N1Lat-1st glyph             22 | train H 2.83 | TEST H 2.80  gain(word order) +1.208  gain(all order) +2.630  dict hits/1000ch  49.4 (x325.60 vs shuffled)
+                            test sample: onintrarisedneperspiciquidempossethisrebuscumiteragminisnostriimpedireurnonomittendumsibiconsiliumnerviiexistimaveruntlocinaturaerathaecquemlocumnostricastrisde
+NONSENSE self-citation N1   Latin   glyph             27 | train H 3.45 | TEST H 3.46  gain(word order) -0.009  gain(all order) +1.347  dict hits/1000ch  11.3 (x44.50 vs shuffled)
+                            test sample: eseraescpempentcperintesestrimpeseriescrumumpeserimranterumeraercianusesncentpesememeseraercesperatesoatianusercurererumerantererumperatperintpespemeracianusnum
+VOYNICH B N2                Latin   glyph             31 | train H 3.40 | TEST H 3.41  gain(word order) +0.086  gain(all order) +1.210  dict hits/1000ch   0.9 (x3.27 vs shuffled)
+                            test sample: returatumssinaduorcitaassitaasstaresasititaretitaenitadurainitaretitaeruoiiusadesurtursiesebstaenitaetursitaanitaetstaretitatiadustaetiterersiederumetiesietaren
+VOYNICH B N2                Italian glyph             31 | train H 3.48 | TEST H 3.47  gain(word order) +0.076  gain(all order) +1.419  dict hits/1000ch   2.2 (x5.31 vs shuffled)
+                            test sample: coraleralntimevaeldireentireentreconetisirecosireomirevaleimirecosireolaepianevonalraltionontreomireoraltireemireostrecosirerievanreosirololtiovolanosiotiorecom
+VOYNICH A N2                Latin   glyph             31 | train H 3.47 | TEST H 3.47  gain(word order) +0.057  gain(all order) +1.294  dict hits/1000ch   1.2 (x3.80 vs shuffled)
+                            test sample: tatumenenrtiatusvustusesetattenretaeretuslaleladatrdiacarertetaterietuostussetiadentuosbeuntustiaretaereumtencendeneruntentiatetenentaenteistientenciaarententen
+CONTROL Latin glyph+edge nulls  noneLat-1st glyph             22 | train H 3.03 | TEST H 3.00  gain(word order) +1.040  gain(all order) +2.387  dict hits/1000ch  41.9 (x288.20 vs shuffled)
+                            test sample: tonintrarisedneperspiciquidemposgsethisrebuscumiteragminisnostriimpedireturnonomittendumsibiconsiliumnertiiexibistimateruntlocinaturaerathaecquemlocumnostricast
+NONSENSE self-citation N2   Latin   prefix+suffix    528 | train H 3.17 | TEST H 3.38  gain(word order) +0.013  gain(all order) +1.314  dict hits/1000ch   1.4 (x6.00 vs shuffled)
+                            test sample: mabisetuulininesiginituomaitusetedinisenisesonitixituridixisotumaetuiiecitetuseseixitomaneiniacimaseuisosenemadinitutoeseemaeexitiatuoseetinitututuditutetuticid
+VOYNICH B N2                Latin   prefix+suffix    408 | train H 3.26 | TEST H 3.41  gain(word order) +0.117  gain(all order) +1.255  dict hits/1000ch   1.7 (x10.00 vs shuffled)
+                            test sample: mesaestunenenobederesemiseretualisitenoselitemetoresaolitutatisutarerorerenevatatanesiteritutesitedesitemimilatedeaaitatastuarirenoeneseseustutusainetustasabasi
+VOYNICH B N2                Italian prefix+suffix    408 | train H 3.32 | TEST H 3.42  gain(word order) -0.001  gain(all order) +1.550  dict hits/1000ch   0.5 (x1.00 vs shuffled)
+                            test sample: laluencosigigilenirimileniricooteledugimimedisisirileifecocotaniditorititidivadotisiledidiconeledeneledelasimulateooasetincoorilesiesomimoincocomeevevindinetila
+VOYNICH A N2                Latin   prefix+suffix    280 | train H 3.24 | TEST H 3.41  gain(word order) +0.000  gain(all order) +1.269  dict hits/1000ch   1.8 (x4.67 vs shuffled)
+                            test sample: rumatanitatitumuronttittitnattonerecnitersetineturitantitesnenititumsisetanetetenetenetiritetitatititetitetetetitosaanetnesitottinesererisererinitansetisistitit
+CONTROL Italian 2-letter+fillers N2Ita-70% prefix+suffix     44 | train H 2.98 | TEST H 2.97  gain(word order) +1.647  gain(all order) +2.476  dict hits/1000ch  48.4 (x178.40 vs shuffled)
+                            test sample: nellopiucaldoassaicheperparlardistintofesibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseioveggiobencometitirauordidubitart
+VOYNICH B N1                Latin   glyph             31 | train H 3.38 | TEST H 3.39  gain(word order) +0.093  gain(all order) +1.310  dict hits/1000ch   9.8 (x29.69 vs shuffled)
+                            test sample: asereaterenericamunerpeosenncasenncaenatcnoenererppeasusenatusentusenerensusenatusenterpgsrineasenaeretcreereamtitcaentusentereasennusentuaenlnistenatusenemneri
+VOYNICH B N1                Italian glyph             31 | train H 3.50 | TEST H 3.50  gain(word order) +0.089  gain(all order) +1.388  dict hits/1000ch   2.2 (x4.24 vs shuffled)
+                            test sample: tiralcoraleranntimevaeldireentireentreconedrevalaeeltisirecosireomirevaleimirecosireolaepianevtiretralonalraltionostreomireoraltireemireostrefeuiorecosirerievan
+VOYNICH A N1                Latin   glyph             32 | train H 3.46 | TEST H 3.45  gain(word order) +0.075  gain(all order) +1.271  dict hits/1000ch   1.1 (x5.75 vs shuffled)
+                            test sample: tsatatumenenrtiatusgusuariatusesetattenretaeretustetatulaleladatrdiacarertetatuntenterietuostussetiateretaereadentuosbeuntustiaretaereumdedateratencendenerunten
+CONTROL Italian 2-letter+fillers noneIta-70% prefix+suffix    219 | train H 3.35 | TEST H 3.39  gain(word order) +0.044  gain(all order) +1.564  dict hits/1000ch   1.1 (x2.25 vs shuffled)
+                            test sample: senimarolocimarinatesericololedisateseneladolievinemitesecicotavifupesinelamonimocerarirarararemivinaraletuntedimivitetedolaperanoradisinelelamolalasavinilovipa
+VOYNICH B N1                Latin   prefix+suffix    532 | train H 3.16 | TEST H 3.29  gain(word order) +0.002  gain(all order) +1.399  dict hits/1000ch   2.9 (x16.00 vs shuffled)
+                            test sample: atecepsculitatasosisletetetatiutetumcitatetetinisetetitetisnetessatumocerenereninarenatatitasicumurenitetiticumosetineseritetisaracepesanisitcocrisencumoceceses
+VOYNICH B N1                Italian prefix+suffix    532 | train H 3.32 | TEST H 3.44  gain(word order) +0.009  gain(all order) +1.508  dict hits/1000ch   1.0 (x3.14 vs shuffled)
+                            test sample: tesisuendunococorenoutolomosenpolodiecoreresecanomosecorocoelosaovedisemiretisacelalololocomicedidatenosecoradisesecoteracosecesetasuperonacoeteicatenditelameta
+VOYNICH A N1                Latin   prefix+suffix    365 | train H 3.30 | TEST H 3.56  gain(word order) +0.021  gain(all order) +1.122  dict hits/1000ch   1.0 (x2.75 vs shuffled)
+                            test sample: peiposesutirisditipopetuaitasteeteitearereruririurabeterieritusabieretetueteneulusetetebupoitiretuneremuneruaeseletesetetetateritanetereseritetassuritacaruretas

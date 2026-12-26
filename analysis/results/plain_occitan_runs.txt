@@ -1,0 +1,9 @@
+occitan plain R32 s0        occitan prefix+suffix     46 | train H 2.91 | TEST H 2.94  gain(word order) +1.763  gain(all order) +2.639  dict hits/1000ch  43.2 (x123.12 vs shuffled)
+                            test sample: entdinssalonoebarbelantpereudejitapourresounestrambordguiheneusescampihodunsautquefaiencodivenicianoesadreissantditresalamaibrunoduquessodeberriievensutilemescu
+                            true plaintext under the same model: train H 2.90  (found key's TEST gain +1.763)
+occitan plain R32 s1        occitan prefix+suffix     46 | train H 2.91 | TEST H 2.94  gain(word order) +1.756  gain(all order) +2.650  dict hits/1000ch  43.2 (x197.00 vs shuffled)
+                            test sample: entdinssalonoebarbelantpereudejitapourresounestrambordguiheneusescampihodunsautquefaiencodivenicianoesadreissantditresalamaibrunoduquessodeberriievensutilemescu
+                            true plaintext under the same model: train H 2.90  (found key's TEST gain +1.756)
+occitan plain R32 s2        occitan prefix+suffix     46 | train H 2.91 | TEST H 2.94  gain(word order) +1.757  gain(all order) +2.652  dict hits/1000ch  43.2 (x197.00 vs shuffled)
+                            test sample: entdinssalonoebarbelantpereudejitapourresounestrambordguiheneusescampihodunsautquefaiencodivenicianoesadreissantditresalamaibrunoduquessodeberriievensutilemescu
+                            true plaintext under the same model: train H 2.90  (found key's TEST gain +1.757)

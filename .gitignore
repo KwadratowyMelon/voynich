@@ -1,0 +1,18 @@
+# Build output
+target/
+
+# Not shared: the video projects and the notes behind them
+/video/
+/SERIES_NOTES.md
+/CLAUDE.md
+/.claude/
+
+# Page scans: get them from Yale (link in README.md)
+*.pdf
+
+# Data. Only the four files the core tests read are shared.
+/data/*
+!/data/ZL3b-n.txt
+!/data/pg218.txt
+!/data/pg1012.txt
+!/data/pg2229.txt

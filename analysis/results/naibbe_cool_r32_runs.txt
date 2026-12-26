@@ -1,0 +1,22 @@
+VOYNICH B                   German   R32 iters 60000 tstart 1000 seed 1000 unit types   441 one-letter words 29% | train bits/char 3.23 | TEST bits/char 3.33  word-order gain -0.005  dict hits/1000ch   6.5 (x3.28)
+                            test sample: deiebisterlelerererendersterdenenemierunereralerenstgereneremeneiehererereistenerenerstdeneseieioreneienunubemesenoranenisteneiweheiereiiststeneiunien
+VOYNICH B                   Latin    R32 iters 60000 tstart 1000 seed 1000 unit types   441 one-letter words 29% | train bits/char 3.14 | TEST bits/char 3.23  word-order gain +0.007  dict hits/1000ch   4.9 (x29.67)
+                            test sample: cexesculitlinetatetercatumitsererilteteritatinatetumierenerelisetasetetitinumesiteritumberisesatiterisedoceselesitititescumacespisitetetcumumetenancis
+VOYNICH B                   Italian  R32 iters 60000 tstart 1000 seed 1000 unit types   441 one-letter words 29% | train bits/char 3.31 | TEST bits/char 3.41  word-order gain +0.030  dict hits/1000ch   0.9 (x2.83)
+                            test sample: rpuniecolaelasatanasentacoraosenerisnaseradalataniconlosisoniriditadadalarocomilaneracornerasedilaneresosisiviralimalimiecotilenlalinaniecoconipogieri
+KNOWN Italian Naibbe-style  Ita-70%  R32 iters 60000 tstart 1000 seed 1000 unit types   101 one-letter words 34% | train bits/char 3.17 | TEST bits/char 3.16  word-order gain +1.577  dict hits/1000ch  35.4 (x74.67)
+                            test sample: anieealestellesecondolasentenzadiaplatonequestesonlemesieioncheneltuovellepontanoiagualeenteeperopriatratteroquellachepiuhadifielliediaserafincoluiach
+KNOWN Latin Naibbe-style    Lat-1st  R32 iters 60000 tstart 1000 seed 1000 unit types   102 one-letter words 35% | train bits/char 3.05 | TEST bits/char 3.06  word-order gain +1.726  dict hits/1000ch  33.6 (x211.33)
+                            test sample: ricastirisdeeegerantcollisabsummoaequaliterdeclivisadfeumensabimrtettsupranominavimusvergebatabeofluminepartiaccetivitatecoelisnasctebaturadversushuic
+VOYNICH A                   Latin    R32 iters 60000 tstart 1000 seed 1000 unit types   305 one-letter words 39% | train bits/char 3.23 | TEST bits/char 3.41  word-order gain +0.027  dict hits/1000ch   1.0 (x2.67)
+                            test sample: umidaresisiatesiumorercetetetitiramititareritisereratererderatetetorumetirerarirarirareratererererinesareriratiserosiariseriterpemesanitesitoramereror
+NONSENSE grille             Italian  R32 iters 60000 tstart 1000 seed 1000 unit types  1148 one-letter words 67% | train bits/char 3.29 | TEST bits/char 3.75  word-order gain +0.031  dict hits/1000ch   1.4 (x2.50)
+                            test sample: cectonocdenalaensuelereliiamenelalasesenonesmasecorenememaalononhentonelanolmialeenieserigomcinirololienalenalenelentaliooleresasonfoseriaroroleneleso
+NONSENSE grille             Latin    R32 iters 60000 tstart 1000 seed 1000 unit types  1148 one-letter words 67% | train bits/char 3.23 | TEST bits/char 3.78  word-order gain -0.008  dict hits/1000ch   0.9 (x1.67)
+                            test sample: stussutiosutiatemntevitacaratetesetunutesesintuturidurinissaresepteiretalesennreuteotisibmtaocealtareatesatesetutatenriaeritiditituctediatirisiteteris
+NONSENSE self-citation      Italian  R32 iters 60000 tstart 1000 seed 1000 unit types   817 one-letter words 31% | train bits/char 3.30 | TEST bits/char 3.47  word-order gain +0.005  dict hits/1000ch   0.7 (x2.60)
+                            test sample: vanlatelecomavamararavadocolalevanoselalalatalelanorodidalevavelanoselilasinolalavatatenotasemaselesasalatadonatesatavenonlasaraleralalamatadesalasisi
+NONSENSE self-citation      Latin    R32 iters 60000 tstart 1000 seed 1000 unit types   817 one-letter words 31% | train bits/char 3.18 | TEST bits/char 3.35  word-order gain +0.005  dict hits/1000ch   2.6 (x11.25)
+                            test sample: isiisininerisisisisesisarerisiniserunisisisisiniserarumasinisitiserunimisuterisisisisinerisunisuninususisisarexinusesineriisusosinisisisisisutusisumut
+VOYNICH A                   Italian  R32 iters 60000 tstart 1000 seed 1000 unit types   305 one-letter words 39% | train bits/char 3.34 | TEST bits/char 3.53  word-order gain -0.001  dict hits/1000ch   1.0 (x1.60)
+                            test sample: conudisabaunosancodeservetedelalemilalametelalasipemesedeuterasedevecosoledicelecelecesecesedeseselatireselecelatedindelatelasensipirafasilamecoteteme

@@ -1,0 +1,37 @@
+Latin    syllables/word 2.35, syllable types 1526
+Italian  syllables/word 1.68, syllable types 1895
+German   syllables/word 1.49, syllable types 3794
+KNOWN Italian syllabary open        Ita-70%  units/word 1.69 types   942 | TEST decoded words: real words 64%  word-order gain +0.131 bits/word | true text: real 90%, gain +0.876 | syllables right 31%, words right 21%
+                                    test sample: raspeane e l altro che li* dicole idi la che e* si l anive agovene per e eele a la che di e cosi pero che ave dile * che
+NONSENSE self-citation [chunks] openItalian  units/word 1.97 types  1733 | TEST decoded words: real words 28%  word-order gain -0.003 bits/word
+                                    test sample: vee acosta vedi apedi arae ae avee vee laconte * ivedi chevee see vee chee quanto avedi aradi vedi ae arae vee avedi avedi avedi rae vedi ae lae nedi
+NONSENSE self-citation [chunks] openLatin    units/word 1.97 types  1733 | TEST decoded words: real words 17%  word-order gain -0.001 bits/word
+                                    test sample: bere aniti nere itere itare ire abere bere conirent * minere senere dere bere sere norum inere itare bere are atare nere inere inere ibere tare nere are core ore
+NONSENSE self-citation [pre+suf] openLatin    units/word 1.97 types  1411 | TEST decoded words: real words 16%  word-order gain +0.002 bits/word
+                                    test sample: core erant core are neri equi ire core mera * bere tere dere core uqui erat nere nere core inte peri core nere nere are cori core inte liqui norum
+VOYNICH B [chunks] open             German   units/word 2.10 types  1640 | TEST decoded words: real words 25%  word-order gain -0.015 bits/word
+                                    test sample: mich * dabei *und du davon nichtder undjeder undreder eseund eider michnder uns ebender geweder mich und * ebender den * * wieder kommt geseich faust medie geleider geweder s
+VOYNICH B [pre+suf] open            Latin    units/word 1.96 types  1470 | TEST decoded words: real words 23%  word-order gain -0.024 bits/word
+                                    test sample: stine ranem ditus *rum ad ali ere fere fesse sarum esse *li hore ire core vine cum *re ire atque * *que ere gane sune dine entur cesse core gane
+KNOWN Italian homophonic syllabary openIta-70%  units/word 1.69 types  1022 | TEST decoded words: real words 70%  word-order gain +0.226 bits/word | true text: real 90%, gain +0.870 | syllables right 67%, words right 42%
+                                    test sample: ra*sera e e altra l to* riame ano che l di* de non anime a*mera e e simile a la e i si vede pero e come dime * e
+NONSENSE grille [chunks] open       Italian  units/word 2.50 types   326 | TEST decoded words: real words 19%  word-order gain +0.001 bits/word
+                                    test sample: grae dirache ara acosi arasi dico checola alene checoe foco cela mame econte econo lola lla asi diso ecoe dibache acasi cheve vento a dicoe evee a lee di divie
+NONSENSE self-citation [chunks] openGerman   units/word 1.97 types  1733 | TEST decoded words: real words 23%  word-order gain -0.007 bits/word
+                                    test sample: wider undgesen bedie gedadie gewieder geder undwider wider zulenen * ubedie ichbeder eder wider ichder alle gebedie gewiedie widie undder undwieder beder gebedie gebedie gewidie wieder bedie undder zuder istdie
+VOYNICH B [chunks] open             Latin    units/word 2.10 types  1640 | TEST decoded words: real words 20%  word-order gain +0.002 bits/word
+                                    test sample: ad * eobi *re et norum dere regere remire iquire vere etsque ab intere adire et re * intere in * * pere sunt aquita ad mane anare adire ac
+VOYNICH A [chunks] open             Latin    units/word 1.91 types  1108 | TEST decoded words: real words 30%  word-order gain +0.007 bits/word
+                                    test sample: cetur * re a pro more iti pati equi reriore iti re aire oia pronerum * irum e tere * dere o*re mare * in quod * esset equi vinere
+VOYNICH B [pre+suf] open            Italian  units/word 1.96 types  1470 | TEST decoded words: real words 45%  word-order gain +0.013 bits/word
+                                    test sample: vola potte arte *di io etto cosi cosi cose modi cose *tto vesi asi asi dela per *si asi era * *ne cosi sala sala ala cosse cose asi lola
+KNOWN Latin syllabary open          Lat-1st  units/word 2.37 types   975 | TEST decoded words: real words 48%  word-order gain +0.106 bits/word | true text: real 71%, gain +0.387 | syllables right 71%, words right 30%
+                                    test sample: et nostros equitum fecerunt in facile pu* ut protucere i*dibili celeritate in hostes decucurrerunt et *ne uno tempore in in sibi in et homine in * et manibus nostris atque
+NONSENSE self-citation [pre+suf] openItalian  units/word 1.97 types  1411 | TEST decoded words: real words 36%  word-order gain +0.002 bits/word
+                                    test sample: seche quando oe ae ali cosi diche seche queva * loe teche ache seche sasi come ae ae see era ali oche ae ae ae oli oe era cosi vela
+NONSENSE grille [chunks] open       Latin    units/word 2.50 types   326 | TEST decoded words: real words 8%  word-order gain +0.001 bits/word
+                                    test sample: ndere ilaco ami opebus amitum ide copere adirum conere cape cere tabus rederent renesse adre ere obus sivi renere igaco antetum coni niret e maquire renire ma dire i atere
+VOYNICH B [chunks] open             Italian  units/word 2.10 types  1640 | TEST decoded words: real words 38%  word-order gain +0.004 bits/word
+                                    test sample: ti * vende *si mi one come sicome siteme amasi some lsto ch anime acome l si * anime e * * come mai amala per coe ateme acome ch
+VOYNICH A [chunks] open             Italian  units/word 1.91 types  1108 | TEST decoded words: real words 36%  word-order gain +0.011 bits/word
+                                    test sample: misti * che co so sae dide pade monte emee dide la codie adico sosira * dira qua oe * ae a*e ae * a li * quando quante ivee

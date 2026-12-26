@@ -1,0 +1,11 @@
+greek    syllables/word 1.83, syllable types 1933
+KNOWN syllabary                     greek    units/word 1.84 types  1099 | TEST decoded words: real words 62%  word-order gain +0.285 bits/word | true text: real 89%, gain +1.051 | syllables right 54%, words right 34%
+                                    test sample: machth ki apodialath apato de atwse ki akane o kara kai se phre na a* kai to matia to de pou ap to *ta esena h *na ki o gero
+VOYNICH B [pre+suf]                 greek    units/word 1.96 types  1470 | TEST decoded words: real words 43%  word-order gain -0.025 bits/word
+                                    test sample: ena monos melh *ma ton otan kata pouta pouto goma kato *tan ata ata kita mena tous *ta ata ela * *ti kata mena mena mena kates afto kita qana
+NONSENSE self-citation [chunks]     greek    units/word 1.97 types  1733 | TEST decoded words: real words 32%  word-order gain +0.001 bits/word
+                                    test sample: pota amenos mata apanta amata ata apota pota toumeno * emata kimata kata pota kita tora amata amata pota ata amata mata amata amata apota mata mata ata touta tota
+NONSENSE self-citation [pre+suf]    greek    units/word 1.97 types  1411 | TEST decoded words: real words 36%  word-order gain +0.006 bits/word
+                                    test sample: kato stama kana ona ane aki kato kato gotous * mena kato eto kato hki aga ana ana kana toupe mene kato ana ana ona kane kana toupe kaiki para
+VOYNICH B [chunks]                  greek    units/word 2.10 types  1640 | TEST decoded words: real words 29%  word-order gain -0.019 bits/word
+                                    test sample: san * ela *na se edw touto naloto napanto apena afto apri ths arato apato ap na * arato kai * * kato sta apeta pou meo aprwto apato kai

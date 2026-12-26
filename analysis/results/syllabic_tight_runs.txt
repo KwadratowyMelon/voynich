@@ -1,0 +1,13 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN tfit_grammar [chunks]           Latin    units/word 2.06 types   644 | TEST decoded words: real words 29%  word-order gain +0.002 bits/word
+                                    test sample: mineque ditate cum tere a neque nere inlibus tuque retaque cum atte sere atre retare inlire mise atte equi inlaque * inque atre inlibus ab ut ad cum no minise
+GEN tfit_grammar [pre+suf]          Latin    units/word 1.97 types   505 | TEST decoded words: real words 17%  word-order gain -0.004 bits/word
+                                    test sample: pore batur ad conque tibus nere nere nese lere care conse pertur cumque sire care neque probus pertur tise inris ore inte sire nedi esdi parte titu ad sare abus
+GEN tfit_grammar [chunks]           Italian  units/word 2.06 types   644 | TEST decoded words: real words 47%  word-order gain -0.015 bits/word
+                                    test sample: ealta miradi non dito che alta alto erase vita torata con quesdi lato questo torato erato ela quesdi arche evolta * eta questo erame de che in non l ecola
+GEN tfit_grammar [pre+suf]          Italian  units/word 1.97 types   505 | TEST decoded words: real words 51%  word-order gain -0.012 bits/word
+                                    test sample: versi vide non ala perche cosi cora dito volsi dissi ato fede alla era disra dila veche fede perre eso chira quanto era dite date tanto perche non cora eche
+GEN tfit_grammar [chunks]           German   units/word 2.06 types   644 | TEST decoded words: real words 35%  word-order gain -0.008 bits/word
+                                    test sample: undwieder nichtsenzu es zuden das wieder wieden diegegen toder densender mir bezu ichden beden densenden diegeden undich bezu kleine dieleider * dieder beden diegeben mich was sie es mir undgeich

@@ -1,0 +1,27 @@
+1. Excess mutual information (bits) between the end of a word and the start of the next; inside-line pairs are
+   subsampled to the number of across-break pairs so both estimates carry the same small-sample bias
+text                     pairs across |   last glyph -> first glyph |       last 2 -> first 2 |    whole word -> word
+                                      |        inside        across |      inside      across |     inside     across
+Voynich B                        2373 |         0.238         0.023 |       0.280       0.032 |      0.058      0.012
+Voynich A                        1423 |         0.152        -0.003 |       0.112       0.016 |      0.014     -0.000
+Voynich B, edges undone          2373 |         0.229         0.014 |       0.301       0.007 |      0.049      0.016
+Voynich A, edges undone          1423 |         0.154        -0.004 |       0.166       0.016 |      0.063     -0.002
+nonsense (own lines)             2414 |         0.014         0.002 |       0.034       0.043 |      0.026      0.018
+Dante by verse lines             9124 |         0.151         0.022 |       0.396       0.031 |      0.310      0.024
+Caesar wrapped at 56             2422 |         0.045         0.021 |       0.135       0.152 |      0.053      0.065
+Dante wrapped at 56              8362 |         0.147         0.129 |       0.349       0.295 |      0.214      0.195
+
+2. Line-first words beginning with a gallows: share of line-first vs mid-line words, and which mid-line onset's
+   remainders the line-first remainders match (cosine of remainder counts; '' = the remainder is itself a mid-line word)
+  Voynich B: line-first p- 12.3% (mid-line 0.6%, x20.4); remainders after p- (296) best match: p 0.53  f 0.48  bare word 0.47  q 0.44
+  Voynich B: line-first t- 10.0% (mid-line 1.7%, x5.8); remainders after t- (240) best match: p 0.68  f 0.66  bare word 0.61  t 0.49
+  Voynich B: line-first k- 1.5% (mid-line 3.4%, x0.4); remainders after k- (37) best match: t 0.34  k 0.29  bare word 0.29  qot 0.28
+  Voynich B: line-first f- 0.6% (mid-line 0.3%, x2.4); remainders after f- (15) best match: bare word 0.14  p 0.08  t 0.06  k 0.04
+  Voynich A: line-first p- 5.3% (mid-line 0.6%, x8.9); remainders after p- (76) best match: bare word 0.29  p 0.28  k 0.26  d 0.21
+  Voynich A: line-first t- 9.1% (mid-line 2.1%, x4.2); remainders after t- (129) best match: ch 0.57  ot 0.51  ok 0.50  k 0.49
+  Voynich A: line-first k- 4.4% (mid-line 4.3%, x1.0); remainders after k- (62) best match: p 0.40  bare word 0.39  k 0.37  ch 0.27
+  Voynich A: line-first f- 1.3% (mid-line 0.3%, x5.0); remainders after f- (18) best match: p 0.08  bare word 0.07  f 0.07  k 0.06
+
+3. Line-final -om: stems compared with the stems before mid-line endings (cosine)
+  Voynich B: 41 line-final -om words; or 0.84  oiin 0.82  ol 0.75  aiin 0.59  ar 0.56  al 0.49  os 0.41  am 0.39  om 0.35  dy 0.18  y 0.14  edy 0.02
+  Voynich A: 49 line-final -om words; ar 0.83  or 0.76  ol 0.73  oiin 0.71  y 0.67  os 0.66  am 0.66  al 0.65  om 0.64  aiin 0.63  dy 0.33  edy 0.32

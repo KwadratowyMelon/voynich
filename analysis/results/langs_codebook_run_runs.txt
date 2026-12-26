@@ -1,0 +1,36 @@
+KNOWN codebook                czech    | TEST bits/word 3.52  word-order gain +0.235  | true text: 4.32, gain +0.552 | words decoded right: 24%
+                              test sample: ze · do a by · a jiz se take a trestanec · · a · · se · · a · · · · · a ·
+KNOWN codebook                catalan  | TEST bits/word 4.39  word-order gain +0.757  | true text: 4.95, gain +1.265 | words decoded right: 34%
+                              test sample: · y quan jo que en que a · · l · al y y · a per · y mes l · ho a lo rey ·
+KNOWN codebook                occitan  | TEST bits/word 3.97  word-order gain +0.480  | true text: 4.53, gain +0.835 | words decoded right: 35%
+                              test sample: touto de · e · la · · · se n e que per · · · de · · e dins l autro co l · e
+KNOWN codebook                greek    | TEST bits/word 4.25  word-order gain +0.636  | true text: 4.75, gain +1.041 | words decoded right: 36%
+                              test sample: · ki · · kai · kai · o · kai to pou paei · kai ton ectora kai kai na m ton · sas ta · ki
+KNOWN codebook                hebrew   | TEST bits/word 3.58  word-order gain +0.321  | true text: 3.85, gain +0.537 | words decoded right: 17%
+                              test sample: at mwh at · at · at mwh at · at · at · at yvsp at · at · at · at · at kn at ·
+KNOWN codebook                arabic   | TEST bits/word 3.51  word-order gain +0.360  | true text: 4.13, gain +0.842 | words decoded right: 22%
+                              test sample: ma mn · · · · · · mn · · ma · · · · mn · · · · · · mn · · · ·
+NONSENSE self-citation        czech    | TEST bits/word 4.15  word-order gain +0.019
+                              test sample: a · a ze ze se se a · · se v a a na to se se v to ze ze se se ze se a to
+NONSENSE self-citation        catalan  | TEST bits/word 4.13  word-order gain +0.012
+                              test sample: lo · a lo lo y y lo · · que que y lo no que y que lo que lo y y y y en a que
+NONSENSE self-citation        occitan  | TEST bits/word 4.15  word-order gain +0.022
+                              test sample: que · lou e lou que que que · · per ie de que lou la que lou l la lou e que que e la lou la
+NONSENSE self-citation        greek    | TEST bits/word 4.37  word-order gain +0.010
+                              test sample: tous · na ma tou kai kai tous · · san o ki tous tou to kai ki t o to etsi kai kai tou nan na o
+NONSENSE self-citation        hebrew   | TEST bits/word 4.39  word-order gain -0.007
+                              test sample: yhvh · at at yhvh yhvh at yhvh · · s awr ol yhvh kl kl al al vyamr kl vyamr ywral al al yhvh amr at kl
+NONSENSE self-citation        arabic   | TEST bits/word 4.22  word-order gain +0.018
+                              test sample: fy · mn alvyn an allh allh fy · · ala mn mn fy ala ma allh allh mn mn alvyn mn allh allh an pbl mn mn
+VOYNICH B                     czech    | TEST bits/word 4.56  word-order gain +0.061
+                              test sample: · · · · ze se se do · · tu · · a a jsem a · a jsem · · se · · a · ·
+VOYNICH B                     catalan  | TEST bits/word 4.38  word-order gain +0.051
+                              test sample: · · · · de y la las · · hi · · y y de y · y a · · la · · y · ·
+VOYNICH B                     occitan  | TEST bits/word 4.49  word-order gain +0.087
+                              test sample: · · · · a la la li · · li · · de e a de · de de · · la · · de · ·
+VOYNICH B                     greek    | TEST bits/word 4.69  word-order gain +0.073
+                              test sample: · · · · me ta tou ston · · mou · · ki h me kai · ki me · · tou · · kai · ·
+VOYNICH B                     hebrew   | TEST bits/word 4.81  word-order gain +0.102
+                              test sample: · · · · vat yhvh yhvh vla · · harc · · ky la amr awr · ky at · · yhvh · · at · ·
+VOYNICH B                     arabic   | TEST bits/word 4.53  word-order gain +0.092
+                              test sample: · · · · an fy allh av · · rbk · · mn fy an mn · mn an · · allh · · mn · ·

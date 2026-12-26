@@ -1,0 +1,30 @@
+CONTROL glyph-subst         medlat  glyph             24 | train H 3.02 | TEST H 3.01  gain(word order) +1.091  gain(all order) +2.428  dict hits/1000ch  33.4 (x227.25 vs shuffled)
+                            test sample: hocnerupanturetneinteriusremaneatcrudusetnoncombustuspulliassatipossuntcomedicomagrestaueluinoalbosuperfundendonecindigentaliocondimentoquisatissaporosisintinpa
+                            dict hits from: accipe 8%, super 4%, comede 2%
+NONSENSE self-citation      medlat  prefix+suffix    758 | train H 3.35 | TEST H 3.66  gain(word order) +0.006  gain(all order) +1.271  dict hits/1000ch   1.0 (x3.50 vs shuffled)
+                            test sample: retuneretesemerematedereretecuteterepoteneteterenenepotelimetereratepoitetitetapotetererereporetemetetetetetereiteporeteterepotunetenenedetetemerelitenetitutere
+                            dict hits from: potes 40%, ponas 10%, nimis 10%
+VOYNICH B                   medlat  word             930 | train H 3.76 | TEST H 4.66  gain(word order) +0.102  gain(all order) +0.110  dict hits/1000ch   0.0 (x1.00 vs shuffled)
+                            test sample: rvnneeiitirattepoaseicecetttiieasuuasipeaetiaeentautsirmpnaaaiiieniiudanaeitasatesuiattreatuteoauutatdtemrssmeasmleibenoeaadaamiaepaemieeieaitniiaiuamarecsdaaam
+                            dict hits from: 
+NONSENSE self-citation      medlat  word            1308 | train H 3.67 | TEST H 4.78  gain(word order) -0.034  gain(all order) -0.018  dict hits/1000ch   0.0 (x0.33 vs shuffled)
+                            test sample: opauieaoireoasearssieettassiiaoeessueaseertustsasasietaouiiispaslureeatesatcetoirsssuatsieiaospeessstsalimiesseuessereesieisulisetietatsuseeumesaitiirsassstasue
+                            dict hits from: 
+CONTROL homophonic          medlat  prefix+suffix     74 | train H 3.33 | TEST H 3.35  gain(word order) +0.171  gain(all order) +1.589  dict hits/1000ch   1.9 (x6.43 vs shuffled)
+                            test sample: ilametecusisacanaritaseretetatosetaraneretesiciteteponineteteserelinedalicurimeretuseratetaliminatacetetumepeteterapisetetalumisetadiretatatametadepinetalisarem
+                            dict hits from: nimis 36%, pomis 25%, sicut 13%
+VOYNICH B                   medlat  glyph             31 | train H 3.41 | TEST H 3.39  gain(word order) +0.130  gain(all order) +1.444  dict hits/1000ch  22.5 (x122.22 vs shuffled)
+                            test sample: cissatpesatusamciorumantissuucissuucisupecuisumatanntisrssuperssuerssumatusrssuperssuetanosatumissucisatecatsatioetecisuerssuesatissuurssuerisucunsesuperssusoum
+                            dict hits from: super 91%, salis 6%, salsa 0%
+CONTROL 2-letter            medlat  prefix+suffix     48 | train H 3.36 | TEST H 3.37  gain(word order) +0.213  gain(all order) +1.621  dict hits/1000ch   3.0 (x17.25 vs shuffled)
+                            test sample: aretiticutesecerinaletinasasilosamasetinalitemelilapotetimamitanaretitidebunetinalusisalamidemetimecalalutisimatanipetamilarumetisatesasalitetitataperataretenim
+                            dict hits from: super 29%, aliter 16%, salis 11%
+NONSENSE self-citation      medlat  glyph             28 | train H 3.65 | TEST H 3.68  gain(word order) +0.007  gain(all order) +1.242  dict hits/1000ch   0.8 (x2.35 vs shuffled)
+                            test sample: tisaperullmriaetiaerisaesapetisatisapettulmcioitriaetrisadisatisaetsaumeriaeriatiapesaperisarisaeriaeriaetiarisariapesapetsasapetriaeriatisatumeriapesanetuoperi
+                            dict hits from: dierum 43%, salis 28%, istis 5%
+VOYNICH B                   medlat  prefix+suffix    528 | train H 3.35 | TEST H 3.55  gain(word order) +0.075  gain(all order) +1.371  dict hits/1000ch   1.7 (x13.00 vs shuffled)
+                            test sample: mamasaespatenenumetuanerenelasmerepoitebanasatetunesatetetuureseugipodimituniseturerareretebatiporesutesatebaposesateneteresatelicasasetetemeiiitesuspoiramedere
+                            dict hits from: potes 34%, potus 7%, poterit 7%
+CONTROL word-homoph         medlat  word              37 | train H 2.77 | TEST H 2.81  gain(word order) +2.642  gain(all order) +2.677  dict hits/1000ch  50.0 (x142.75 vs shuffled)
+                            test sample: spostdiuiduntpermediumdorsietinparrasideponuntsalalbumsuperaspergendoetmanutergiobenecooperiuntsuntaliquiquilardumbaconisinueruuelbaculofiguntreplectumundiquesp
+                            dict hits from: distempera 2%, aliqua 2%, porci 2%

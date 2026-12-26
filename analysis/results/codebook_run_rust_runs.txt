@@ -1,0 +1,20 @@
+KNOWN Italian codebook        Ita-70%  | TEST bits/word 4.11  word-order gain +0.423  | true text: 4.73, gain +0.863 | words decoded right: 23%
+                              test sample: · e l una che · · · io che · de l · · la e · e quel che non si m per che che ·
+NONSENSE grille               Italian  | TEST bits/word 2.60  word-order gain -0.005
+                              test sample: · · e · · l ma · · · · la · · si che per · · · · del · non · · · ·
+VOYNICH A                     Latin    | TEST bits/word 4.76  word-order gain +0.021
+                              test sample: · · ut ad eum rhenum qui · his · qui in · · · · cum hoc castris · et · cum · et quam · de
+KNOWN Italian homophonic book Ita-70%  | TEST bits/word 3.80  word-order gain +0.384  | true text: 4.73, gain +0.887 | words decoded right: 42%
+                              test sample: · e l altro che · · · poi che · de l · · non e · a cio che · si com e che che ·
+VOYNICH B                     Latin    | TEST bits/word 5.06  word-order gain +0.061
+                              test sample: · · · · caesar ubi in quem · · a · · et in qui in · et quod · · in · · et · ·
+VOYNICH A                     Italian  | TEST bits/word 4.26  word-order gain -0.003
+                              test sample: · · si che si mi e · tu · e che · · · · li amor l · e · l · la che · che
+KNOWN Latin codebook          Lat-1st  | TEST bits/word 3.89  word-order gain +0.165  | true text: 4.21, gain +0.356 | words decoded right: 19%
+                              test sample: in eo de esset non suis · quod · · · ad se · quod · haeduorum caesarem et ad est et in · et ab in ·
+VOYNICH B                     Italian  | TEST bits/word 4.44  word-order gain +0.069
+                              test sample: · · · · a la l nel · · l · · e e de e · e a · · l · · e · ·
+NONSENSE self-citation        Italian  | TEST bits/word 4.12  word-order gain -0.004
+                              test sample: di · di che non e che di · · se non e di l l che per di l in e che che che piu di l
+VOYNICH B                     German   | TEST bits/word 4.96  word-order gain +0.060
+                              test sample: · · · · auf der die mit · · mephistopheles · · und zu aus du · und in · · die · · und · ·

@@ -1,0 +1,13 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN t1fit_grammar [chunks]          Latin    units/word 2.12 types   810 | TEST decoded words: real words 23%  word-order gain -0.006 bits/word
+                                    BREAKDOWN words 9994: unmapped unit 8% | real among the rest 25% | 1 units: 17% of words, 76% real | 2 units: 38% of words, 25% real | 3+ units: 37% of words, 0% real
+GEN t1fit_grammar [chunks]          Italian  units/word 2.12 types   810 | TEST decoded words: real words 39%  word-order gain +0.000 bits/word
+                                    BREAKDOWN words 9994: unmapped unit 8% | real among the rest 42% | 1 units: 17% of words, 98% real | 2 units: 38% of words, 51% real | 3+ units: 37% of words, 6% real
+GEN t1fit_grammar [chunks]          German   units/word 2.12 types   810 | TEST decoded words: real words 24%  word-order gain +0.001 bits/word
+                                    BREAKDOWN words 9994: unmapped unit 8% | real among the rest 26% | 1 units: 17% of words, 95% real | 2 units: 38% of words, 20% real | 3+ units: 37% of words, 0% real
+GEN t1fit_grammar [pre+suf]         Latin    units/word 1.98 types   622 | TEST decoded words: real words 15%  word-order gain +0.005 bits/word
+                                    BREAKDOWN words 9994: unmapped unit 7% | real among the rest 16% | 1 units: 1% of words, 93% real | 2 units: 92% of words, 15% real | 3+ units: 0% of words, NaN% real
+GEN t1fit_grammar [pre+suf]         Italian  units/word 1.98 types   622 | TEST decoded words: real words 43%  word-order gain -0.002 bits/word
+                                    BREAKDOWN words 9994: unmapped unit 7% | real among the rest 46% | 1 units: 1% of words, 100% real | 2 units: 92% of words, 45% real | 3+ units: 0% of words, NaN% real

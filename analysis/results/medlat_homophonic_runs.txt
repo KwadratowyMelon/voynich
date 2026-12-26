@@ -1,0 +1,12 @@
+medlat homophonic R32 s0    medlat  prefix+suffix     74 | train H 3.25 | TEST H 3.27  gain(word order) +0.346  gain(all order) +1.657  dict hits/1000ch   6.1 (x46.33 vs shuffled)
+                            test sample: filitutesataleminefilaseparatitapolamiserisatetisimetitedoposarepitetuneriseteterisataliconetatetolecipisitusopumetetarosilisatasalutamalicumetulumetibulitaleta
+                            dict hits from: super 17%, sicut 13%, comede 9%
+                            true plaintext under the same model: train H 3.06  (found key's TEST gain +0.346)
+medlat homophonic R32 s1    medlat  prefix+suffix     74 | train H 2.96 | TEST H 2.99  gain(word order) +1.711  gain(all order) +2.391  dict hits/1000ch  36.0 (x273.67 vs shuffled)
+                            test sample: flantutcutisacarnefiatseparatiospolaanseristibiisimponendopostreplentundiqueinteriustalicondimentoaccipiuntisopumetpetrosillumetsaluiamaliquantulumperbullitaetm
+                            dict hits from: accipe 7%, super 5%, aliqua 3%
+                            true plaintext under the same model: train H 3.06  (found key's TEST gain +1.711)
+medlat homophonic R32 s2    medlat  prefix+suffix     74 | train H 2.96 | TEST H 2.99  gain(word order) +1.711  gain(all order) +2.384  dict hits/1000ch  36.0 (x205.25 vs shuffled)
+                            test sample: flantutcutisacarnefiatseparatiospolaanseristibiisimponendopostreplentundiqueinteriustalicondimentoaccipiuntisopumetpetrosillumetsaluiamaliquantulumperbullitaetm
+                            dict hits from: accipe 7%, super 5%, aliqua 3%
+                            true plaintext under the same model: train H 3.06  (found key's TEST gain +1.711)

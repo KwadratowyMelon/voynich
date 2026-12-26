@@ -1,0 +1,158 @@
+target Voynich B: {'h2': 1.987, 'wlen': 5.065, 'wsd': 1.762, 'ttr': 0.211, 'zipf': -1.09, 'near': 0.182, 'rep': 0.081, 'topic': 0.217, 'gap': 0.18}
+back= 3 p_mut=0.5 p_run=0.0 p_fresh=0.0  fit=11.72  h2=1.746 wlen=5.970 wsd=1.535 ttr=0.120 zipf=-0.910 near=0.386 rep=0.372 topic=1.646 gap=0.166
+back= 3 p_mut=0.5 p_run=0.0 p_fresh=0.03  fit=10.08  h2=1.851 wlen=4.603 wsd=1.674 ttr=0.102 zipf=-1.019 near=0.314 rep=0.377 topic=1.398 gap=0.328
+back= 3 p_mut=0.5 p_run=0.0 p_fresh=0.1  fit= 6.45  h2=1.979 wlen=5.064 wsd=1.742 ttr=0.137 zipf=-0.879 near=0.282 rep=0.267 topic=0.966 gap=0.070
+back= 3 p_mut=0.5 p_run=0.15 p_fresh=0.0  fit=12.32  h2=1.532 wlen=4.665 wsd=1.805 ttr=0.063 zipf=-1.310 near=0.334 rep=0.470 topic=1.603 gap=0.193
+  c /= stddev[:, None]
+  c /= stddev[None, :]
+back= 3 p_mut=0.5 p_run=0.15 p_fresh=0.03  fit=10.01  h2=1.908 wlen=5.162 wsd=1.934 ttr=0.121 zipf=-0.957 near=0.314 rep=0.356 topic=1.424 gap=0.200
+back= 3 p_mut=0.5 p_run=0.15 p_fresh=0.1  fit= 6.16  h2=1.959 wlen=4.923 wsd=1.705 ttr=0.126 zipf=-0.939 near=0.281 rep=0.263 topic=0.923 gap=0.081
+back= 3 p_mut=0.5 p_run=0.3 p_fresh=0.0  fit= 9.58  h2=1.419 wlen=4.902 wsd=1.648 ttr=0.061 zipf=-1.357 near=0.388 rep=0.406 topic=1.186 gap=0.142
+back= 3 p_mut=0.5 p_run=0.3 p_fresh=0.03  fit=10.32  h2=1.879 wlen=5.083 wsd=1.771 ttr=0.120 zipf=-0.927 near=0.339 rep=0.340 topic=1.487 gap=0.291
+back= 3 p_mut=0.5 p_run=0.3 p_fresh=0.1  fit= 6.40  h2=1.997 wlen=5.097 wsd=1.773 ttr=0.139 zipf=-0.865 near=0.278 rep=0.253 topic=0.978 gap=0.028
+back= 3 p_mut=0.5 p_run=0.45 p_fresh=0.0  fit= 9.13  h2=1.991 wlen=7.447 wsd=1.682 ttr=0.217 zipf=-0.589 near=0.336 rep=0.297 topic=1.259 gap=0.000
+back= 3 p_mut=0.5 p_run=0.45 p_fresh=0.03  fit= 9.68  h2=1.896 wlen=5.113 wsd=1.790 ttr=0.122 zipf=-0.905 near=0.328 rep=0.339 topic=1.388 gap=0.198
+back= 3 p_mut=0.5 p_run=0.45 p_fresh=0.1  fit= 6.29  h2=1.958 wlen=4.991 wsd=1.748 ttr=0.131 zipf=-0.921 near=0.274 rep=0.260 topic=0.954 gap=0.065
+back= 3 p_mut=0.7 p_run=0.0 p_fresh=0.0  fit= 6.60  h2=1.699 wlen=4.733 wsd=1.688 ttr=0.123 zipf=-1.068 near=0.373 rep=0.289 topic=0.898 gap=0.106
+back= 3 p_mut=0.7 p_run=0.0 p_fresh=0.03  fit= 5.80  h2=1.893 wlen=5.419 wsd=1.918 ttr=0.185 zipf=-0.915 near=0.323 rep=0.223 topic=0.907 gap=0.160
+back= 3 p_mut=0.7 p_run=0.0 p_fresh=0.1  fit= 3.29  h2=1.963 wlen=5.056 wsd=1.865 ttr=0.187 zipf=-0.953 near=0.266 rep=0.176 topic=0.583 gap=0.096
+back= 3 p_mut=0.7 p_run=0.15 p_fresh=0.0  fit= 7.48  h2=1.806 wlen=4.574 wsd=1.734 ttr=0.126 zipf=-1.032 near=0.356 rep=0.285 topic=1.080 gap=0.127
+back= 3 p_mut=0.7 p_run=0.15 p_fresh=0.03  fit= 5.95  h2=1.740 wlen=4.985 wsd=1.680 ttr=0.141 zipf=-0.987 near=0.353 rep=0.251 topic=0.869 gap=0.294
+back= 3 p_mut=0.7 p_run=0.15 p_fresh=0.1  fit= 3.29  h2=1.885 wlen=5.128 wsd=1.732 ttr=0.174 zipf=-0.963 near=0.278 rep=0.188 topic=0.549 gap=0.092
+back= 3 p_mut=0.7 p_run=0.3 p_fresh=0.0  fit= 7.94  h2=1.619 wlen=5.372 wsd=1.743 ttr=0.130 zipf=-1.082 near=0.401 rep=0.275 topic=1.143 gap=0.063
+back= 3 p_mut=0.7 p_run=0.3 p_fresh=0.03  fit= 5.47  h2=1.860 wlen=4.976 wsd=1.784 ttr=0.161 zipf=-0.949 near=0.325 rep=0.238 topic=0.829 gap=0.180
+back= 3 p_mut=0.7 p_run=0.3 p_fresh=0.1  fit= 3.14  h2=1.922 wlen=5.208 wsd=1.819 ttr=0.188 zipf=-0.922 near=0.274 rep=0.173 topic=0.551 gap=0.073
+back= 3 p_mut=0.7 p_run=0.45 p_fresh=0.0  fit= 5.67  h2=1.628 wlen=4.623 wsd=1.700 ttr=0.112 zipf=-1.120 near=0.376 rep=0.283 topic=0.703 gap=0.130
+back= 3 p_mut=0.7 p_run=0.45 p_fresh=0.03  fit= 5.28  h2=1.955 wlen=5.297 wsd=1.860 ttr=0.201 zipf=-0.959 near=0.320 rep=0.216 topic=0.837 gap=0.172
+back= 3 p_mut=0.7 p_run=0.45 p_fresh=0.1  fit= 3.37  h2=1.936 wlen=5.151 wsd=1.830 ttr=0.183 zipf=-0.922 near=0.273 rep=0.177 topic=0.587 gap=0.052
+back= 3 p_mut=0.9 p_run=0.0 p_fresh=0.0  fit= 3.63  h2=1.783 wlen=5.433 wsd=1.851 ttr=0.240 zipf=-0.962 near=0.306 rep=0.166 topic=0.617 gap=-0.009
+back= 3 p_mut=0.9 p_run=0.0 p_fresh=0.03  fit= 2.37  h2=1.888 wlen=5.452 wsd=1.950 ttr=0.273 zipf=-0.947 near=0.267 rep=0.123 topic=0.457 gap=0.151
+back= 3 p_mut=0.9 p_run=0.0 p_fresh=0.1  fit= 1.07  h2=1.893 wlen=5.256 wsd=1.877 ttr=0.257 zipf=-0.959 near=0.229 rep=0.100 topic=0.257 gap=0.098
+back= 3 p_mut=0.9 p_run=0.15 p_fresh=0.0  fit= 2.76  h2=1.734 wlen=6.228 wsd=1.867 ttr=0.279 zipf=-0.908 near=0.307 rep=0.151 topic=0.330 gap=0.069
+back= 3 p_mut=0.9 p_run=0.15 p_fresh=0.03  fit= 1.78  h2=1.897 wlen=5.306 wsd=2.010 ttr=0.268 zipf=-0.959 near=0.254 rep=0.113 topic=0.367 gap=0.095
+back= 3 p_mut=0.9 p_run=0.15 p_fresh=0.1  fit= 0.96  h2=1.882 wlen=5.162 wsd=1.835 ttr=0.244 zipf=-1.009 near=0.235 rep=0.101 topic=0.260 gap=0.053
+back= 3 p_mut=0.9 p_run=0.3 p_fresh=0.0  fit= 2.33  h2=1.872 wlen=4.805 wsd=1.952 ttr=0.218 zipf=-1.062 near=0.288 rep=0.155 topic=0.409 gap=0.094
+back= 3 p_mut=0.9 p_run=0.3 p_fresh=0.03  fit= 2.05  h2=1.879 wlen=5.185 wsd=1.885 ttr=0.250 zipf=-0.961 near=0.269 rep=0.135 topic=0.401 gap=0.144
+back= 3 p_mut=0.9 p_run=0.3 p_fresh=0.1  fit= 1.08  h2=1.947 wlen=5.223 wsd=1.953 ttr=0.266 zipf=-0.970 near=0.218 rep=0.099 topic=0.268 gap=0.018
+back= 3 p_mut=0.9 p_run=0.45 p_fresh=0.0  fit= 2.53  h2=1.681 wlen=6.051 wsd=1.781 ttr=0.250 zipf=-0.971 near=0.310 rep=0.153 topic=0.278 gap=0.090
+back= 3 p_mut=0.9 p_run=0.45 p_fresh=0.03  fit= 2.16  h2=1.883 wlen=5.602 wsd=1.950 ttr=0.289 zipf=-0.942 near=0.258 rep=0.117 topic=0.406 gap=0.142
+back= 3 p_mut=0.9 p_run=0.45 p_fresh=0.1  fit= 1.02  h2=1.898 wlen=5.264 wsd=1.912 ttr=0.259 zipf=-0.983 near=0.231 rep=0.093 topic=0.238 gap=0.097
+back= 8 p_mut=0.5 p_run=0.0 p_fresh=0.0  fit= 8.44  h2=1.473 wlen=5.497 wsd=1.981 ttr=0.083 zipf=-1.138 near=0.361 rep=0.261 topic=1.241 gap=0.103
+back= 8 p_mut=0.5 p_run=0.0 p_fresh=0.03  fit= 7.32  h2=1.898 wlen=5.095 wsd=1.799 ttr=0.125 zipf=-0.922 near=0.291 rep=0.201 topic=1.177 gap=0.080
+back= 8 p_mut=0.5 p_run=0.0 p_fresh=0.1  fit= 5.01  h2=1.916 wlen=4.902 wsd=1.662 ttr=0.121 zipf=-0.977 near=0.252 rep=0.164 topic=0.862 gap=0.054
+back= 8 p_mut=0.5 p_run=0.15 p_fresh=0.0  fit= 8.78  h2=1.863 wlen=3.589 wsd=1.464 ttr=0.061 zipf=-1.321 near=0.302 rep=0.353 topic=1.164 gap=0.128
+back= 8 p_mut=0.5 p_run=0.15 p_fresh=0.03  fit= 7.24  h2=1.910 wlen=4.706 wsd=1.802 ttr=0.116 zipf=-0.968 near=0.270 rep=0.223 topic=1.149 gap=0.053
+back= 8 p_mut=0.5 p_run=0.15 p_fresh=0.1  fit= 4.46  h2=1.946 wlen=5.021 wsd=1.811 ttr=0.131 zipf=-0.885 near=0.234 rep=0.148 topic=0.794 gap=0.039
+back= 8 p_mut=0.5 p_run=0.3 p_fresh=0.0  fit= 7.15  h2=1.309 wlen=5.311 wsd=1.434 ttr=0.068 zipf=-1.210 near=0.383 rep=0.364 topic=0.753 gap=0.135
+back= 8 p_mut=0.5 p_run=0.3 p_fresh=0.03  fit= 7.70  h2=1.898 wlen=4.990 wsd=1.845 ttr=0.118 zipf=-0.968 near=0.287 rep=0.200 topic=1.236 gap=0.102
+back= 8 p_mut=0.5 p_run=0.3 p_fresh=0.1  fit= 4.78  h2=1.976 wlen=5.025 wsd=1.799 ttr=0.136 zipf=-0.922 near=0.243 rep=0.155 topic=0.841 gap=0.059
+back= 8 p_mut=0.5 p_run=0.45 p_fresh=0.0  fit= 8.08  h2=1.545 wlen=4.293 wsd=1.477 ttr=0.056 zipf=-1.385 near=0.379 rep=0.312 topic=1.072 gap=0.046
+back= 8 p_mut=0.5 p_run=0.45 p_fresh=0.03  fit= 6.74  h2=1.966 wlen=5.337 wsd=1.951 ttr=0.146 zipf=-0.918 near=0.284 rep=0.190 topic=1.102 gap=0.010
+back= 8 p_mut=0.5 p_run=0.45 p_fresh=0.1  fit= 4.53  h2=1.992 wlen=4.974 wsd=1.812 ttr=0.131 zipf=-0.871 near=0.227 rep=0.138 topic=0.812 gap=-0.025
+back= 8 p_mut=0.7 p_run=0.0 p_fresh=0.0  fit= 4.82  h2=1.703 wlen=6.018 wsd=1.646 ttr=0.172 zipf=-0.992 near=0.351 rep=0.159 topic=0.768 gap=0.096
+back= 8 p_mut=0.7 p_run=0.0 p_fresh=0.03  fit= 3.90  h2=1.990 wlen=5.697 wsd=2.026 ttr=0.217 zipf=-0.875 near=0.253 rep=0.119 topic=0.721 gap=0.116
+back= 8 p_mut=0.7 p_run=0.0 p_fresh=0.1  fit= 1.93  h2=1.959 wlen=5.116 wsd=1.837 ttr=0.188 zipf=-0.903 near=0.208 rep=0.094 topic=0.464 gap=0.012
+back= 8 p_mut=0.7 p_run=0.15 p_fresh=0.0  fit= 3.80  h2=1.858 wlen=4.770 wsd=1.898 ttr=0.153 zipf=-0.980 near=0.304 rep=0.157 topic=0.656 gap=0.046
+back= 8 p_mut=0.7 p_run=0.15 p_fresh=0.03  fit= 3.10  h2=1.864 wlen=5.017 wsd=1.964 ttr=0.163 zipf=-0.989 near=0.274 rep=0.134 topic=0.588 gap=0.068
+back= 8 p_mut=0.7 p_run=0.15 p_fresh=0.1  fit= 1.96  h2=1.892 wlen=5.073 wsd=1.784 ttr=0.170 zipf=-0.971 near=0.232 rep=0.106 topic=0.456 gap=-0.012
+back= 8 p_mut=0.7 p_run=0.3 p_fresh=0.0  fit= 4.26  h2=1.673 wlen=5.185 wsd=1.803 ttr=0.140 zipf=-1.013 near=0.347 rep=0.174 topic=0.671 gap=0.060
+back= 8 p_mut=0.7 p_run=0.3 p_fresh=0.03  fit= 4.04  h2=1.835 wlen=5.309 wsd=1.995 ttr=0.168 zipf=-0.955 near=0.263 rep=0.139 topic=0.737 gap=0.084
+back= 8 p_mut=0.7 p_run=0.3 p_fresh=0.1  fit= 1.83  h2=1.996 wlen=4.881 wsd=1.832 ttr=0.181 zipf=-0.935 near=0.200 rep=0.103 topic=0.448 gap=0.011
+back= 8 p_mut=0.7 p_run=0.45 p_fresh=0.0  fit= 4.27  h2=1.542 wlen=5.589 wsd=1.702 ttr=0.135 zipf=-0.989 near=0.354 rep=0.206 topic=0.584 gap=0.020
+back= 8 p_mut=0.7 p_run=0.45 p_fresh=0.03  fit= 3.12  h2=1.934 wlen=5.041 wsd=1.871 ttr=0.188 zipf=-0.915 near=0.255 rep=0.124 topic=0.615 gap=0.025
+back= 8 p_mut=0.7 p_run=0.45 p_fresh=0.1  fit= 1.79  h2=1.962 wlen=5.018 wsd=1.846 ttr=0.182 zipf=-0.952 near=0.216 rep=0.103 topic=0.441 gap=0.030
+back= 8 p_mut=0.9 p_run=0.0 p_fresh=0.0  fit= 2.44  h2=1.781 wlen=5.455 wsd=1.892 ttr=0.241 zipf=-0.960 near=0.263 rep=0.108 topic=0.499 gap=0.209
+back= 8 p_mut=0.9 p_run=0.0 p_fresh=0.03  fit= 1.58  h2=1.960 wlen=5.492 wsd=2.128 ttr=0.303 zipf=-0.931 near=0.168 rep=0.076 topic=0.298 gap=0.016
+back= 8 p_mut=0.9 p_run=0.0 p_fresh=0.1  fit= 0.97  h2=1.925 wlen=5.300 wsd=1.927 ttr=0.266 zipf=-0.960 near=0.180 rep=0.062 topic=0.200 gap=0.017
+back= 8 p_mut=0.9 p_run=0.15 p_fresh=0.0  fit= 1.17  h2=1.798 wlen=4.869 wsd=1.847 ttr=0.203 zipf=-1.081 near=0.260 rep=0.099 topic=0.268 gap=0.051
+back= 8 p_mut=0.9 p_run=0.15 p_fresh=0.03  fit= 1.10  h2=1.919 wlen=5.262 wsd=1.971 ttr=0.265 zipf=-0.957 near=0.184 rep=0.076 topic=0.303 gap=0.019
+back= 8 p_mut=0.9 p_run=0.15 p_fresh=0.1  fit= 0.66  h2=1.870 wlen=5.191 wsd=1.854 ttr=0.234 zipf=-0.989 near=0.203 rep=0.068 topic=0.218 gap=0.019
+back= 8 p_mut=0.9 p_run=0.3 p_fresh=0.0  fit= 2.79  h2=1.721 wlen=6.716 wsd=1.905 ttr=0.321 zipf=-0.878 near=0.234 rep=0.093 topic=0.350 gap=0.159
+back= 8 p_mut=0.9 p_run=0.3 p_fresh=0.03  fit= 1.51  h2=1.907 wlen=5.489 wsd=2.021 ttr=0.275 zipf=-0.943 near=0.207 rep=0.073 topic=0.346 gap=0.051
+back= 8 p_mut=0.9 p_run=0.3 p_fresh=0.1  fit= 0.87  h2=1.923 wlen=5.246 wsd=1.933 ttr=0.254 zipf=-0.971 near=0.180 rep=0.061 topic=0.189 gap=-0.009
+back= 8 p_mut=0.9 p_run=0.45 p_fresh=0.0  fit= 1.59  h2=1.867 wlen=5.321 wsd=1.967 ttr=0.258 zipf=-0.965 near=0.215 rep=0.078 topic=0.394 gap=0.022
+back= 8 p_mut=0.9 p_run=0.45 p_fresh=0.03  fit= 1.25  h2=1.882 wlen=5.380 wsd=2.001 ttr=0.266 zipf=-0.965 near=0.215 rep=0.073 topic=0.307 gap=0.034
+back= 8 p_mut=0.9 p_run=0.45 p_fresh=0.1  fit= 0.99  h2=1.921 wlen=5.303 wsd=1.937 ttr=0.266 zipf=-0.952 near=0.186 rep=0.065 topic=0.191 gap=0.032
+back=20 p_mut=0.5 p_run=0.0 p_fresh=0.0  fit= 4.49  h2=1.605 wlen=5.540 wsd=1.806 ttr=0.093 zipf=-1.087 near=0.337 rep=0.154 topic=0.709 gap=0.021
+back=20 p_mut=0.5 p_run=0.0 p_fresh=0.03  fit= 3.56  h2=1.856 wlen=5.453 wsd=1.757 ttr=0.134 zipf=-0.893 near=0.242 rep=0.107 topic=0.673 gap=-0.023
+back=20 p_mut=0.5 p_run=0.0 p_fresh=0.1  fit= 2.87  h2=2.001 wlen=5.288 wsd=1.975 ttr=0.146 zipf=-0.863 near=0.171 rep=0.079 topic=0.586 gap=-0.011
+back=20 p_mut=0.5 p_run=0.15 p_fresh=0.0  fit= 4.50  h2=1.892 wlen=4.463 wsd=2.096 ttr=0.121 zipf=-0.901 near=0.201 rep=0.249 topic=0.640 gap=0.072
+back=20 p_mut=0.5 p_run=0.15 p_fresh=0.03  fit= 4.08  h2=1.929 wlen=5.042 wsd=1.919 ttr=0.127 zipf=-0.943 near=0.209 rep=0.104 topic=0.765 gap=0.033
+back=20 p_mut=0.5 p_run=0.15 p_fresh=0.1  fit= 2.57  h2=2.013 wlen=5.033 wsd=1.803 ttr=0.139 zipf=-0.907 near=0.183 rep=0.079 topic=0.547 gap=0.000
+back=20 p_mut=0.5 p_run=0.3 p_fresh=0.0  fit= 5.45  h2=1.588 wlen=4.901 wsd=1.960 ttr=0.079 zipf=-1.154 near=0.288 rep=0.222 topic=0.824 gap=0.089
+back=20 p_mut=0.5 p_run=0.3 p_fresh=0.03  fit= 4.21  h2=1.821 wlen=5.408 wsd=1.826 ttr=0.123 zipf=-0.940 near=0.238 rep=0.106 topic=0.772 gap=0.033
+back=20 p_mut=0.5 p_run=0.3 p_fresh=0.1  fit= 2.66  h2=1.980 wlen=4.965 wsd=1.809 ttr=0.133 zipf=-0.911 near=0.187 rep=0.087 topic=0.558 gap=-0.010
+back=20 p_mut=0.5 p_run=0.45 p_fresh=0.0  fit= 5.02  h2=1.922 wlen=5.198 wsd=1.779 ttr=0.114 zipf=-0.962 near=0.261 rep=0.121 topic=0.885 gap=0.020
+back=20 p_mut=0.5 p_run=0.45 p_fresh=0.03  fit= 4.09  h2=1.918 wlen=4.908 wsd=1.793 ttr=0.127 zipf=-0.933 near=0.209 rep=0.133 topic=0.754 gap=0.021
+back=20 p_mut=0.5 p_run=0.45 p_fresh=0.1  fit= 2.70  h2=1.988 wlen=5.067 wsd=1.819 ttr=0.136 zipf=-0.899 near=0.198 rep=0.088 topic=0.564 gap=0.003
+back=20 p_mut=0.7 p_run=0.0 p_fresh=0.0  fit= 2.59  h2=1.734 wlen=5.857 wsd=1.864 ttr=0.190 zipf=-0.863 near=0.260 rep=0.122 topic=0.477 gap=-0.008
+back=20 p_mut=0.7 p_run=0.0 p_fresh=0.03  fit= 1.43  h2=1.888 wlen=5.064 wsd=1.798 ttr=0.176 zipf=-0.943 near=0.209 rep=0.077 topic=0.387 gap=0.033
+back=20 p_mut=0.7 p_run=0.0 p_fresh=0.1  fit= 0.97  h2=1.899 wlen=4.983 wsd=1.778 ttr=0.169 zipf=-0.974 near=0.195 rep=0.072 topic=0.310 gap=0.017
+back=20 p_mut=0.7 p_run=0.15 p_fresh=0.0  fit= 2.66  h2=1.606 wlen=5.554 wsd=1.692 ttr=0.139 zipf=-1.023 near=0.284 rep=0.105 topic=0.483 gap=0.016
+back=20 p_mut=0.7 p_run=0.15 p_fresh=0.03  fit= 1.65  h2=1.958 wlen=5.315 wsd=1.964 ttr=0.199 zipf=-0.892 near=0.184 rep=0.064 topic=0.412 gap=0.007
+back=20 p_mut=0.7 p_run=0.15 p_fresh=0.1  fit= 1.11  h2=1.936 wlen=5.232 wsd=1.857 ttr=0.185 zipf=-0.918 near=0.176 rep=0.057 topic=0.318 gap=0.034
+back=20 p_mut=0.7 p_run=0.3 p_fresh=0.0  fit= 2.96  h2=1.816 wlen=4.428 wsd=1.654 ttr=0.117 zipf=-1.144 near=0.293 rep=0.133 topic=0.506 gap=0.012
+back=20 p_mut=0.7 p_run=0.3 p_fresh=0.03  fit= 1.67  h2=1.818 wlen=5.016 wsd=1.778 ttr=0.162 zipf=-1.014 near=0.249 rep=0.094 topic=0.392 gap=0.037
+back=20 p_mut=0.7 p_run=0.3 p_fresh=0.1  fit= 1.11  h2=1.955 wlen=5.242 wsd=1.865 ttr=0.194 zipf=-0.905 near=0.174 rep=0.061 topic=0.321 gap=0.033
+back=20 p_mut=0.7 p_run=0.45 p_fresh=0.0  fit= 3.02  h2=2.002 wlen=5.475 wsd=2.217 ttr=0.200 zipf=-0.880 near=0.195 rep=0.100 topic=0.605 gap=0.012
+back=20 p_mut=0.7 p_run=0.45 p_fresh=0.03  fit= 1.78  h2=1.939 wlen=5.616 wsd=1.923 ttr=0.212 zipf=-0.835 near=0.177 rep=0.061 topic=0.402 gap=0.023
+back=20 p_mut=0.7 p_run=0.45 p_fresh=0.1  fit= 1.06  h2=1.974 wlen=5.245 wsd=1.864 ttr=0.196 zipf=-0.886 near=0.164 rep=0.058 topic=0.294 gap=-0.021
+back=20 p_mut=0.9 p_run=0.0 p_fresh=0.0  fit= 2.31  h2=1.586 wlen=5.636 wsd=1.684 ttr=0.209 zipf=-0.991 near=0.306 rep=0.143 topic=0.120 gap=-0.006
+back=20 p_mut=0.9 p_run=0.0 p_fresh=0.03  fit= 1.04  h2=1.875 wlen=5.263 wsd=1.909 ttr=0.256 zipf=-0.971 near=0.178 rep=0.051 topic=0.160 gap=0.003
+back=20 p_mut=0.9 p_run=0.0 p_fresh=0.1  fit= 1.03  h2=1.895 wlen=5.183 wsd=1.869 ttr=0.240 zipf=-0.988 near=0.163 rep=0.049 topic=0.133 gap=0.079
+back=20 p_mut=0.9 p_run=0.15 p_fresh=0.0  fit= 0.66  h2=1.812 wlen=4.780 wsd=1.919 ttr=0.197 zipf=-1.093 near=0.188 rep=0.089 topic=0.197 gap=0.030
+back=20 p_mut=0.9 p_run=0.15 p_fresh=0.03  fit= 1.15  h2=1.921 wlen=5.197 wsd=1.964 ttr=0.267 zipf=-0.981 near=0.149 rep=0.052 topic=0.163 gap=0.014
+back=20 p_mut=0.9 p_run=0.15 p_fresh=0.1  fit= 1.35  h2=1.909 wlen=5.340 wsd=1.915 ttr=0.267 zipf=-0.958 near=0.170 rep=0.048 topic=0.107 gap=0.008
+back=20 p_mut=0.9 p_run=0.3 p_fresh=0.0  fit= 1.71  h2=1.672 wlen=5.635 wsd=1.769 ttr=0.232 zipf=-1.002 near=0.273 rep=0.119 topic=0.164 gap=0.042
+back=20 p_mut=0.9 p_run=0.3 p_fresh=0.03  fit= 0.84  h2=1.850 wlen=5.145 wsd=1.906 ttr=0.233 zipf=-1.024 near=0.184 rep=0.060 topic=0.144 gap=-0.005
+back=20 p_mut=0.9 p_run=0.3 p_fresh=0.1  fit= 0.95  h2=1.880 wlen=5.135 wsd=1.851 ttr=0.240 zipf=-0.994 near=0.173 rep=0.057 topic=0.130 gap=-0.010
+back=20 p_mut=0.9 p_run=0.45 p_fresh=0.0  fit= 0.77  h2=1.820 wlen=4.871 wsd=1.903 ttr=0.208 zipf=-1.058 near=0.204 rep=0.074 topic=0.151 gap=-0.008
+back=20 p_mut=0.9 p_run=0.45 p_fresh=0.03  fit= 1.29  h2=1.913 wlen=5.357 wsd=1.996 ttr=0.275 zipf=-0.962 near=0.161 rep=0.049 topic=0.153 gap=0.013
+back=20 p_mut=0.9 p_run=0.45 p_fresh=0.1  fit= 1.26  h2=1.932 wlen=5.230 wsd=1.895 ttr=0.264 zipf=-0.959 near=0.164 rep=0.049 topic=0.118 gap=-0.015
+back=40 p_mut=0.5 p_run=0.0 p_fresh=0.0  fit= 2.58  h2=1.725 wlen=5.114 wsd=1.698 ttr=0.097 zipf=-1.131 near=0.298 rep=0.101 topic=0.434 gap=0.051
+back=40 p_mut=0.5 p_run=0.0 p_fresh=0.03  fit= 2.14  h2=1.952 wlen=5.183 wsd=1.845 ttr=0.135 zipf=-0.882 near=0.164 rep=0.059 topic=0.461 gap=0.028
+back=40 p_mut=0.5 p_run=0.0 p_fresh=0.1  fit= 1.54  h2=1.946 wlen=5.042 wsd=1.903 ttr=0.128 zipf=-0.918 near=0.172 rep=0.062 topic=0.347 gap=0.002
+back=40 p_mut=0.5 p_run=0.15 p_fresh=0.0  fit= 2.83  h2=1.865 wlen=4.638 wsd=1.862 ttr=0.102 zipf=-1.005 near=0.220 rep=0.106 topic=0.549 gap=-0.002
+back=40 p_mut=0.5 p_run=0.15 p_fresh=0.03  fit= 1.98  h2=1.869 wlen=5.185 wsd=1.698 ttr=0.120 zipf=-0.970 near=0.216 rep=0.079 topic=0.432 gap=-0.008
+back=40 p_mut=0.5 p_run=0.15 p_fresh=0.1  fit= 1.37  h2=1.959 wlen=4.974 wsd=1.803 ttr=0.133 zipf=-0.913 near=0.168 rep=0.064 topic=0.316 gap=0.043
+back=40 p_mut=0.5 p_run=0.3 p_fresh=0.0  fit= 3.07  h2=1.679 wlen=4.365 wsd=1.790 ttr=0.081 zipf=-1.135 near=0.261 rep=0.188 topic=0.382 gap=0.014
+back=40 p_mut=0.5 p_run=0.3 p_fresh=0.03  fit= 2.27  h2=1.893 wlen=5.658 wsd=1.895 ttr=0.144 zipf=-0.864 near=0.186 rep=0.066 topic=0.471 gap=0.006
+back=40 p_mut=0.5 p_run=0.3 p_fresh=0.1  fit= 1.43  h2=1.961 wlen=4.983 wsd=1.801 ttr=0.130 zipf=-0.923 near=0.175 rep=0.064 topic=0.332 gap=0.011
+back=40 p_mut=0.5 p_run=0.45 p_fresh=0.0  fit= 3.13  h2=1.742 wlen=6.059 wsd=1.963 ttr=0.134 zipf=-0.841 near=0.174 rep=0.066 topic=0.571 gap=0.013
+back=40 p_mut=0.5 p_run=0.45 p_fresh=0.03  fit= 2.12  h2=1.894 wlen=4.866 wsd=1.773 ttr=0.114 zipf=-0.991 near=0.225 rep=0.094 topic=0.447 gap=0.034
+back=40 p_mut=0.5 p_run=0.45 p_fresh=0.1  fit= 1.71  h2=1.911 wlen=5.068 wsd=1.712 ttr=0.120 zipf=-0.964 near=0.204 rep=0.069 topic=0.384 gap=-0.018
+back=40 p_mut=0.7 p_run=0.0 p_fresh=0.0  fit= 1.61  h2=1.729 wlen=5.305 wsd=1.943 ttr=0.152 zipf=-1.024 near=0.216 rep=0.073 topic=0.379 gap=0.017
+back=40 p_mut=0.7 p_run=0.0 p_fresh=0.03  fit= 0.81  h2=1.880 wlen=5.170 wsd=1.831 ttr=0.180 zipf=-0.919 near=0.187 rep=0.068 topic=0.228 gap=0.009
+back=40 p_mut=0.7 p_run=0.0 p_fresh=0.1  fit= 1.05  h2=1.962 wlen=4.972 wsd=1.856 ttr=0.172 zipf=-0.936 near=0.149 rep=0.051 topic=0.171 gap=0.006
+back=40 p_mut=0.7 p_run=0.15 p_fresh=0.0  fit= 1.34  h2=1.792 wlen=5.815 wsd=1.847 ttr=0.193 zipf=-0.897 near=0.192 rep=0.056 topic=0.247 gap=0.000
+back=40 p_mut=0.7 p_run=0.15 p_fresh=0.03  fit= 0.78  h2=1.863 wlen=5.170 wsd=1.891 ttr=0.176 zipf=-0.957 near=0.201 rep=0.076 topic=0.230 gap=-0.015
+back=40 p_mut=0.7 p_run=0.15 p_fresh=0.1  fit= 1.00  h2=1.900 wlen=5.097 wsd=1.772 ttr=0.170 zipf=-0.928 near=0.169 rep=0.049 topic=0.188 gap=0.033
+back=40 p_mut=0.7 p_run=0.3 p_fresh=0.0  fit= 1.60  h2=1.706 wlen=5.825 wsd=1.725 ttr=0.186 zipf=-0.932 near=0.255 rep=0.086 topic=0.275 gap=0.007
+back=40 p_mut=0.7 p_run=0.3 p_fresh=0.03  fit= 1.39  h2=1.980 wlen=5.641 wsd=2.042 ttr=0.228 zipf=-0.844 near=0.154 rep=0.049 topic=0.216 gap=-0.012
+back=40 p_mut=0.7 p_run=0.3 p_fresh=0.1  fit= 0.98  h2=1.855 wlen=5.019 wsd=1.721 ttr=0.156 zipf=-0.979 near=0.195 rep=0.059 topic=0.177 gap=0.009
+back=40 p_mut=0.7 p_run=0.45 p_fresh=0.0  fit= 0.97  h2=1.857 wlen=4.853 wsd=1.887 ttr=0.154 zipf=-0.963 near=0.172 rep=0.069 topic=0.232 gap=-0.003
+back=40 p_mut=0.7 p_run=0.45 p_fresh=0.03  fit= 0.90  h2=1.845 wlen=5.360 wsd=1.933 ttr=0.190 zipf=-0.927 near=0.196 rep=0.068 topic=0.204 gap=0.011
+back=40 p_mut=0.7 p_run=0.45 p_fresh=0.1  fit= 0.88  h2=1.936 wlen=5.166 wsd=1.817 ttr=0.184 zipf=-0.921 near=0.175 rep=0.055 topic=0.181 gap=-0.013
+back=40 p_mut=0.9 p_run=0.0 p_fresh=0.0  fit= 1.29  h2=1.857 wlen=5.224 wsd=1.929 ttr=0.246 zipf=-1.004 near=0.175 rep=0.052 topic=0.082 gap=0.073
+back=40 p_mut=0.9 p_run=0.0 p_fresh=0.03  fit= 1.64  h2=1.900 wlen=5.379 wsd=1.987 ttr=0.270 zipf=-0.972 near=0.144 rep=0.040 topic=0.079 gap=0.010
+back=40 p_mut=0.9 p_run=0.0 p_fresh=0.1  fit= 1.63  h2=1.891 wlen=5.385 wsd=1.900 ttr=0.266 zipf=-0.958 near=0.151 rep=0.040 topic=0.067 gap=-0.004
+back=40 p_mut=0.9 p_run=0.15 p_fresh=0.0  fit= 0.90  h2=1.825 wlen=5.009 wsd=1.864 ttr=0.209 zipf=-1.065 near=0.185 rep=0.051 topic=0.134 gap=-0.020
+back=40 p_mut=0.9 p_run=0.15 p_fresh=0.03  fit= 1.49  h2=1.880 wlen=5.345 wsd=1.954 ttr=0.268 zipf=-0.976 near=0.166 rep=0.047 topic=0.081 gap=-0.003
+back=40 p_mut=0.9 p_run=0.15 p_fresh=0.1  fit= 1.69  h2=1.916 wlen=5.345 wsd=1.921 ttr=0.268 zipf=-0.950 near=0.150 rep=0.040 topic=0.058 gap=-0.000
+back=40 p_mut=0.9 p_run=0.3 p_fresh=0.0  fit= 1.77  h2=1.669 wlen=5.590 wsd=1.806 ttr=0.233 zipf=-0.980 near=0.268 rep=0.116 topic=0.114 gap=0.043
+back=40 p_mut=0.9 p_run=0.3 p_fresh=0.03  fit= 1.15  h2=1.873 wlen=5.186 wsd=1.940 ttr=0.243 zipf=-0.985 near=0.162 rep=0.052 topic=0.115 gap=0.003
+back=40 p_mut=0.9 p_run=0.3 p_fresh=0.1  fit= 1.59  h2=1.910 wlen=5.221 wsd=1.890 ttr=0.255 zipf=-0.961 near=0.146 rep=0.043 topic=0.055 gap=0.028
+back=40 p_mut=0.9 p_run=0.45 p_fresh=0.0  fit= 0.99  h2=1.831 wlen=5.266 wsd=1.889 ttr=0.242 zipf=-1.027 near=0.190 rep=0.053 topic=0.139 gap=-0.000
+back=40 p_mut=0.9 p_run=0.45 p_fresh=0.03  fit= 1.43  h2=1.869 wlen=5.415 wsd=1.875 ttr=0.263 zipf=-0.967 near=0.155 rep=0.043 topic=0.102 gap=0.016
+back=40 p_mut=0.9 p_run=0.45 p_fresh=0.1  fit= 1.51  h2=1.917 wlen=5.251 wsd=1.905 ttr=0.255 zipf=-0.956 near=0.147 rep=0.045 topic=0.071 gap=0.029
+
+BEST 5 (fit on everything except word-order gap; lower = closer):
+  fit 0.66 cfg (8, 0.9, 0.15, 0.1) gap 0.019  (Voynich B gap 0.180)
+  fit 0.66 cfg (20, 0.9, 0.15, 0.0) gap 0.030  (Voynich B gap 0.180)
+  fit 0.77 cfg (20, 0.9, 0.45, 0.0) gap -0.008  (Voynich B gap 0.180)
+  fit 0.78 cfg (40, 0.7, 0.15, 0.03) gap -0.015  (Voynich B gap 0.180)
+  fit 0.81 cfg (40, 0.7, 0.0, 0.03) gap 0.009  (Voynich B gap 0.180)
+
+configs with fit < 2.0: 67; their gap range: -0.021 .. 0.098
+
+BEST when the word-order gap is also required: cfg (3, 0.9, 0.45, 0.1)  h2=1.898 wlen=5.264 wsd=1.912 ttr=0.259 zipf=-0.983 near=0.231 rep=0.093 topic=0.238 gap=0.097

@@ -1,0 +1,22 @@
+# Round 38 first attempt (greedy one-null-at-a-time quick solves): failed its known-answer test, kept for the record
+CONTROL Latin 2-letter + nulls      Lat-1st  nulls chosen: [] = 0.0% of glyphs | quick-solve path: start 3.134 (best next: -in 3.090, rejected)
+CONTROL Latin 2-letter + nulls (no nulls)Lat-1st prefix+suffix    631 | train H 3.12 | TEST H 3.29  gain(word order) +0.161  gain(all order) +1.402  dict hits/1000ch   1.3 (x5.60 vs shuffled)
+                            test sample: sitastatunisecotisemrenaneratesesuoetitenelinerutiseseruseratutitabimrepolatiterementitiideresitiesetinenireraderatadieseraetemideraniseereetisereresematitutise
+                            dict hits from: satis 37%, itinere 11%, fines 7%
+CONTROL Latin 2-letter + nulls (nulls deleted)Lat-1st pre+suf -nulls   631 | train H 3.12 | TEST H 3.29  gain(word order) +0.161  gain(all order) +1.402  dict hits/1000ch   1.3 (x5.60 vs shuffled)
+                            test sample: sitastatunisecotisemrenaneratesesuoetitenelinerutiseseruseratutitabimrepolatiterementitiideresitiesetinenireraderatadieseraetemideraniseereetisereresematitutise
+                            dict hits from: satis 37%, itinere 11%, fines 7%
+CONTROL Italian 2-letter + nulls    Ita-70%  nulls chosen: [n] = 0.1% of glyphs | quick-solve path: start 3.346, -n 3.295 (best next: -ch 3.297, rejected)
+CONTROL Italian 2-letter + nulls (no nulls)Ita-70% prefix+suffix    652 | train H 3.32 | TEST H 3.46  gain(word order) +0.046  gain(all order) +1.487  dict hits/1000ch   1.3 (x2.45 vs shuffled)
+                            test sample: loseeterisopecotosuepadifalelatoerisonnnoliranamidisasolofadicoesilovelonidecosiroriririfalosiriralilamelatipamalaneudotudisonemicoreconanatesetevedusiasidinoli
+                            dict hits from: cotal 19%, color 19%, siete 11%
+CONTROL Italian 2-letter + nulls (nulls deleted)Ita-70% pre+suf -nulls   656 | train H 3.31 | TEST H 3.46  gain(word order) +0.057  gain(all order) +1.501  dict hits/1000ch   0.8 (x1.55 vs shuffled)
+                            test sample: renaadalerevateperiafacodisaridealorennresotiviloconeresesicobeanosenorevocasilotelololosirenolotisosimaricolemirirartedicereralonetatevimiponadolacinoinocorero
+                            dict hits from: cotal 43%, venne 6%, veder 6%
+VOYNICH B                           Latin    nulls chosen: [] = 0.0% of glyphs | quick-solve path: start 3.232 (best next: -m 3.211, rejected)
+VOYNICH B (no nulls)        Latin   prefix+suffix    528 | train H 3.25 | TEST H 3.40  gain(word order) +0.133  gain(all order) +1.314  dict hits/1000ch   3.0 (x22.33 vs shuffled)
+                            test sample: sidutiassunededetaneuseretemisberecuunetititinedetetinesepeereteemicusumitusitenereroreredemanusuxesenetineticusatinesaseretinamititimatenereuuipesessuurimadera
+                            dict hits from: tenere 21%, remis 21%, itinere 15%
+VOYNICH B (nulls deleted)   Latin   pre+suf -nulls   528 | train H 3.25 | TEST H 3.40  gain(word order) +0.133  gain(all order) +1.314  dict hits/1000ch   3.0 (x22.33 vs shuffled)
+                            test sample: sidutiassunededetaneuseretemisberecuunetititinedetetinesepeereteemicusumitusitenereroreredemanusuxesenetineticusatinesaseretinamititimatenereuuipesessuurimadera
+                            dict hits from: tenere 21%, remis 21%, itinere 15%

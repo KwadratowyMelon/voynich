@@ -1,0 +1,8 @@
+nullsolve done 15:14
+nulls done 15:18
+amfix done 15:22
+spread done 15:27
+naibbe done 15:28
+syllabic done 15:30
+codebook_run done 15:30
+hints done 15:34

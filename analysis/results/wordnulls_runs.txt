@@ -1,0 +1,96 @@
+CONTROL Latin 2-letter + 10% null wordsLat-1st prefix+suffix     44 | train H 3.14 | TEST H 3.17  gain(word order) +0.172  gain(all order) +1.626  dict hits/1000ch   1.4 (x8.50 vs shuffled) | tstart 50
+                            test sample: eroselivesisadalumineretetusesunerasetunareterevitererererisomaretareteretacecelivitaticolatenasererinererevitereremutereconetatatirenaserumeciteterecetamimusan
+                            dict hits from: remis 27%, satis 18%, itinere 15%
+CONTROL Latin 2-letter + 40% null wordsLat-1st prefix+suffix     45 | train H 3.20 | TEST H 3.22  gain(word order) +0.011  gain(all order) +1.415  dict hits/1000ch   2.1 (x9.80 vs shuffled) | tstart 50
+                            test sample: itatenetiteteteritaserarutaterenisesitisininitesitetinereresiterusimapelerinerumenitetecisinitereditereruteratutesinebitereretininalisisumutatenomitetaleduminer
+                            dict hits from: satis 33%, rerum 20%, misit 12%
+CONTROL Latin homoph 2-letter + 30% null wordsLat-1st prefix+suffix     71 | train H 3.20 | TEST H 3.23  gain(word order) +0.033  gain(all order) +1.500  dict hits/1000ch   2.7 (x9.00 vs shuffled) | tstart 50
+                            test sample: unesatitosoterititedimatemesisatitumesepepisitatisesatiritedesetimatituterititereritinaperisateritatisitimiterepatumaritititamireroresututiseperitanutatitiriser
+                            dict hits from: rerum 33%, iterum 17%, satis 12%
+CONTROL Italian 2-letter + 20% null wordsIta-70% prefix+suffix     44 | train H 3.36 | TEST H 3.37  gain(word order) +0.030  gain(all order) +1.588  dict hits/1000ch   0.5 (x1.44 vs shuffled) | tstart 50
+                            test sample: tanoserosifediraratopilaneloritepireranotiroroselaradisemacosemesitanolocadetalarosiditedicodetosidimipitocunemalorataritanavesetesaconivesoconaditisironiresisa
+                            dict hits from: color 41%, cotal 16%, animo 16%
+CONTROL Italian homoph 2-letter + 10% null wordsIta-70% prefix+suffix     70 | train H 3.36 | TEST H 3.39  gain(word order) +0.046  gain(all order) +1.584  dict hits/1000ch   0.6 (x2.00 vs shuffled) | tstart 50
+                            test sample: reritalasepilanelimapocosimenapedipitevesagitonerelatalesapatocelineracoseriluseralecosositosedidisusinorocotifidiviramiperosimaluceraviponoramalecenositilanodi
+                            dict hits from: cotal 46%, amore 23%, imagine 7%
+CONTROL Italian homoph 2-letter + 40% null wordsIta-70% prefix+suffix     71 | train H 3.39 | TEST H 3.41  gain(word order) -0.002  gain(all order) +1.563  dict hits/1000ch   0.6 (x1.27 vs shuffled) | tstart 50
+                            test sample: tidiresipalaviveninaderinacosemeperegisatogadilolodilalaneridevaricareveronenopesenesemalomenadilodivipemedimeladiselolalatiselolosepominosocodilosevimadadisera
+                            dict hits from: color 38%, cotal 15%, anima 15%
+CONTROL Latin 2-letter + 20% null wordsLat-1st prefix+suffix     44 | train H 3.19 | TEST H 3.21  gain(word order) +0.068  gain(all order) +1.514  dict hits/1000ch   1.9 (x6.43 vs shuffled) | tstart 50
+                            test sample: ereserirenitabenuririsenitaresecitisitutisitisitavelereraserititurecatenumereserinureneresarecisateserutitutaretereranirederitatitatinititamineronututatunotared
+                            dict hits from: misit 25%, rerum 22%, satis 20%
+CONTROL Latin homoph 2-letter + 10% null wordsLat-1st prefix+suffix     70 | train H 3.09 | TEST H 3.10  gain(word order) +0.130  gain(all order) +1.564  dict hits/1000ch   2.7 (x5.73 vs shuffled) | tstart 50
+                            test sample: inerireputeresarederututosetirenititoteritatimiperatutatuterenamititusatitesisirepeseseseratireritutenamitiperatimibetitaserariteremunerumecuseritatisitineceren
+                            dict hits from: rerum 25%, itinere 16%, misit 12%
+CONTROL Latin homoph 2-letter + 40% null wordsLat-1st prefix+suffix     71 | train H 3.20 | TEST H 3.22  gain(word order) +0.008  gain(all order) +1.456  dict hits/1000ch   2.1 (x12.50 vs shuffled) | tstart 50
+                            test sample: icenetisabesesoratetorerinereratutitilatatitinitarinateperitiseditamenenopatesumitalinenutatateretisepesisereribetaterisererilututenatitumileretamisesenetimater
+                            dict hits from: satis 18%, rerum 18%, iterum 18%
+CONTROL Italian 2-letter + 30% null wordsIta-70% prefix+suffix     44 | train H 3.38 | TEST H 3.40  gain(word order) +0.013  gain(all order) +1.591  dict hits/1000ch   0.3 (x1.14 vs shuffled) | tstart 50
+                            test sample: lanatilecaleladolanosodeviremanalanatatapelapesicoriraserarididinonisisetadiluliloreritalalenagicomapisedivenuralotorirenanotiseraniserinotolopedirenalerinenaco
+                            dict hits from: color 42%, cotal 28%, veder 14%
+CONTROL Italian homoph 2-letter + 20% null wordsIta-70% prefix+suffix     70 | train H 3.34 | TEST H 3.36  gain(word order) +0.023  gain(all order) +1.648  dict hits/1000ch   1.1 (x5.00 vs shuffled) | tstart 50
+                            test sample: tesicolecagoparemetecasesedilatocaroreritaremicodimisalonesilonolatesisedipotuderemapatolasetotelalanacatiduroneviretematerecocotomeseracolisesipatacalirarolali
+                            dict hits from: amore 37%, cotal 16%, color 12%
+CONTROL Latin 2-letter + 30% null wordsLat-1st prefix+suffix     45 | train H 3.15 | TEST H 3.16  gain(word order) +0.042  gain(all order) +1.489  dict hits/1000ch   2.9 (x7.33 vs shuffled) | tstart 50
+                            test sample: asecatitereteratitepamatemesiratitumecererisitaniresotiriteperenimutinaterititerebitisarerisaterinotisitiminereratumiditatitamirereresataticereritatutatinirised
+                            dict hits from: rerum 29%, iterum 15%, satis 13%
+CONTROL Latin homoph 2-letter + 20% null wordsLat-1st prefix+suffix     70 | train H 3.15 | TEST H 3.18  gain(word order) +0.072  gain(all order) +1.538  dict hits/1000ch   2.1 (x16.00 vs shuffled) | tstart 50
+                            test sample: ereneriletitabetulilosetitadesecinisitutisitisitededereraseditoturecitenumedeseritudeperesadecisateserutotutaletereranireserititinatititatimiperanutunatunataren
+                            dict hits from: misit 23%, satis 19%, rerum 19%
+CONTROL Italian 2-letter + 10% null wordsIta-70% prefix+suffix     44 | train H 3.35 | TEST H 3.35  gain(word order) +1.244  gain(all order) +2.016  dict hits/1000ch  34.4 (x157.20 vs shuffled) | tstart 50
+                            test sample: iprelatoacnequestesonlequestioncheneltspuovellepontanoiguanalmenteepiueropricoatratteroquellachepiuouiadifellezidiserafincoluimacoepiusindariamoisesamuelequelgi
+                            dict hits from: quest 3%, mente 2%, esser 2%
+CONTROL Italian 2-letter + 40% null wordsIta-70% prefix+suffix     45 | train H 3.42 | TEST H 3.43  gain(word order) +0.003  gain(all order) +1.610  dict hits/1000ch   0.2 (x0.75 vs shuffled) | tstart 50
+                            test sample: salamaratecomadataredarinonelalitiragalesegopasoselasesesoladadolanemidirotasotolirelilesodinedaceladatamidalacedarasococesavacecelitedisevenopaceladamepodavere
+                            dict hits from: cotal 60%, color 20%, anima 20%
+CONTROL Italian homoph 2-letter + 30% null wordsIta-70% prefix+suffix     70 | train H 3.38 | TEST H 3.40  gain(word order) +0.006  gain(all order) +1.600  dict hits/1000ch   0.5 (x1.18 vs shuffled) | tstart 50
+                            test sample: cacanerilonirasolacososidiperatonotananadicodisitorerasimoresisecosevesilosecorelaromelacarocogitafademisiditomorolarericatolevipacemericalocodidimetoloresetata
+                            dict hits from: color 25%, veder 16%, amore 16%
+CONTROL Latin 2-letter + 10% null wordsLat-1st prefix+suffix     44 | train H 3.15 | TEST H 3.17  gain(word order) +0.145  gain(all order) +1.598  dict hits/1000ch   2.5 (x14.25 vs shuffled) | tstart 1000
+                            test sample: erosaniletisidenumineretetutesumeratetunareterelisererererisomaretaretareticecanilititiconatenisarerimererelisereremutareconesatisiremiserumecisaterecatamimusim
+                            dict hits from: remis 39%, misit 37%, manus 5%
+CONTROL Latin 2-letter + 40% null wordsLat-1st prefix+suffix     45 | train H 3.23 | TEST H 3.24  gain(word order) -0.005  gain(all order) +1.462  dict hits/1000ch   1.8 (x6.00 vs shuffled) | tstart 1000
+                            test sample: udemenasibememesatetereraterosanititutatininumitirimineresitumoratiteseleranesatinititocitiniterqpumeresamererabetinerimesoratininelatitatateronetumemelqpataner
+                            dict hits from: itinere 21%, rerum 17%, satis 12%
+CONTROL Latin homoph 2-letter + 30% null wordsLat-1st prefix+suffix     71 | train H 3.19 | TEST H 3.21  gain(word order) +0.023  gain(all order) +1.514  dict hits/1000ch   2.3 (x6.62 vs shuffled) | tstart 1000
+                            test sample: iseritinorotesitaterimitemesarititumerereraritinareditepanereretimitatuteratineselanesiresaditeratiteritamiteperituminatititimirororerututarereretitutitinaresen
+                            dict hits from: iterum 28%, rerum 26%, itinere 15%
+CONTROL Italian 2-letter + 20% null wordsIta-70% prefix+suffix     44 | train H 3.36 | TEST H 3.39  gain(word order) +0.036  gain(all order) +1.603  dict hits/1000ch   0.7 (x2.12 vs shuffled) | tstart 1000
+                            test sample: nerevamivatacolemeniloderedimonalolalerenolimivadimefonatesinataconeridisicanedemenoconalasicanicolatolonisutatedimenemonetelavananesitolanisericonovomitomacone
+                            dict hits from: anime 50%, cotal 12%, animo 12%
+CONTROL Italian homoph 2-letter + 10% null wordsIta-70% prefix+suffix     70 | train H 3.32 | TEST H 3.31  gain(word order) +1.315  gain(all order) +2.113  dict hits/1000ch  36.2 (x91.89 vs shuffled) | tstart 1000
+                            test sample: iprelatoacnequestesonlequestioncheneltspuovellepontanoiguanalmenteepiueroprichatratteroquellachepiuhuiadifellezidiserafincoluimachepiusindariamoisesamuelequelgi
+                            dict hits from: quest 3%, perch 2%, mente 2%
+CONTROL Italian homoph 2-letter + 40% null wordsIta-70% prefix+suffix     71 | train H 3.36 | TEST H 3.38  gain(word order) +0.003  gain(all order) +1.587  dict hits/1000ch   0.2 (x0.26 vs shuffled) | tstart 1000
+                            test sample: toconesodilaconedosicesolalinepedesenonetinacodadacodedimeronenarolinonesademadenesenepedatolicoliconoderonopelinosedamiletotelilinedatomatilacolanenoricacotese
+                            dict hits from: cotal 75%, color 25%
+CONTROL Latin 2-letter + 20% null wordsLat-1st prefix+suffix     44 | train H 3.15 | TEST H 3.16  gain(word order) +0.062  gain(all order) +1.511  dict hits/1000ch   2.0 (x5.88 vs shuffled) | tstart 1000
+                            test sample: erenerasetitibetusasasetitasecerimanitutanitasitovelerericesitaturerametosesenerituseneresaserinimecerutatutasemereritirederitatimatititatasanerututumitutatired
+                            dict hits from: satis 30%, rerum 30%, itinere 17%
+CONTROL Latin homoph 2-letter + 10% null wordsLat-1st prefix+suffix     70 | train H 3.24 | TEST H 3.23  gain(word order) +1.509  gain(all order) +2.205  dict hits/1000ch  29.2 (x166.75 vs shuffled) | tstart 1000
+                            test sample: deosclivsoisadflumensabimquodsupranomiunnavimusvergebatabeisofluminestpariacscclivitatecollisnascebaipturadvertasushuicetcontrniariuspassuumscirciterccinfimusap
+                            dict hits from: neque 3%, caesar 2%, erant 2%
+CONTROL Latin homoph 2-letter + 40% null wordsLat-1st prefix+suffix     71 | train H 3.18 | TEST H 3.20  gain(word order) +0.010  gain(all order) +1.474  dict hits/1000ch   2.8 (x9.29 vs shuffled) | tstart 1000
+                            test sample: enisirotesitatitodusiniterititererareresereresaretaseranateretibesemisalinoratumarerariceseredaniresanatesatitesarerivetatinorererilosesumerutiremesatiliremorin
+                            dict hits from: rerum 34%, itinere 20%, misit 17%
+CONTROL Italian 2-letter + 30% null wordsIta-70% prefix+suffix     44 | train H 3.38 | TEST H 3.39  gain(word order) +0.014  gain(all order) +1.606  dict hits/1000ch   0.8 (x1.90 vs shuffled) | tstart 1000
+                            test sample: deseralomidoletedesepetocerenesidiserarecodicovemerarepolilatetasesanaloritadiladirelaredilesicemigicanotecosililerilalosisiranorisanelesiredecovelesidelasosemi
+                            dict hits from: cotal 27%, veder 22%, color 16%
+CONTROL Italian homoph 2-letter + 20% null wordsIta-70% prefix+suffix     70 | train H 3.34 | TEST H 3.37  gain(word order) +0.016  gain(all order) +1.630  dict hits/1000ch   0.6 (x1.88 vs shuffled) | tstart 1000
+                            test sample: tedicorecogolaredetecasemeveratocaroreritaridicovidisaponesiponolatedisisilotuveremalatocosetotelaconacatidunonesiretedatenecocotomesinacopisedilatacarenarolapi
+                            dict hits from: color 35%, amore 21%, cotal 14%
+CONTROL Latin 2-letter + 30% null wordsLat-1st prefix+suffix     45 | train H 3.15 | TEST H 3.16  gain(word order) +0.029  gain(all order) +1.514  dict hits/1000ch   2.0 (x7.83 vs shuffled) | tstart 1000
+                            test sample: iresatiteretenitutepisitesesirititosesereramitinaremotaniteperenisataniterutiteneritarareramiterunotamitasineneritisidatititisirereremititusereratititatinurased
+                            dict hits from: rerum 17%, itinere 17%, tamen 15%
+CONTROL Latin homoph 2-letter + 20% null wordsLat-1st prefix+suffix     70 | train H 3.21 | TEST H 3.23  gain(word order) +0.060  gain(all order) +1.530  dict hits/1000ch   2.0 (x11.75 vs shuffled) | tstart 1000
+                            test sample: inatusetarepecareteteturesemitumadeteseretesetesiminisinetimeresetumecareramitiseremalititemumatecitinesesesetucatineretunitepesadereraposereliseresedeserosesiv
+                            dict hits from: satis 19%, misit 19%, itinere 19%
+CONTROL Italian 2-letter + 10% null wordsIta-70% prefix+suffix     44 | train H 3.35 | TEST H 3.35  gain(word order) +1.244  gain(all order) +2.016  dict hits/1000ch  34.4 (x157.20 vs shuffled) | tstart 1000
+                            test sample: iprelatoacnequestesonlequestioncheneltspuovellepontanoiguanalmenteepiueropricoatratteroquellachepiuouiadifellezidiserafincoluimacoepiusindariamoisesamuelequelgi
+                            dict hits from: quest 3%, mente 2%, esser 2%
+CONTROL Italian 2-letter + 40% null wordsIta-70% prefix+suffix     45 | train H 3.38 | TEST H 3.39  gain(word order) +0.004  gain(all order) +1.704  dict hits/1000ch   0.4 (x1.00 vs shuffled) | tstart 1000
+                            test sample: toconaloredicoparotacatosisenalaratanonetenecomemicomemimelocapelosenopateramerenatenalemesosacodecoporanocoladecolamedidetovadedinarisomivisecodinaponicecovete
+                            dict hits from: cotal 50%, dolor 10%, divina 10%
+CONTROL Italian homoph 2-letter + 30% null wordsIta-70% prefix+suffix     70 | train H 3.36 | TEST H 3.38  gain(word order) +0.010  gain(all order) +1.602  dict hits/1000ch   0.7 (x1.38 vs shuffled) | tstart 1000
+                            test sample: sederarosedorelisemecipocalenesidisemerecosicocaretatecotenapalameralanovilasirasitetavesiremegarifacalopacositerevinanodisivalolamalenamivesicolatesisenaroseri
+                            dict hits from: cotal 70%, veder 11%, vedere 5%

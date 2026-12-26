@@ -1,0 +1,64 @@
+1. Do lines fill a width? (paragraph-last lines left out; null = words shuffled among the lines of each page)
+  text                          var real  var null   ratio    first word vs rest     last word vs rest    words/line vs length
+  Voynich B                        152.0     212.6    0.72  +0.083 (null +0.064)  -0.003 (null +0.060)    -0.423 (null -0.005)
+  Voynich A                         83.3     129.3    0.64  +0.068 (null +0.066)  +0.021 (null +0.060)    -0.485 (null +0.002)
+  Caesar wrapped at 56               7.7     118.7    0.06  -0.661 (null +0.004)  -0.674 (null +0.002)    -0.911 (null +0.003)
+  Dante wrapped at 56                4.4      94.8    0.05  -0.684 (null -0.009)  -0.654 (null -0.002)    -0.933 (null +0.003)
+  Caesar in B's word counts        340.1     345.8    0.98  -0.049 (null +0.005)  -0.019 (null +0.005)    +0.072 (null +0.001)
+  nonsense, own lines              307.0     306.1    1.00  +0.307 (null +0.312)  +0.310 (null +0.317)    +0.006 (null +0.005)
+  Voynich B: first and last word by how wide the words between them are (2322 lines; narrowest third / middle / widest third):
+    length             first word       5.55 / 5.81 / 5.31   last word 5.30 / 4.82 / 4.01
+  Voynich A: first and last word by how wide the words between them are (1339 lines; narrowest third / middle / widest third):
+    length             first word       5.55 / 5.24 / 4.99   last word 5.19 / 4.61 / 4.16
+  Caesar wrapped at 56: first and last word by how wide the words between them are (2583 lines; narrowest third / middle / widest third):
+    length             first word       8.89 / 7.26 / 5.38   last word 7.94 / 5.87 / 4.07
+  Dante wrapped at 56: first and last word by how wide the words between them are (2000 lines; narrowest third / middle / widest third):
+    length             first word       6.33 / 5.07 / 3.43   last word 5.17 / 3.59 / 2.53
+  Caesar in B's word counts: first and last word by how wide the words between them are (2070 lines; narrowest third / middle / widest third):
+    length             first word       6.06 / 6.17 / 5.79   last word 6.01 / 6.00 / 6.00
+  nonsense, own lines: first and last word by how wide the words between them are (2327 lines; narrowest third / middle / widest third):
+    length             first word       5.16 / 5.14 / 5.29   last word 5.30 / 5.14 / 5.21
+
+2. Is the paragraph's first line its own class beyond its first word?
+  Voynich B  as written             JSD first lines vs others 0.5084   random line sets 0.3555 ± 0.0095   z +16.1
+  Voynich B  p read as k, f as t    JSD first lines vs others 0.4746   random line sets 0.3435 ± 0.0098   z +13.4
+  Voynich B  most over-represented in first lines (after the mapping; count, ratio): ykchdy 4 x22, okchedy 12 x5, okchdy 5 x4, qokchedy 9 x4, shdy 5 x4, otchedy 4 x3, okchey 4 x3, qokol 5 x3, qotedy 7 x2, shol 4 x2, qotal 4 x2, oky 4 x2
+  Voynich B  words 2+ that contain p or f       first lines  24.5% (of 787)   other lines   4.0% (of 19813)
+  Voynich B  words 2+ that contain k or t       first lines  35.8% (of 787)   other lines  49.0% (of 19813)
+  Voynich B  words 2+ that contain any gallows  first lines  58.6% (of 787)   other lines  52.7% (of 19813)
+  Voynich A  as written             JSD first lines vs others 0.5010   random line sets 0.3787 ± 0.0094   z +13.1
+  Voynich A  p read as k, f as t    JSD first lines vs others 0.4332   random line sets 0.3627 ± 0.0089   z +7.9
+  Voynich A  most over-represented in first lines (after the mapping; count, ratio): qoteol 4 x14, oldaiin 4 x8, shey 19 x4, choly 4 x4, okchy 5 x4, shor 15 x3, otchol 5 x3, okor 4 x2, otol 6 x2, qoty 5 x2, oty 7 x2, sheol 7 x2
+  Voynich A  words 2+ that contain p or f       first lines  22.9% (of 971)   other lines   2.4% (of 8703)
+  Voynich A  words 2+ that contain k or t       first lines  30.1% (of 971)   other lines  42.1% (of 8703)
+  Voynich A  words 2+ that contain any gallows  first lines  51.7% (of 971)   other lines  44.4% (of 8703)
+
+3. Why do -edy/-ey thin at line end?
+  Voynich B: share of -edy/-ey words by position (lines of 6+ words): first 26.1%  2nd 35.3%  3rd 34.0%  middle 29.9%  penult 29.4%  last 12.8%
+  Voynich B: ending share mid-line -> line-last (lines of 4+ words), by change: -am 0.4->13.5  -y 9.0->19.6  -other 3.8->7.0  -dy 5.9->8.1  -om 0.0->1.3  -d 1.5->2.0  -s 1.7->2.2  -an 0.1->0.5  -or 2.4->2.5  -l 3.5->3.5  -al 5.2->5.1  -in 0.6->0.3  -o 1.9->1.3  -iin 2.6->1.5  -ain 5.5->4.3  -ol 5.1->3.1  -r 4.4->2.0  -aiin 8.2->5.0  -eedy 5.5->2.2  -ar 7.0->3.7  -ey 6.2->2.8  -eey 6.2->1.7  -edy 13.2->6.9
+  Voynich B: words whose stem takes -edy/-ey mid-line: mid 74.8%  last 52.1%  (x0.70);  -edy/-ey words themselves: mid 31.1%  last 13.6%  (x0.44)
+  Voynich B: first and last word by how wide the words between them are (2322 lines; narrowest third / middle / widest third):
+    -am                first word       0.0% / 0.1% / 0.3%   last word 9.6% / 16.0% / 15.5%
+    -y (not -dy/-ey)   first word       4.8% / 5.4% / 4.7%   last word 17.4% / 17.3% / 23.0%
+    -edy/-ey           first word    27.9% / 29.2% / 22.5%   last word 18.7% / 12.8% / 8.4%
+    length             first word       5.55 / 5.81 / 5.31   last word 5.30 / 4.82 / 4.01
+    stem ch     (15.2% of mid -edy/-ey): mid-line 1255 words, -edy 36% -ey 18% -eey 10% -dy 9%         | line-last  90 words, -edy 36% -ey 17% -dy 14% -y 7%
+    stem qok    (14.5% of mid -edy/-ey): mid-line 1721 words, -eedy 16% -edy 14% -ain 14% -eey 13%     | line-last 110 words, -y 23% -am 17% -al 12% -eey 9%
+    stem sh     (13.4% of mid -edy/-ey): mid-line  945 words, -edy 42% -ey 20% -eey 10% -eedy 8%       | line-last  40 words, -edy 48% -ey 20% -am 10% -dy 8%
+    stem ot     (5.8% of mid -edy/-ey): mid-line  830 words, -edy 16% -ar 13% -aiin 12% -al 11%       | line-last  80 words, -am 30% -y 15% -ain 11% -aiin 9%
+    stem ok     (5.8% of mid -edy/-ey): mid-line  853 words, -aiin 17% -ain 13% -eey 13% -ar 12%      | line-last  85 words, -am 21% -y 16% -eedy 11% -ain 11%
+    stem qot    (3.4% of mid -edy/-ey): mid-line  484 words, -edy 17% -eedy 13% -aiin 12% -ar 11%     | line-last  49 words, -y 24% -am 14% -ar 12% -aiin 10%
+  Voynich A: share of -edy/-ey words by position (lines of 6+ words): first 8.5%  2nd 11.0%  3rd 10.3%  middle 10.9%  penult 7.2%  last 1.9%
+  Voynich A: ending share mid-line -> line-last (lines of 4+ words), by change: -am 0.9->6.5  -y 17.0->21.9  -aiin 9.6->13.8  -other 7.0->10.7  -dy 5.1->8.3  -om 0.6->3.2  -d 1.3->3.0  -al 3.6->5.1  -ain 1.7->3.1  -an 0.4->1.7  -ar 4.0->4.8  -in 0.2->0.4  -edy 0.1->0.3  -eedy 0.1->0.1  -iin 2.1->2.0  -s 3.0->2.7  -l 1.7->0.9  -r 2.9->1.8  -eey 4.0->0.6  -o 4.8->1.3  -ey 5.9->2.1  -or 9.0->2.1  -ol 15.0->3.9
+  Voynich A: words whose stem takes -edy/-ey mid-line: mid 67.2%  last 53.3%  (x0.79);  -edy/-ey words themselves: mid 10.1%  last 3.0%  (x0.30)
+  Voynich A: first and last word by how wide the words between them are (1339 lines; narrowest third / middle / widest third):
+    -am                first word       0.2% / 0.2% / 0.4%   last word 4.9% / 6.3% / 8.1%
+    -y (not -dy/-ey)   first word    15.2% / 12.8% / 10.7%   last word 19.7% / 22.4% / 24.2%
+    -edy/-ey           first word       6.7% / 9.4% / 6.5%   last word 5.4% / 1.6% / 1.1%
+    length             first word       5.55 / 5.24 / 4.99   last word 5.19 / 4.61 / 4.16
+    stem ch     (15.3% of mid -edy/-ey): mid-line  825 words, -ol 31% -or 19% -y 13% -ey 10%           | line-last  44 words, -aiin 18% -om 14% -or 11% -al 9%
+    stem sh     (11.7% of mid -edy/-ey): mid-line  421 words, -ol 24% -o 17% -or 13% -ey 13%           | line-last  23 words, -y 30% -ey 17% -an 17% -ain 9%
+    stem ok     (6.0% of mid -edy/-ey): mid-line  213 words, -ol 16% -y 15% -al 15% -eey 14%          | line-last  23 words, -y 35% -aiin 17% -ol 13% -al 13%
+    stem qok    (5.9% of mid -edy/-ey): mid-line  173 words, -ol 21% -eey 19% -y 14% -aiin 9%         | line-last  11 words, -y 36% -aiin 18% -eey 9% -om 9%
+    stem cth    (5.3% of mid -edy/-ey): mid-line  247 words, -y 28% -ol 17% -or 15% -ey 13%           | line-last  46 words, -y 50% -ol 9% -ar 7% -or 7%
+    stem ckh    (3.7% of mid -edy/-ey): mid-line   84 words, -ey 27% -y 23% -ol 21% -or 8%            | line-last  14 words, -y 50% -ey 21% -or 7% -aiin 7%

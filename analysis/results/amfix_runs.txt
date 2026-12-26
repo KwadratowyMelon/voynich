@@ -1,0 +1,31 @@
+Voynich B    words  23078  m:78.6%  ^:10.3%  $:10.7%  F:0.5%
+Voynich A    words  11231  m:72.3%  ^:12.7%  $:13.8%  F:1.2%
+known Latin  words  17810  m:78.1%  ^:10.5%  $:10.9%  F:0.5%
+nonsense     words  23079  m:78.6%  ^:10.4%  $:10.7%  F:0.4%
+known Italian verbose: 259 words not split back by the unit rule; known Latin glyph pages 72
+known cipher: 584 line-last words merged into -am, rule rewrote 652; Voynich B: rule rewrote 329 words (1.4%); Voynich A: 95 (0.8%)
+examples (B): okedam->okedar  okam->okaiin  cheam->chear  otardam->otardaiin  ykam->ykar  otam->otal  cham->char  oram->oraiin  kam->kaiin  oldam->oldar  tam->taiin  dam->daiin
+CONTROL Ita 2-letter, -am merge, rawIta-70% prefix+suffix     46 | train H 3.08 | TEST H 3.06  gain(word order) +1.508  gain(all order) +2.301  dict hits/1000ch  43.0 (x144.14 vs shuffled)
+                            test sample: sibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseiiveggiobencometitiraunoehltrodisiosichetuacurasestessalegasichefuornonspi
+CONTROL Ita 2-letter, -am merge, ruleIta-70% prefix+suffix     46 | train H 2.99 | TEST H 2.99  gain(word order) +1.611  gain(all order) +2.434  dict hits/1000ch  47.1 (x157.86 vs shuffled)
+                            test sample: sibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseioveggiobencometitiraunoehltrodisiosichetuacurasestessalegasichefuornonspi
+VOYNICH A, -am rule         Italian glyph             32 | train H 3.50 | TEST H 3.50  gain(word order) +0.049  gain(all order) +1.431  dict hits/1000ch   2.2 (x5.75 vs shuffled)
+                            test sample: ltsataconererstiatonfononasiatonenetacterlecaelecontecacovavevapaclpiamalestecacorcerteliecoinconsetiatelecaseseapercoingeorcontiasecaeseonpepatelatermerperelor
+VOYNICH A, -am rule         Italian prefix+suffix    371 | train H 3.38 | TEST H 3.53  gain(word order) +0.003  gain(all order) +1.411  dict hits/1000ch   1.5 (x8.00 vs shuffled)
+                            test sample: eataripinavaterinatuticoeaneaseeceimeelelomolalaimeecolamelanisesaemenomoicoreiloconemecotaenilomisolomosoloeosoninosenomonenolacoronoloselacocorpolaceosilenede
+VOYNICH B, -am rule         Latin   glyph             31 | train H 3.37 | TEST H 3.36  gain(word order) +0.101  gain(all order) +1.288  dict hits/1000ch   4.6 (x15.13 vs shuffled)
+                            test sample: distertateriteldiumiceprostiidistiidititadioticereppriststitatstiamsticerismstitatstiarepusenicistiditeraderteriuanavitiamstiateristiimstiatitieissatitatstituic
+VOYNICH B, -am rule         Latin   prefix+suffix    528 | train H 3.25 | TEST H 3.41  gain(word order) +0.106  gain(all order) +1.319  dict hits/1000ch   1.8 (x13.67 vs shuffled)
+                            test sample: tiratientunededocenouseresemisreretaatelitititenosesitetetoareteolitalalisasitetarerorererematatasesanetitepatasetiteseteretitemitasitidenereaaitesantuaralecepe
+VOYNICH B, -am rule         Italian glyph             31 | train H 3.50 | TEST H 3.50  gain(word order) +0.081  gain(all order) +1.398  dict hits/1000ch   2.3 (x6.00 vs shuffled)
+                            test sample: ntiralcoraleranntimevaildireentireentreconedrevalaiiltisirecosireomirevaleimirecosireolaipianevtirentralonalraltionontreomireoraltireemireostreeeuiorecosireriev
+VOYNICH B, -am rule         Italian prefix+suffix    528 | train H 3.34 | TEST H 3.46  gain(word order) +0.025  gain(all order) +1.489  dict hits/1000ch   0.3 (x1.17 vs shuffled)
+                            test sample: fesuteaelusiriravasaumicisinerlicilaerifetetererasinerididaicitoapelapepenimeterimocimimidinarelabotisiterivelamaterimadomiteranudeneponisodieeedotielaeceparoma
+VOYNICH B, -am rule         German  glyph             31 | train H 3.32 | TEST H 3.33  gain(word order) +0.120  gain(all order) +1.555  dict hits/1000ch  23.0 (x20.12 vs shuffled)
+                            test sample: einerechereserbeinesargeinesseinesseieschesiesarerggeinenescheneshenesaresneneschenesherglnrtsaineseierehereereinhtheiesheneshereinessenesheiesksenheschenesensa
+VOYNICH B, -am rule         German  prefix+suffix    528 | train H 3.34 | TEST H 3.46  gain(word order) +0.020  gain(all order) +1.150  dict hits/1000ch   9.1 (x5.13 vs shuffled)
+                            test sample: difgehiistenenehaiehteneneneiddnenstnendieieieguheneienenehnenenhdhstenereneregenesenenenenemensteseneneienenstdieieneiesaneieieienehemenenannnrenenistneneienoi
+VOYNICH A, -am rule         Latin   glyph             32 | train H 3.47 | TEST H 3.46  gain(word order) +0.080  gain(all order) +1.307  dict hits/1000ch   1.1 (x4.60 vs shuffled)
+                            test sample: rtsatatumenenrtiatusgususariatusesetattenretaeretustetatulaleladatrdiacarertetatuntenterietuostussetiateretanereadentuosbeuntustiaretaereumdedateratencendenerun
+VOYNICH A, -am rule         Latin   prefix+suffix    371 | train H 3.32 | TEST H 3.55  gain(word order) +0.039  gain(all order) +1.156  dict hits/1000ch   1.4 (x7.50 vs shuffled)
+                            test sample: iacontsisulucomisucocirieusenniiriitietatemititeimeiretidatusitecaimisetitremaimisesitidicoesetetineteminetieetenisetisetesesetaremesetetiturerensitureebitasene

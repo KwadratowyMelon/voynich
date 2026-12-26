@@ -1,0 +1,25 @@
+pair cipher: 0 of 23078 words do not split back into their letter pairs
+pair cipher: 0 of 23078 words do not split back into their letter pairs
+Voynich B: 2.35 glyph-pair units per word, 378 unit types
+CONTROL Latin glyph-pairs   Lat-1st glyph pairs       22 | train H 2.77 | TEST H 2.81  gain(word order) +1.809  gain(all order) +2.647  dict hits/1000ch  49.2 (x376.00 vs shuffled)
+                            test sample: radversushuicetcontrariuspassuscirciterccinfimusapertusabsuperiorepartesilvestrisutnonfacileintrorsusperspicipossetintraeassilvashostesinoccultosesecontinebanti
+NONSENSE self-citation      Italian glyph pairs      225 | train H 3.48 | TEST H 3.58  gain(word order) +0.011  gain(all order) +1.288  dict hits/1000ch   4.0 (x8.00 vs shuffled)
+                            test sample: tendiotaleriarantetendcolmseiteseteieareretanenteterereletetanensaenseretecorenencanterarendoneriaretalelenelentententerententarialelrienelentaletanendiotantedi
+VOYNICH B                   German  glyph pairs      253 | train H 3.29 | TEST H 3.36  gain(word order) +0.090  gain(all order) +1.207  dict hits/1000ch  41.2 (x25.00 vs shuffled)
+                            test sample: sttidedesesgeneineimeiumebllenneinertebeehteinehgharnesdeitdenihmertedtnertermeeteinelebherthhnuhertnnelindeineineineineinehehtnwendenedeneuohnedenenerwestedeni
+pair cipher: 0 of 23078 words do not split back into their letter pairs
+pair cipher: 0 of 23078 words do not split back into their letter pairs
+CONTROL Italian glyph-pairs Ita-70% glyph pairs       22 | train H 2.93 | TEST H 2.93  gain(word order) +1.616  gain(all order) +2.476  dict hits/1000ch  50.1 (x191.50 vs shuffled)
+                            test sample: eperopriatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoinaltrocieloiloroscannichequestispi
+VOYNICH B                   Latin   glyph pairs      253 | train H 3.38 | TEST H 3.46  gain(word order) +0.060  gain(all order) +1.146  dict hits/1000ch   5.9 (x53.67 vs shuffled)
+                            test sample: tsinreroteicimistisrenorerriittintisseriessentiicvaatitrinirimasresseritissesreauintiderressiitaiusuttedatrendintintintintisetitsetremiritisuimoritetossetseritn
+VOYNICH A                   Latin   glyph pairs      232 | train H 3.47 | TEST H 3.57  gain(word order) +0.054  gain(all order) +1.049  dict hits/1000ch   2.2 (x6.75 vs shuffled)
+                            test sample: tiireiaetudereunudeilacapianiiserotoosmaittiarerestareremtastestasereciretatesresososeresenircusrseiinisitirelasirerssircuenisetetiseosereseseresenisereoresecia
+pair cipher: 0 of 23078 words do not split back into their letter pairs
+pair cipher: 0 of 23078 words do not split back into their letter pairs
+NONSENSE self-citation      Latin   glyph pairs      225 | train H 3.47 | TEST H 3.60  gain(word order) +0.014  gain(all order) +1.088  dict hits/1000ch   3.4 (x18.80 vs shuffled)
+                            test sample: dintiitesesserendidintmirrteatiridiaiesesedenintitisesesetiteninteinteseditusenictuntisesentonissesedesesenisentindintisentintessesemrainasenteritenintiitentits
+VOYNICH B                   Italian glyph pairs      253 | train H 3.42 | TEST H 3.48  gain(word order) +0.050  gain(all order) +1.427  dict hits/1000ch   6.3 (x15.64 vs shuffled)
+                            test sample: diencucodaiposerserlanimacciostenteriacoahianteipviisedcorecomerlariaieseliallauientetacraliiisiialistotesiantentendenderseraveniatiasecosefiimecosaseliadiacosr
+VOYNICH A                   Italian glyph pairs      232 | train H 3.49 | TEST H 3.59  gain(word order) +0.032  gain(all order) +1.294  dict hits/1000ch   2.9 (x17.50 vs shuffled)
+                            test sample: tiecoeiodepodoarepoisamitialianaceseevmaitdiacosonticucerlantaltanocusecolatartonenenosonoleshensioeinenulesomaresosireshualenototenoenosonanoconolenosoeconomii

@@ -1,0 +1,32 @@
+Voynich paragraph tokens 34857 (A 11231, B 23078), types 7025; lines 4130; Latin 20545, Italian 102005, German 30959; comparing first N=20545 tokens
+text                     alph    h1    h2  wlen wl sd   TTR   zipf  rep% near%  bndMI  wrdMI  topic lineV1 lineV2
+Voynich (all)              26  3.87  2.12  4.86  1.76 0.227  -1.05   8.6  18.4  0.150  0.157  0.279  0.282  0.242
+Voynich A                  25  3.83  2.15  4.79  1.79 0.286  -0.96   7.6  16.9  0.109  0.087  0.139  0.043  0.044
+Voynich B                  25  3.87  1.99  5.08  1.77 0.212  -1.09   8.0  17.9  0.217  0.177  0.215  0.023  0.028
+Latin (Caesar)             26  4.01  3.30  6.00  2.90 0.277  -0.86   3.3   1.2  0.037  0.278  0.083  0.033  0.031
+Italian (Dante)            33  4.01  3.15  3.95  2.23 0.228  -1.02   6.5   2.3  0.153  0.405  0.042  0.033  0.041
+German (Faust)             31  4.13  3.19  4.80  2.47 0.232  -0.98   7.5   6.0  0.057  0.225  0.098  0.030  0.030
+Latin substituted          26  4.01  3.30  6.00  2.90 0.277  -0.86   3.3   1.2  0.038  0.276  0.081  0.029  0.036
+Latin verbose cipher       19  3.78  1.77  4.00  1.17 0.021  -1.42  14.4  25.7  0.007  0.094  0.005  0.019  0.016
+Gibberish: grille          19  3.84  2.73  4.64  1.98 0.467  -0.66   0.4   4.1  0.001  0.000  0.000  0.030  0.027
+Gibberish: self-cite       17  3.37  2.48  6.86  1.18 0.351  -0.43  17.7  37.7  0.027  0.057  0.556  0.027  0.019
+Random: shuffled chars     26  3.87  3.81  4.86  1.76 0.862  -0.59   0.2   0.5 -0.000  0.000  0.002  0.026  0.029
+
+Voynich with multi-stroke glyphs merged (ch, sh, cth, iin, ee ... = 1 symbol): alphabet 36, h1 3.89, h2 2.38
+Slot-grammar coverage (one 10-slot regex): 83.0% of Voynich tokens, 44.5% of types
+top words: [('daiin', 816), ('ol', 531), ('chedy', 494), ('aiin', 459), ('shedy', 424), ('chol', 378), ('or', 365), ('chey', 337), ('ar', 330), ('s', 310), ('qokeedy', 307), ('qokeey', 303)]
+
+Vocabulary distance between sections (Jensen-Shannon, equal 1500-token samples, mean of 30; lower = more alike)
+                 balneo-B    herbal-A    herbal-B    pharma-A     stars-B      text-B
+balneo-B            0.221       0.691       0.511       0.636       0.491       0.424
+herbal-A            0.692       0.320       0.635       0.536       0.682       0.646
+herbal-B            0.503       0.639       0.180       0.590       0.522       0.442
+pharma-A            0.639       0.529       0.584       0.067       0.624       0.610
+stars-B             0.487       0.685       0.525       0.616       0.403       0.469
+text-B              0.419       0.648       0.439       0.603       0.464       0.064
+
+Same scribe & dialect (hand 1, Currier A): herbal vs pharma JSD 0.551 | early vs late herbal 0.447 | herbal vs herbal (random) 0.361
+Labels: 1164 tokens, 837 types; 46% of label types also occur in running text
+          431 label types occur exactly once anywhere (unique names?)
+Paragraph-first lines start with a gallows glyph 75% of the time; other lines 18%
+  'p'/'f' as first glyph: paragraph-first lines 39%, other lines 7.7%

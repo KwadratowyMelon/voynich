@@ -1,0 +1,18 @@
+KNOWN Italian Naibbe-style  Ita-70%  unit types   103 one-letter words 34% | train bits/char 3.38 | TEST bits/char 3.41  word-order gain +0.319  dict hits/1000ch   3.1 (x5.90)
+                            test sample: ianareniolonelalentiodittemecarosenontenegadeptalaritemanemarontiodasttalenolestaltenosedariarialonelenoniaposadenederitelenchalpiihadevalonosonuavane
+KNOWN Latin Naibbe-style    Lat-1st  unit types   102 one-letter words 35% | train bits/char 3.34 | TEST bits/char 3.39  word-order gain +0.239  dict hits/1000ch   3.7 (x23.33)
+                            test sample: inarteriaranareticereraretistelanttientetecerunutisunasubderertelerdieranererecerivecerunareliamtiebinterepianertdeperesiusiterostusostitervitarerfent
+NONSENSE self-citation      Italian  unit types   833 one-letter words 33% | train bits/char 3.31 | TEST bits/char 3.44  word-order gain +0.013  dict hits/1000ch   0.7 (x1.20)
+                            test sample: siarelisarasesedisemasavoasasemisicomalafopiseralirimasapimerasencopisaraperemasamalemaresarematosedicopilitodisasacoeliraralalalediliditarasasarasere
+NONSENSE grille             Italian  unit types  1151 one-letter words 68% | train bits/char 3.36 | TEST bits/char 3.96  word-order gain -0.032  dict hits/1000ch   1.8 (x2.57)
+                            test sample: dotsesilomitiudocacideotanepifailinmisiaoeennernnenaceviulirasosliaocieelinciucdetenciasemasipidirinetaeannvadereasricitotornonosoridopiroarelisoenomo
+VOYNICH B                   Latin    unit types   441 one-letter words 29% | train bits/char 3.22 | TEST bits/char 3.35  word-order gain +0.104  dict hits/1000ch   1.7 (x3.44)
+                            test sample: svutintuteutoseresemisretanentitinemsebinemetoretetaotisasitenarerorerepenitasatetinetastinesamepetinamilabitedeteretesanturatastotesesentatasetisanna
+VOYNICH B                   Italian  unit types   441 one-letter words 29% | train bits/char 3.31 | TEST bits/char 3.41  word-order gain +0.026  dict hits/1000ch   0.7 (x1.44)
+                            test sample: nrariedicoicopolotoraelodisoefarasentomasopocolorediltamoparesenalenononosiditecorasodierasopepanoraserasimiferocenoceteedilitencecatotaediditeginoese
+VOYNICH B                   German   unit types   441 one-letter words 29% | train bits/char 3.25 | TEST bits/char 3.34  word-order gain +0.011  dict hits/1000ch  10.3 (x6.38)
+                            test sample: ddiebistenienenenenerdenstengdreremgenerenenunenehstgeieneiemenerenenenenetstenenerenstderenererunerereienebesenehunuhenistenerdenereneriststehetonien
+VOYNICH A                   Latin    unit types   305 one-letter words 39% | train bits/char 3.20 | TEST bits/char 3.35  word-order gain +0.060  dict hits/1000ch   1.4 (x5.50)
+                            test sample: umicatisistetisuuratindinineneretoteresoniteresitenonitetcitarinenitumitetetetetetetatitanitetiniterisatitetanesitasiatesinerinaitesereriseratarititet
+VOYNICH A                   Italian  unit types   305 one-letter words 39% | train bits/char 3.35 | TEST bits/char 3.52  word-order gain +0.021  dict hits/1000ch   0.7 (x6.00)
+                            test sample: coeafetereecitencimatespelevenonasinonoselanonetemesetavaalasotevelacotinavedanadanarataretavatetanolasatanarenelamaefanelenoteltisadocotanomarilalama

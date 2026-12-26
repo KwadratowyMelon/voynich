@@ -1,0 +1,11 @@
+medlat   syllables/word 2.11, syllable types 1280
+KNOWN syllabary                     medlat   units/word 2.09 types   825 | TEST decoded words: real words 47%  word-order gain +0.079 bits/word | true text: real 62%, gain +0.459 | syllables right 21%, words right 13%
+                                    test sample: caram et * uel cide safra*ne aqua *dila et forticutis et in* et *le bulli et retane cum adrumti pomatoetde et poca pistis copo et satanotane et uini et corrorum
+VOYNICH B [pre+suf]                 medlat   units/word 1.96 types  1470 | TEST decoded words: real words 26%  word-order gain -0.012 bits/word
+                                    test sample: conet pisba etla *tur ad deris pone bene bene otur pone *ris cane inne ane iset ad *ne inne para * *ri pone comet proet etet poqua bene ane iset
+NONSENSE self-citation [chunks]     medlat   units/word 1.97 types  1733 | TEST decoded words: real words 21%  word-order gain +0.004 bits/word
+                                    test sample: ciet accinis citur inbitur inciet inet acciet ciet cumcibus * recitur deciet aet ciet deet super incitur incitur citur acet acciet ciet incitur incitur incitur ciet citur acet cumet tatur
+NONSENSE self-citation [pre+suf]    medlat   units/word 1.97 types  1411 | TEST decoded words: real words 16%  word-order gain +0.005 bits/word
+                                    test sample: siet dendum deet etcum etpe inte poet siet quisri * suet coet aet siet sate acci etet etcum siet istius depe deet etet etet etet depe deet istius mite bere
+VOYNICH B [chunks]                  medlat   units/word 2.10 types  1640 | TEST decoded words: real words 14%  word-order gain +0.004 bits/word
+                                    test sample: cum * bitis *et ne rato dere etdere etcere intiet sare etnum et intere intere et et * intere cum * * pore dis intipe et beet inmire intere et

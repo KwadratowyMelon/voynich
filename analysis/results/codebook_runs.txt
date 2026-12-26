@@ -1,0 +1,20 @@
+KNOWN Italian codebook        Ita-70%  | TEST bits/word 4.11  word-order gain +0.441  | true text: 4.73, gain +0.883 | words decoded right: 35%
+                              test sample: · e l un che · · · per che · de l · · non e · e quel che non si m per che che ·
+VOYNICH B                     Latin    | TEST bits/word 5.06  word-order gain +0.048
+                              test sample: · · · · et ex ad nostris · · ex · · et non etiam in · et et · · in · · esse · ·
+KNOWN Italian homophonic book Ita-70%  | TEST bits/word 3.81  word-order gain +0.404  | true text: 4.73, gain +0.877 | words decoded right: 46%
+                              test sample: · e l con che · · · piu che · de l · · non e · a colui che non si parte pero che che ·
+VOYNICH B                     Italian  | TEST bits/word 4.43  word-order gain +0.059
+                              test sample: · · · · a la l esser · · come · · e di de che · e a · · l · · per · ·
+KNOWN Latin codebook          Lat-1st  | TEST bits/word 3.82  word-order gain +0.193  | true text: 4.21, gain +0.376 | words decoded right: 20%
+                              test sample: in his neque sibi cum erant · et · · · ad per · et · omnia haeduorum et ad partem et in · et propter in ·
+VOYNICH B                     German   | TEST bits/word 4.96  word-order gain +0.042
+                              test sample: · · · · es zu ich einem · · du · · die sich es und · die das · · ich · · und · ·
+NONSENSE self-citation        Italian  | TEST bits/word 3.96  word-order gain +0.001
+                              test sample: di · che tal · l · · e non l si · che la · de · l non io e e la che · la l
+VOYNICH A                     Latin    | TEST bits/word 4.77  word-order gain +0.027
+                              test sample: · · se in gallia quo et · propter · et cum · · · · cum a his · et · in · in a · quod
+NONSENSE grille               Italian  | TEST bits/word 2.61  word-order gain +0.008
+                              test sample: · l · · · · · · · · per · · · · · · l · · s · · · · · · ·
+VOYNICH A                     Italian  | TEST bits/word 4.25  word-order gain +0.016
+                              test sample: · · la e io li e · le · e che · · · · se te di · si · l · la che · a

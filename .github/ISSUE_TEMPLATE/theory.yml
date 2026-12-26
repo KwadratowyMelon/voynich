@@ -1,0 +1,44 @@
+name: Submit a theory
+description: Tell us what you think the Voynich manuscript is, or how to read it
+title: "Theory: "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: A few sentences are enough. What do you think it is, and what made you think so?
+    validations:
+      required: true
+  - type: textarea
+    id: key
+    attributes:
+      label: Can you read any of it? Then give us the whole key
+      description: Every rule and every letter, so that someone else gets the same text as you. Skip this if your idea isn't about reading it.
+  - type: input
+    id: language
+    attributes:
+      label: Which language is it in?
+      placeholder: Latin, Old Czech, none
+  - type: input
+    id: pages
+    attributes:
+      label: Which pages did you use to work it out?
+      description: We'll try your key on other pages.
+      placeholder: f1r, f83r
+  - type: textarea
+    id: test
+    attributes:
+      label: How could we test it?
+      description: What would we see if you're right? And if you're wrong?
+  - type: input
+    id: credit
+    attributes:
+      label: If this ends up in a video, how should we credit you?
+      description: A name or a handle. Leave it empty and we won't name you.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Before you send it
+      options:
+        - label: You can test this, show it in a video and publish the result here, even if it turns out wrong.
+          required: true

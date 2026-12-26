@@ -1,0 +1,8 @@
+KNOWN Italian Naibbe-style  Ita-70%  R8 iters 60000 tstart 1000 seed 2000 unit types   101 one-letter words 34% | train bits/char 3.17 | TEST bits/char 3.16  word-order gain +1.596  dict hits/1000ch  35.4 (x168.00)
+                            test sample: anieealestellesecondolasentenzadiaplatonequestesonlemesieioncheneltuovellepontanoiagualeenteeperopriatratteroquellachepiuhadifielliediaserafincoluiach
+KNOWN Latin Naibbe-style    Lat-1st  R8 iters 60000 tstart 1000 seed 2000 unit types   102 one-letter words 35% | train bits/char 3.05 | TEST bits/char 3.06  word-order gain +1.737  dict hits/1000ch  33.6 (x317.00)
+                            test sample: ricastirisdeeegerantcollisabsummoaequaliterdeclivisadfeumensabimrtettsupranominavimusvergebatabeofluminepartiaccetivitatecoelisnasctebaturadversushuic
+KNOWN Italian Naibbe-style  Ita-70%  R8 iters 60000 tstart 1000 seed 3000 unit types   101 one-letter words 34% | train bits/char 3.37 | TEST bits/char 3.41  word-order gain +0.180  dict hits/1000ch   3.1 (x5.90)
+                            test sample: sepodaralierronditelarolariesusicolisisedutantalanrandicotarntarventacaredieriseacortarodetodiemarmoetesitantuedelontoreetonticoleconcolamolariseecola
+KNOWN Latin Naibbe-style    Lat-1st  R8 iters 60000 tstart 1000 seed 3000 unit types   102 one-letter words 35% | train bits/char 3.05 | TEST bits/char 3.06  word-order gain +1.739  dict hits/1000ch  33.6 (x90.57)
+                            test sample: ricastirisdeeegerantcollisabsummoaequaliterdeclivisadfeumensabimrtettsupranominavimusvergebatabeofluminepartiaccetivitatecoelisnasctebaturadversushuic

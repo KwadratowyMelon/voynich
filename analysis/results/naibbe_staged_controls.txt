@@ -1,0 +1,12 @@
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 1000 staged unit types   101 one-letter words 34% | train bits/char 3.41 | TEST bits/char 3.43  word-order gain +0.162  dict hits/1000ch   2.6 (x5.67)
+                            test sample: setodemaliarmondedenamolalialisicomisisidurantalanmandicosanrlandinracamidialiseacorremoditodialanloatesitarduedimorloneelonsicomiconcolalopelesiecotu
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 1000 staged unit types   102 one-letter words 35% | train bits/char 3.39 | TEST bits/char 3.44  word-order gain +0.152  dict hits/1000ch   1.7 (x4.71)
+                            test sample: inierinitasesesertinatsitiepierietesttitatisesinatuosusereratutiaitinumuitierertatomuaciseptatuetiimiercutiitesasitaenenesesinaroriisutamiesamiumabtta
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 2000 staged unit types   101 one-letter words 34% | train bits/char 3.38 | TEST bits/char 3.41  word-order gain +0.152  dict hits/1000ch   2.9 (x9.33)
+                            test sample: sesosamareenmordidelemoraveesidicolisisedimarlarermandicoterntardinmecamisievideeconmamoselodiemanmoalidelandiesilontoneetonticoliconcoramopavisiecotu
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 2000 staged unit types   102 one-letter words 35% | train bits/char 3.39 | TEST bits/char 3.44  word-order gain +0.126  dict hits/1000ch   1.2 (x11.50)
+                            test sample: inuerinitasesesercinatuitiepieriemertsitatisesinatiosasereramutiuitinetuisuerersatotiacisepsamuetiimuersusiitesasitaenedesesinaroruisumatiesatiemabtta
+KNOWN Italian Naibbe-style  Ita-70%  R8 seed 3000 staged unit types   101 one-letter words 34% | train bits/char 3.44 | TEST bits/char 3.48  word-order gain +0.109  dict hits/1000ch   1.9 (x2.85)
+                            test sample: lalimomoneremielevacominoternoladicaleralutoesonoemoeladitoeegoetaetocomamantelandietomimapilarsoesirsalesoavurmasiegierrgietadisadiedinosicoterardico
+KNOWN Latin Naibbe-style    Lat-1st  R8 seed 3000 staged unit types   102 one-letter words 35% | train bits/char 3.40 | TEST bits/char 3.44  word-order gain +0.140  dict hits/1000ch   1.3 (x8.67)
+                            test sample: inierinitusesedercisatuitiepierietesttitateseminatiesasererutatisitinutsisiorersatutiatidepsatuetiitiercssiitomasitaenosemesinureriisatatiosaniutubtta

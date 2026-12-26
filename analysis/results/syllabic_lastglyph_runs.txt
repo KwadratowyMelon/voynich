@@ -1,0 +1,130 @@
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks]            Latin    units/word 2.09 types  1696 | TEST decoded words: real words 18%  word-order gain +0.000 bits/word
+                                    test sample: sunt * intatum * * attum interque indere * bus ri ini inderant * rique recotis infere interse bus diet inneque netum atem dire nere renebus ani res interi inneque
+GEN B_lastglyph [pre+suf]           Latin    units/word 1.96 types  1438 | TEST decoded words: real words 14%  word-order gain -0.001 bits/word
+                                    test sample: lote eta natu *se *que intu conse conre *se ex dibus dimen conque *tur viter *tis acti quita ex inri derum citu nerent inti are cites neque rore dere derum
+GEN B_lastglyph [chunks]            Italian  units/word 2.09 types  1696 | TEST decoded words: real words 37%  word-order gain -0.001 bits/word
+                                    test sample: il * amoro * * laro alito amano * l se come amate * seto cheverne acerche arasi l dila aperto perro cosi diche perche cheperl come lo arase aperto
+GEN B_lastglyph [pre+suf]           Italian  units/word 1.96 types  1438 | TEST decoded words: real words 39%  word-order gain -0.008 bits/word
+                                    test sample: ata ore vede *to *che lade eto era *to non cosi colui era *le pado *si senro fare non dino lse vede eli diro mati gioce eche ara lte lse
+GEN B_lastglyph [chunks]            German   units/word 2.09 types  1696 | TEST decoded words: real words 28%  word-order gain +0.001 bits/word
+                                    test sample: bin * dietogen * * siegen dieneben diesenden * ist das erden diesente * dasben derrenles diejeder diegein ist gezu dieleben legen erken geder leder derleist erde es dieredas dieleben
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s1         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 20%  word-order gain -0.008 bits/word
+                                    test sample: et * intertum * * ditum intibus intere * rum re neque intetem * rebus reterrent incore intiet rum dese innibus nitum atque dere nire renirum atque so intare innibus
+GEN B_lastglyph [pre+suf] s1        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 17%  word-order gain -0.010 bits/word
+                                    test sample: cumre multu castris *re *que siris inre inta *re et esse essent inti *ra omre *tur dare notu et detis abus roris item dere atque cirum ique inta ari abus
+GEN B_lastglyph [chunks] s1         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 35%  word-order gain -0.004 bits/word
+                                    test sample: cio * erati * * lati erito eradi * l te vere erano * teto sineso ecisi etase l perche ecoto coti altro persi cosi sicol altro be erate ecoto
+GEN B_lastglyph [pre+suf] s1        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 43%  word-order gain -0.010 bits/word
+                                    test sample: ita ore fado *to *che dido eto era *to non come colui era *ne veto *de torla altre non dino ese altdo perli dila insi faro perche parra ete ese
+GEN B_lastglyph [chunks] s1         German   units/word 2.09 types  1696 | TEST decoded words: real words 29%  word-order gain +0.003 bits/word
+                                    test sample: durch * undverne * * wiene undnender underden * ist nicht alle underden * nichtder derhesen undreder undgendie ist dieich undwieder wiene allein dieder wieder derwieist alles sind undbennicht undwieder
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s2         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 21%  word-order gain -0.002 bits/word
+                                    test sample: est * ariori * * atri alique anibus * et ta inte anibus * taque relarunt aperre adire et dese aneque neri inter dere nere reneet inter do aquita aneque
+GEN B_lastglyph [pre+suf] s2        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 13%  word-order gain +0.001 bits/word
+                                    test sample: nire urum fitis *re *bus detis quire quique *re et conse consis quita *tur cori *se oque erum et nete intum notis titus neque dire corant tibus omque intu intum
+GEN B_lastglyph [chunks] s2         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 33%  word-order gain -0.013 bits/word
+                                    test sample: m * aniti * * diti alito aperche * ma se inte apersi * seto tamorce amota arache ma le arato rati parte lta rata tarama parte cio acose arato
+GEN B_lastglyph [pre+suf] s2        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 44%  word-order gain -0.007 bits/word
+                                    test sample: ito aro conle *ta *che lale eta esi *ta ch come colui era *so pato *li gente vero ch diti era quelle ana dite era crene ache corsi ese era
+GEN B_lastglyph [chunks] s2         German   units/word 2.09 types  1696 | TEST decoded words: real words 22%  word-order gain -0.000 bits/word
+                                    test sample: wenn * geteten * * dasten gewider geleden * sie nicht alles geleben * nichtder undbede gemeiund gesenso sie istich gezuder zuten pheles istund zuund undzusie pheles noch gegenicht gezuder
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s3         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 19%  word-order gain -0.003 bits/word
+                                    test sample: tem * interent * * atrent interque indere * rum ri quita indebus * rique rerarunt infere inditi rum sise inneque nerent ita sire nere renerum ita set inniri inneque
+GEN B_lastglyph [pre+suf] s3        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 16%  word-order gain -0.007 bits/word
+                                    test sample: mare quodta pate *re *se dete nere neque *re et quibus quidem neque *tum irum *ta nostri facta et siter eque parte conra siri are ito conse omque eti eque
+GEN B_lastglyph [chunks] s3         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 30%  word-order gain -0.009 bits/word
+                                    test sample: sua * dirode * * perde direto ditate * l li come ditava * lito chevido dipeche dirati l asi dirato rade come ache rache cheral come il dirali dirato
+GEN B_lastglyph [pre+suf] s3        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 42%  word-order gain +0.006 bits/word
+                                    test sample: parra cono quando *ra *si edo era ela *ra io perche perche eta *so rire *ti loto vano io ero ase cendo come eto lte suoda cosi illa ato ase
+GEN B_lastglyph [chunks] s3         German   units/word 2.09 types  1696 | TEST decoded words: real words 21%  word-order gain -0.006 bits/word
+                                    test sample: uns * diesenten * * inten dienender dieseden * sie nicht alles diesegen * nichtder undrenchen diewerund diebendas sie daist dieleder leten pheles daund leund undlesie pheles denn dieichnicht dieleder
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s4         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 17%  word-order gain -0.001 bits/word
+                                    test sample: tum * inferunt * * derunt intere indine * ri que ita indibus * quere reterrent insure insirum ri pese intere terunt quita pere tere reteri quita sit intique intere
+GEN B_lastglyph [pre+suf] s4        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 19%  word-order gain -0.004 bits/word
+                                    test sample: meque noti citis *que *re intis teque tere *que ad esse esset tere *rant uta *li lore citi ad nerum neri hostis petum nere cere partus pere caere nerunt neri
+GEN B_lastglyph [chunks] s4         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 33%  word-order gain -0.015 bits/word
+                                    test sample: ch * erati * * conti erate ecosi * de la alto ecore * late diranso epedi etase de perche erate rati tanto perdi radi dirade tanto chi erala erate
+GEN B_lastglyph [pre+suf] s4        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 40%  word-order gain +0.000 bits/word
+                                    test sample: mita cote una *to *si perna eto ese *to ch vere veder era *li pote *ti monche mate ch dido lra verna come diche eche fino cosi cose lla lra
+GEN B_lastglyph [chunks] s4         German   units/word 2.09 types  1696 | TEST decoded words: real words 24%  word-order gain -0.006 bits/word
+                                    test sample: dich * erdechen * * daschen erleder erdente * mit nicht eine erdenben * nichtder undrenles erweiund ertensie mit zuich ersender senchen meiner zuund senund undsenmit meinen will ergenicht ersender
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s5         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 20%  word-order gain -0.005 bits/word
+                                    test sample: tem * inciri * * atri indique indere * qui re anes inderum * reque revitum invere interti qui tase interque terri omni tare terre reterqui omni his intere interque
+GEN B_lastglyph [pre+suf] s5        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 25%  word-order gain +0.003 bits/word
+                                    test sample: rare resrum caerunt *re *que sirunt nere neque *re et inse inter neque *ris eobus *se ire larum et deti neri tanrunt atque dere tare tutur atque loque neque neri
+GEN B_lastglyph [chunks] s5         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 32%  word-order gain -0.004 bits/word
+                                    test sample: le * etino * * cono erato eral * si te vita eraro * teto cheleme evoche erasi si mala eperto perno questa mache perche chepersi questa ch erate eperto
+GEN B_lastglyph [pre+suf] s5        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 36%  word-order gain -0.008 bits/word
+                                    test sample: parra canse torna *ra *la cona era eto *ra io ache amo eto *do disro *so cosi corse io eti diche china dile esi inte corno dila rito dita diche
+GEN B_lastglyph [chunks] s5         German   units/word 2.09 types  1696 | TEST decoded words: real words 30%  word-order gain -0.023 bits/word
+                                    test sample: dich * undrente * * wiete undleder undgeich * nicht gen eine undgeben * gender dertoles undterder undsenein nicht erden undwieder wiete einem erder wieder derwienicht einen noch undgegen undwieder
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s6         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 19%  word-order gain +0.002 bits/word
+                                    test sample: cum * minerunt * * derunt minere milibus * ti ta atque milibus * tare recirum minore miteri ti pese mitere terunt neque pere tere reteti neque sent minita mitere
+GEN B_lastglyph [pre+suf] s6        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 15%  word-order gain -0.005 bits/word
+                                    test sample: disi nerum galli *se *que inli inse inque *se quod quita quidem inre *runt moti *tum vire rorum quod conri nere castli nerent conre ebus quarum neque laque nere nere
+GEN B_lastglyph [chunks] s6         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 30%  word-order gain -0.009 bits/word
+                                    test sample: il * erate * * alte erato ecosi * do se queste ecome * seto cherade equelche ereno do lila etato tate tutte liche tache chetado tutti noi ecose etato
+GEN B_lastglyph [pre+suf] s6        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 45%  word-order gain -0.012 bits/word
+                                    test sample: inte sule venti *to *che diti ato ara *to l cosi come ara *do maro *si torla vele l dino ese viti eda dila perta gioti eche altra era ese
+GEN B_lastglyph [chunks] s6         German   units/word 2.09 types  1696 | TEST decoded words: real words 27%  word-order gain +0.007 bits/word
+                                    test sample: doch * ichlegen * * ergen ichleben ichdiete * ist das alles ichdienen * dasben derrede ichleider ichgeein ist nichtden ichgeben gegen allen nichtder geder dergeist alles sich ichdiedas ichgeben
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s7         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 20%  word-order gain +0.004 bits/word
+                                    test sample: dum * ariori * * neri adique anibus * rum tis conse anibus * tisque recirent abere aterti rum tare adeque deri esse tare dere rederum esse num anitis adeque
+GEN B_lastglyph [pre+suf] s7        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 19%  word-order gain +0.005 bits/word
+                                    test sample: proque verum utrunt *que *re nerunt inque inti *que ad mini milia inre *tum mori *tis aure perrum ad nete sire posrunt iter nere ese agtus ire viti sita sire
+GEN B_lastglyph [chunks] s7         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 32%  word-order gain +0.003 bits/word
+                                    test sample: mia * eraro * * riro erato erasi * se no come erale * noto cheranso emache eral se perdi erato raro come perche rache cherase come i etano erato
+GEN B_lastglyph [pre+suf] s7        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 48%  word-order gain -0.005 bits/word
+                                    test sample: mati ase viso *to *che laso eto el *to non cosi come era *de corto *si parte torse non dili era uso ane dite era cosna ache dal eta era
+GEN B_lastglyph [chunks] s7         German   units/word 2.09 types  1696 | TEST decoded words: real words 27%  word-order gain -0.003 bits/word
+                                    test sample: welt * undjede * * wiede undteder undleden * sie gen daten undleben * gender dertoles undmarder undnenein sie erich undsender sende damit erder sender dersensie dazu mich undgegen undsender
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s8         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 18%  word-order gain -0.005 bits/word
+                                    test sample: ac * intertis * * setis interque indere * ad ri quibus inderum * rique recitur inferre interet ad tati inneque netis nibus tare nere renead nibus ab interi inneque
+GEN B_lastglyph [pre+suf] s8        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 17%  word-order gain +0.002 bits/word
+                                    test sample: adre quaeti quarent *re *que terent nere neque *re ad conse consis neta *tur corunt *se lere facti ad deri quiter farent netu dere nibus altus neque roque quirum quiter
+GEN B_lastglyph [chunks] s8         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 35%  word-order gain +0.002 bits/word
+                                    test sample: piu * emare * * dire erito erate * se ro come erata * roto checaso equelche erati se perla erato rare come perche rache cherase cosi in eraro erato
+GEN B_lastglyph [pre+suf] s8        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 44%  word-order gain -0.012 bits/word
+                                    test sample: lra monne udo *ra *che edo era ese *ra io cosi come ete *li rino *si verto vene io eta ato modo perde eto lla cerro perche arse ata ato
+GEN B_lastglyph [chunks] s8         German   units/word 2.09 types  1696 | TEST decoded words: real words 31%  word-order gain -0.015 bits/word
+                                    test sample: nach * undlechen * * wiechen undtender unddenich * ist nicht eine unddenben * nichtder derbede undmeder undbenzu ist dasdie undwieder wiechen einem dasder wieder derwieist einen nichts undgenicht undwieder
+Latin    syllables/word 2.35, syllable types 1182
+Italian  syllables/word 1.68, syllable types 2016
+German   syllables/word 1.49, syllable types 3161
+GEN B_lastglyph [chunks] s9         Latin    units/word 2.09 types  1696 | TEST decoded words: real words 17%  word-order gain -0.004 bits/word
+                                    test sample: ab * interum * * nerum intere inliti * se que quita inlibus * quere reterrunt incore indiri se peet indere derum ita pere dere redese ita quos innique indere
+GEN B_lastglyph [pre+suf] s9        Latin    units/word 1.96 types  1438 | TEST decoded words: real words 16%  word-order gain -0.001 bits/word
+                                    test sample: quodre eatis casttum *re *que petum tare tati *re et eter erat taque *ris eore *te nire multis et debus neri portum contur dere atque noto conque exti nese neri
+GEN B_lastglyph [chunks] s9         Italian  units/word 2.09 types  1696 | TEST decoded words: real words 34%  word-order gain -0.002 bits/word
+                                    test sample: non * etido * * lado erito erate * l di come eraro * dito chedaso epoche erano l sesi eperto perdo come seche perche cheperl come su eradi eperto
+GEN B_lastglyph [pre+suf] s9        Italian  units/word 1.96 types  1438 | TEST decoded words: real words 42%  word-order gain -0.005 bits/word
+                                    test sample: sata terro viso *to *ra aso eto eche *to io cosi cosi era *de pate *se corla miro io dite eti esso eli dila lre pano era eche era eti
+GEN B_lastglyph [chunks] s9         German   units/word 2.09 types  1696 | TEST decoded words: real words 24%  word-order gain -0.005 bits/word
+                                    test sample: will * dieseles * * dasles diesender diegete * er nicht eine diegeben * nichtder unddechen diemeund diegeist er sieich diezuder zules eine sieund zuund undzuer einen ach diegenicht diezuder

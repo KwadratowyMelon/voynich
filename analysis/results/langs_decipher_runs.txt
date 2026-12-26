@@ -1,0 +1,84 @@
+CONTROL glyph-subst         czech   glyph             24 | train H 3.10 | TEST H 3.09  gain(word order) +1.063  gain(all order) +2.663  dict hits/1000ch  43.3 (x287.50 vs shuffled)
+                            test sample: esvehopovolanivlcivestadeovciatsiuvadejicokoliksvemuospravedlneniatsejakkolivymlouvajinaprikladnasvetjeobklopujicijenzijevlakaldosvehokruhuvzdyckybudouvinnizvla
+NONSENSE self-citation      czech   prefix+suffix    758 | train H 3.33 | TEST H 3.64  gain(word order) +0.004  gain(all order) +1.738  dict hits/1000ch   0.7 (x15.00 vs shuffled)
+                            test sample: laruzevinatinalajejenanalatihonenileponazanenevezazepolisesenilalenepoananeneneponanelevevipovenanananinanenaveetipovinelaliporuzenarazinananenavesenazenenaneve
+VOYNICH B                   czech   word             930 | train H 4.15 | TEST H 5.14  gain(word order) +0.117  gain(all order) +0.122  dict hits/1000ch   0.0 (x0.50 vs shuffled)
+                            test sample: izneecteaonaanemcsduoeenaadneicolddooieeseneseuteslpcemmeniaaoioeniivnunoalaoilanntlocplozthavnaslnimtnctslarihoacajnonazsiesateiouhinieaioziazmiiisoasneiitsaoa
+NONSENSE self-citation      catalan glyph             28 | train H 3.57 | TEST H 3.59  gain(word order) +0.009  gain(all order) +1.337  dict hits/1000ch   0.8 (x2.73 vs shuffled)
+                            test sample: nalarenoyysnaaeniaenilaelarenalanalaresnoysdapasnaaesnalatalanalaeslaosenaaenianaarelarenilanalaenaaenaaenaanilanaarelareslalaresnaaenianalanosenaarelamenopreni
+VOYNICH B                   catalan prefix+suffix    528 | train H 3.14 | TEST H 3.29  gain(word order) +0.042  gain(all order) +1.591  dict hits/1000ch   5.7 (x21.00 vs shuffled)
+                            test sample: nataloaylirededagaraiceneselauleneloarenacalaremasecaretemaineleanalocacasacalerinanenenerenaralosasirelaremalomalarecataselaralatacopiseredeaaamesiyloanacareta
+CONTROL homophonic          occitan prefix+suffix     72 | train H 3.29 | TEST H 3.32  gain(word order) +0.241  gain(all order) +1.917  dict hits/1000ch   1.4 (x6.80 vs shuffled)
+                            test sample: semenenedosesamalerodetereselabitapouelanouesemedemolevenosesenanidepiboleredetquaganariseniseninaroredelanenarilimeredodedameueseuquanesereselinalareuinosesete
+VOYNICH B                   occitan glyph             31 | train H 3.41 | TEST H 3.40  gain(word order) +0.103  gain(all order) +1.643  dict hits/1000ch   5.5 (x22.42 vs shuffled)
+                            test sample: stodenladenedesstinemeuncodeestodeestdelasecdemeneuuntorodelarodeanodemeneonodelarodeaneuioeuemtodestdenasendentiauantdeanodeadentodeenodeartdegeroadelarodediem
+CONTROL glyph-subst         greek   glyph             24 | train H 2.85 | TEST H 2.85  gain(word order) +1.201  gain(all order) +2.798  dict hits/1000ch  46.5 (x264.57 vs shuffled)
+                            test sample: asemenathnyuchstonkabalarhcaroeipekiekeinosgurisekaitokoyefebgalasanestriyeomwstoumphxestouswmoustokontariisasthmeshkiantikrutoutobgalewsstasthqiakiepeseacwntas
+NONSENSE self-citation      greek   prefix+suffix    758 | train H 3.26 | TEST H 3.52  gain(word order) +0.011  gain(all order) +1.563  dict hits/1000ch   2.6 (x4.91 vs shuffled)
+                            test sample: kasekanatasatakakhtalanakapaswtatakametakatatanakakamenatotatakakotameitatotatimetatakananamenatatatatatatatanaopamenatanakamesekatalakalatatatanatotakatothtana
+VOYNICH B                   greek   word             930 | train H 3.80 | TEST H 4.78  gain(word order) +0.106  gain(all order) +0.103  dict hits/1000ch   0.3 (x1.33 vs shuffled)
+                            test sample: uineoharsetastaiwiowesaoositamaanssniitoiatsioanrittsanktnatoaoeaniiirinasniarpitataootsahipsieaoitapittsspaiantkkmosakossaaiasaaaonesiasmpiiikliaiaokstanapiaok
+NONSENSE self-citation      hebrew  glyph             28 | train H 3.44 | TEST H 3.45  gain(word order) -0.002  gain(all order) +0.712  dict hits/1000ch  14.8 (x13.18 vs shuffled)
+                            test sample: alyhmvawbbyalhvalhvalyhvyhmvalyhalyhmvtawbyolbltalhvtalyhklyhalyhvtyhwrvalhvalhalhmvyhmvalyhalyhvalhvalhvalhalyhalhmvyhmvtyhyhmvtalhvalhalyhawrvalhmvyhnvawbmval
+VOYNICH B                   hebrew  prefix+suffix    528 | train H 3.34 | TEST H 3.44  gain(word order) +0.073  gain(all order) +0.662  dict hits/1000ch  13.2 (x10.00 vs shuffled)
+                            test sample: vbalattkydyhyhymotymdahvhyhabkvhvhymmyhabababyhymyhobyhvhymmvhahmxrymomklvmalahymvhvdvhvhyhamymymghvmyhabyhymymatabyhatvhvhabytatwmotanvhyhyhmmlyhvmkymmvmktyhvt
+CONTROL homophonic          arabic  prefix+suffix     80 | train H 3.08 | TEST H 3.10  gain(word order) +0.072  gain(all order) +0.660  dict hits/1000ch   7.9 (x2.84 vs shuffled)
+                            test sample: ianalananamarylalamkraiklaialanabynaiabalalafalalanaianalalatomalatamamamanalalalalalalamalaiamalklanalanalylhlanankmalalobanalamalalamalslalanamalafalhlamanaih
+VOYNICH B                   arabic  glyph             31 | train H 3.00 | TEST H 2.98  gain(word order) +0.045  gain(all order) +0.829  dict hits/1000ch  27.0 (x14.51 vs shuffled)
+                            test sample: tyimalkamalamavtyhnabaolyimaatyimaatymakataymabalaoolyinimakanimaanimabalainimakanimaalaodialabyimatymalatalmalyhalafymaanimaamalyimaanimaanymasamiamakanimamhab
+CONTROL homophonic          czech   prefix+suffix     75 | train H 3.05 | TEST H 3.03  gain(word order) +1.775  gain(all order) +2.698  dict hits/1000ch  44.8 (x511.50 vs shuffled)
+                            test sample: istinaucetcestnostinasichlekaruzejmenamladychvetsijichcastumisizaslouzitiuctubailaskuprostehoclovekaasponjapisuotomcojsemsamvidelazakusilnejednouanamnohamistech
+VOYNICH B                   czech   glyph             31 | train H 3.70 | TEST H 3.71  gain(word order) +0.071  gain(all order) +1.627  dict hits/1000ch   1.0 (x10.40 vs shuffled)
+                            test sample: stinedponedanebstecalezdlinaastinaastnaposalnaledezzdtivinapovinaocinaledaicinapovinaodezyiesaltinastnedosednedteosoutnaocinaonedtinaacinaovtnauarionapovinaneal
+CONTROL glyph-subst         catalan glyph             25 | train H 2.86 | TEST H 2.88  gain(word order) +1.228  gain(all order) +2.799  dict hits/1000ch  55.5 (x161.50 vs shuffled)
+                            test sample: asacercarunarbrequetefullasdetotscolorsquiesqueentonpobletvoltandebevesabmoltcuidadoperquesinotperdriasveurasenlocastellmoltsdarbrestotsbonichsydetotscolorsnols
+NONSENSE self-citation      catalan prefix+suffix    758 | train H 3.09 | TEST H 3.38  gain(word order) -0.017  gain(all order) +1.472  dict hits/1000ch   3.5 (x7.40 vs shuffled)
+                            test sample: lamelalanasasalavatasanalaradenanalarelalananalalalaremacatanalalonarealananalorenanalalalarelalasalanalalanalaararilalaralaremelalatalasananasalacalalalalenala
+VOYNICH B                   catalan word             930 | train H 3.70 | TEST H 4.69  gain(word order) +0.112  gain(all order) +0.129  dict hits/1000ch   0.2 (x1.00 vs shuffled)
+                            test sample: curelullalsaarllrllnlylsnaeretsiaaatdahlllrblrslslnptrtehreotallrraasstrisraildaialtanpnnleoaittnareuurvnsvanlenavmelnrasyeultteenmeanalstmaaaeaaellaaaeselmlsaa
+NONSENSE self-citation      occitan glyph             28 | train H 3.58 | TEST H 3.59  gain(word order) -0.003  gain(all order) +1.377  dict hits/1000ch   5.3 (x16.44 vs shuffled)
+                            test sample: laridesouunsaieloiesorieridelarilaridenlouncatansaiensaritarilarienriouesaiesoilaideridesorisariesaiesaielaisorisaideridenriridensaiesoilarilouesaiderimelotdeso
+VOYNICH B                   occitan prefix+suffix    528 | train H 3.41 | TEST H 3.54  gain(word order) +0.118  gain(all order) +1.546  dict hits/1000ch   1.8 (x10.25 vs shuffled)
+                            test sample: colineaoundereresadenleseletouueseunoretolonoreueleboremedeiseneelouncolarolanerisesisesemenirountetidenoreuounfanorelamesenoratocobecesedeveooadetiounosoladema
+CONTROL homophonic          greek   prefix+suffix     76 | train H 3.27 | TEST H 3.29  gain(word order) +0.167  gain(all order) +1.785  dict hits/1000ch   2.7 (x5.17 vs shuffled)
+                            test sample: aiaseiotasatasemeiotapalakanosenamaneiosanakotolasekalwshnarakenataraseiotwseiosananaiopapasesotathrotoracakesarasecesatosamakarakonataposotothserapathmagakesop
+VOYNICH B                   greek   glyph             31 | train H 3.30 | TEST H 3.30  gain(word order) +0.079  gain(all order) +1.675  dict hits/1000ch   6.0 (x13.45 vs shuffled)
+                            test sample: leitonmatonatogleipakouneitaaleitaaletamalaetakonouuneititamatitaapitakonaipitamatitaanouriosakeitaletonalontoneiasadetaapitaatoneitaapitaatetahakiatamatitatiak
+CONTROL glyph-subst         hebrew  glyph             22 | train H 3.23 | TEST H 3.28  gain(word order) +0.700  gain(all order) +1.383  dict hits/1000ch  45.0 (x94.47 vs shuffled)
+                            test sample: wlmvyomdvkmwpjmolobvdtmvalhhomdymvbnyhmmbnyhqhtyhymnhmwvrrbnyvalbnwmvalbnalqnhbnyrxmbnalyalbntvxbncypbnalqnhbnmxtbnomwybnalqnhbnyvalbnozryhbncpnyhbntxtbnasyrbna
+NONSENSE self-citation      hebrew  prefix+suffix    758 | train H 3.25 | TEST H 3.42  gain(word order) -0.003  gain(all order) +0.643  dict hits/1000ch   3.3 (x1.57 vs shuffled)
+                            test sample: hymyhyhvhvalhyhyhynydymyhyalathyhvhyklhvhyhyhyhyhvhyklalhvhyhvhyhvhyklyhvhvhyhvklhyhyhyhyhvklhyhvhyhvhvhyhyhyhyvalklhvhymyhvklmyhyhymyhvdyhyhyhyhyhyhyhyhvhvhyhy
+VOYNICH B                   hebrew  word             930 | train H 3.57 | TEST H 4.16  gain(word order) -0.013  gain(all order) -0.011  dict hits/1000ch   1.1 (x1.10 vs shuffled)
+                            test sample: mnlmvbykmhltmbyrovoyhlylymabwvpmvvvvtvnvvybwvmytnvwrbytdnlytakahllvvtnvlmatvmbavylhwmwraybnmmwbahnbybnbvhmnvbybymhyalybmhayhvarwyyhbbtvyavytvvvlvyaammwyylabvamm
+NONSENSE self-citation      arabic  glyph             28 | train H 3.07 | TEST H 3.07  gain(word order) -0.000  gain(all order) +0.676  dict hits/1000ch  11.9 (x4.24 vs shuffled)
+                            test sample: lmianalattllmaalhaalhiaaianalmialmianallatlympmllmaallmiaymialmiaaliaabalmaalhalmanaianalhialmiaalmaalmaalmalhialmanaianaliaianallmaalhalmialatalmanaiaralapnalh
+VOYNICH B                   arabic  prefix+suffix    528 | train H 3.08 | TEST H 3.19  gain(word order) -0.007  gain(all order) +0.642  dict hits/1000ch   2.9 (x1.25 vs shuffled)
+                            test sample: siaralybhmalalamayammalalalaipflalhiyalpiaiaiarkmalaialalamtalalmanhiayalalalaratanaralalalpiayhianatalaialsrhifyaialayanalaiayalaralatalalalyylalatbhmyarayolsy
+NONSENSE self-citation      czech   glyph             28 | train H 3.85 | TEST H 3.88  gain(word order) -0.008  gain(all order) +1.365  dict hits/1000ch   0.8 (x3.31 vs shuffled)
+                            test sample: vostranekkdnotavitanistastravostvostralvekdeozolnotalnostiostvostalstemanotanitvotrastranistnostanotanotavotnistnotrastralststralnotanitvostvepanotrastcavezrani
+VOYNICH B                   czech   prefix+suffix    528 | train H 3.36 | TEST H 3.51  gain(word order) +0.015  gain(all order) +1.815  dict hits/1000ch   0.9 (x5.00 vs shuffled)
+                            test sample: nazyniaskosenenitasionenenezasnenepoolemamanalejinenalejejieneneizipohovevenenelemenimemecenulokoletesenalecoponanalinajecenalazatonizyzisejeooejeteskoonovamesa
+CONTROL homophonic          catalan prefix+suffix     77 | train H 2.91 | TEST H 2.88  gain(word order) +1.946  gain(all order) +2.803  dict hits/1000ch  54.3 (x206.67 vs shuffled)
+                            test sample: trobaraunavellaquerabruixotalaquinalsprometequesilidonavancentlliuraslosfariaperdreveusaquiquelavellasenhivaylsdiunoysnoyetsquinacasayjardinettanbonichscomteniu
+VOYNICH B                   catalan glyph             31 | train H 3.45 | TEST H 3.43  gain(word order) +0.085  gain(all order) +1.476  dict hits/1000ch   3.4 (x7.04 vs shuffled)
+                            test sample: ntiranderanarayntonamauntiraantiraantradenatramanauuntiliradeliraeniramanainiradeliraenauciasamtirantranenanrantoeseytraeniraerantiraaniraeltrauarieradeliraroam
+CONTROL glyph-subst         occitan glyph             26 | train H 3.10 | TEST H 3.11  gain(word order) +0.995  gain(all order) +2.466  dict hits/1000ch  36.3 (x149.62 vs shuffled)
+                            test sample: palaisverslourialtomaiiapalaisepalaiselounostredespieilongtemslisaragnoiefielonevueicantancoumelicacalausoquesounoustausebruloerouderireieucountunielabrunocanta
+NONSENSE self-citation      occitan prefix+suffix    758 | train H 3.35 | TEST H 3.61  gain(word order) +0.007  gain(all order) +1.409  dict hits/1000ch   1.0 (x2.20 vs shuffled)
+                            test sample: sesuseserenedesevomemeuesetenorereseliseserereseseselirenereresesoreliisereresalirereseseselisesedeseresesereseetelisesedeselisusesedesemereredesenosesesesirese
+VOYNICH B                   occitan word             930 | train H 3.85 | TEST H 4.82  gain(word order) +0.137  gain(all order) +0.104  dict hits/1000ch   0.6 (x2.00 vs shuffled)
+                            test sample: derierotuodouderasunoaeiuumdauoenaaesosesednseaasserdeiusrecoueoerooerlrenasecisoestoaruidroubeieidevcdiiidameluulpidireuuersilaeiplesoenuqrosnioedtousraelpsaou
+NONSENSE self-citation      greek   glyph             28 | train H 3.40 | TEST H 3.42  gain(word order) +0.002  gain(all order) +1.584  dict hits/1000ch   3.6 (x6.88 vs shuffled)
+                            test sample: kimatatouuntiaakraatrmaamatakimakimataskouneipistiaastimaeimakimaasmaonatiaatrakiatamatatrmatimaatiaatiaakiatrmatiatamatasmamatastiaatrakimakouatiatamalakoptatr
+VOYNICH B                   greek   prefix+suffix    528 | train H 3.26 | TEST H 3.40  gain(word order) +0.030  gain(all order) +1.705  dict hits/1000ch   1.9 (x8.60 vs shuffled)
+                            test sample: polithaisekamamakakaekatatatosqataseinaborotonamatatonapamaetataacisetiponekotanetatatatamalinisepatekatonasesekatonakapamatonathdethpapakamaiiomateiseitepakaba
+CONTROL homophonic          hebrew  prefix+suffix     72 | train H 3.56 | TEST H 3.59  gain(word order) +0.268  gain(all order) +0.674  dict hits/1000ch   7.2 (x5.16 vs shuffled)
+                            test sample: rhyvyhlwmvtbnavhlvmhyhyvlmyavbnayhtomhmvyclhvxyhvhvonayhyhymrhymvhyvmwyvyhlmlpvvthlvyhybvhyhmhvhlvmhyhybnvyxtbnvnklbnvyvyxyhvotvyhvwrxyhvaytrayhvbnayhtomanhybnv
+VOYNICH B                   hebrew  glyph             31 | train H 3.43 | TEST H 3.41  gain(word order) +0.075  gain(all order) +0.745  dict hits/1000ch  24.1 (x21.83 vs shuffled)
+                            test sample: nalywmmvywmhywqnatahywkmolyhhnalyhhnayhmvnhoyhywmwkkmalylyhmvylyhvalyhywmhlalyhmvylyhvmwkxlwbhyalyhnaywmvnwmywmatvbvnayhvalyhvywmalyhhalyhvyayhkhllvyhmvylyhythy
+CONTROL glyph-subst         arabic  glyph             26 | train H 3.12 | TEST H 3.12  gain(word order) +0.934  gain(all order) +1.817  dict hits/1000ch  49.7 (x66.07 vs shuffled)
+                            test sample: cdfmnkanyrjilpaarbhflyomlomlaqalcailaywrkbobadhrbhacdabsmallhalrcmnalrcymkhyoqvkrrcmtrbkobdhzkryaavnadyrbhndaaxfyapalrbanyihnaloummnyiawtolalraswybailmaknbdoayk
+NONSENSE self-citation      arabic  prefix+suffix    758 | train H 3.10 | TEST H 3.27  gain(word order) -0.002  gain(all order) +0.536  dict hits/1000ch   2.6 (x1.10 vs shuffled)
+                            test sample: alfyalalanayalalamalalalalaymnalalalatanalalalalanalathyanalalalaialatiananalamatalalalalalatalanalanalalalalalnayaralalalalatfyalalalalalalalalalalalalanabalal
+VOYNICH B                   arabic  word             930 | train H 3.22 | TEST H 3.81  gain(word order) +0.043  gain(all order) +0.050  dict hits/1000ch   2.3 (x1.57 vs shuffled)
+                            test sample: nnimabanlamlllawhnoiahaatlmlatkmlaaalaaanalinaynbnylhaanaiayaaiaaiaalmyimllnmmtnaaihahltnymalyhaomlaillmbmnalyinbfmhynmaimalnaiaanbianaaltdianilaaiiabaalymmnaab

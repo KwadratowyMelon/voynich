@@ -1,0 +1,80 @@
+CONTROL Latin 2-letter + 0% null words      Lat-1st  mix 0.3 tstart 1000 | train H 3.31 (mixed model 3.34) | TEST H 3.33  gain(word order) +0.165  dict hits/1000ch   2.5
+                                                    test sample: itelidicicitalaretinesutumeteditememoresutatutitimedinemetiteruseteregisoniditumetunoditiresetecinileseceremutateterasit
+CONTROL Latin 2-letter + 30% null words     Lat-1st  mix 0.3 tstart 1000 | train H 3.32 (mixed model 3.32) | TEST H 3.33  gain(word order) +0.027  dict hits/1000ch   2.5
+                                                    test sample: irematiseseteratuteranatenelisatatineminenumatatusematuriserisetanotutiterutasererisuranerumitesutatumituniterenatinidut
+CONTROL Latin homoph 2-letter + 10% null wordsLat-1st  mix 0.3 tstart 1000 | train H 3.24 (mixed model 3.25) | TEST H 3.23  gain(word order) +1.492  dict hits/1000ch  28.7
+                                                    test sample: deosclivsoisadflumensabimquodsupranomiunnatimusvergebatabeisofluminestpariacscclivitatecollisnascebaipturadvertasushuice
+CONTROL Latin homoph 2-letter + 40% null wordsLat-1st  mix 0.3 tstart 1000 | train H 3.33 (mixed model 3.34) | TEST H 3.37  gain(word order) +0.010  dict hits/1000ch   1.2
+                                                    test sample: irenedisabenosesatetererumeresatatitilamatutinitarinadorositinerutatenoneratosititalimecamititoretinoresunoperubotatevun
+CONTROL Italian 2-letter + 20% null words   Ita-70%  mix 0.3 tstart 1000 | train H 3.39 (mixed model 3.44) | TEST H 3.41  gain(word order) +0.019  dict hits/1000ch   0.2
+                                                    test sample: litenorenegolanarilecaditidiralocanonatelanerinodericomonasimonocalitideseloludiremalaloveselolecovenacalisuronadirilira
+CONTROL Italian homoph 2-letter + 0% null wordsIta-70%  mix 0.3 tstart 1000 | train H 2.93 (mixed model 3.10) | TEST H 2.93  gain(word order) +1.680  dict hits/1000ch  50.9
+                                                    test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoi
+CONTROL Italian homoph 2-letter + 30% null wordsIta-70%  mix 0.3 tstart 1000 | train H 3.41 (mixed model 3.46) | TEST H 3.43  gain(word order) +0.006  dict hits/1000ch   0.7
+                                                    test sample: sesisaraderaricimepelicalonoridiridiseselasilafovenonilarelecocopemonotanicosirominereneserepegovihelotacoladirerenilela
+CONTROL Latin 2-letter + 10% null words     Lat-1st  mix 0.3 tstart 1000 | train H 3.26 (mixed model 3.26) | TEST H 3.25  gain(word order) +1.475  dict hits/1000ch  28.4
+                                                    test sample: deosclivsoisadflumensabimquodsupranomiunnatimusvergebatabeisofluminestpariacscclivitatecollisnascebaipturadvertasushuice
+CONTROL Latin 2-letter + 40% null words     Lat-1st  mix 0.3 tstart 1000 | train H 3.26 (mixed model 3.29) | TEST H 3.28  gain(word order) +0.003  dict hits/1000ch   2.3
+                                                    test sample: esitirucelitanitorisititerinituresasererereretasenateranitasetibesemipilinoratumarerariderororitatetanatetatineliserinet
+CONTROL Latin homoph 2-letter + 20% null wordsLat-1st  mix 0.3 tstart 1000 | train H 3.24 (mixed model 3.27) | TEST H 3.27  gain(word order) +0.038  dict hits/1000ch   2.8
+                                                    test sample: unutasesurepevuresesetarenecisatareteredeteretericitisinosiceresutaterarumucitiserecilutitecatatorisinunesuresaratinoret
+CONTROL Italian 2-letter + 0% null words    Ita-70%  mix 0.3 tstart 1000 | train H 2.97 (mixed model 3.12) | TEST H 2.97  gain(word order) +1.653  dict hits/1000ch  50.0
+                                                    test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoi
+CONTROL Italian 2-letter + 30% null words   Ita-70%  mix 0.3 tstart 1000 | train H 3.41 (mixed model 3.46) | TEST H 3.42  gain(word order) +0.002  dict hits/1000ch   1.0
+                                                    test sample: lanarisitolisaselanedesisoconanalanaroradiladidotececademomisosineperiviraselaselacomiralasonodotagoderisosenamoseramimi
+CONTROL Italian homoph 2-letter + 10% null wordsIta-70%  mix 0.3 tstart 1000 | train H 3.32 (mixed model 3.35) | TEST H 3.31  gain(word order) +1.291  dict hits/1000ch  36.2
+                                                    test sample: iprelatoacnequestesonlequestioncheneltspuovellepontanoiguanalmenteepiueroprichatratteroquellachepiuhuiadifellezidiserafi
+CONTROL Italian homoph 2-letter + 40% null wordsIta-70%  mix 0.3 tstart 1000 | train H 3.40 (mixed model 3.46) | TEST H 3.43  gain(word order) -0.005  dict hits/1000ch   0.7
+                                                    test sample: loconatotimucolararicalosesilanatalagoneligicodedinodedemetacalitosinolalerametelarelanedinosicaminalatapocanasicotadide
+CONTROL Latin 2-letter + 20% null words     Lat-1st  mix 0.3 tstart 1000 | train H 3.24 (mixed model 3.27) | TEST H 3.26  gain(word order) +0.090  dict hits/1000ch   1.4
+                                                    test sample: initunetiterapitetetetuterelocumasetereretereterivisininacolereresumesitprilitinetelimisitelumatasicinerereretusisonates
+CONTROL Latin homoph 2-letter + 0% null wordsLat-1st  mix 0.3 tstart 1000 | train H 2.78 (mixed model 2.94) | TEST H 2.80  gain(word order) +1.939  dict hits/1000ch  49.2
+                                                    test sample: acclivitatecollisnascebaturadversushuicetcontrariuspassuscirciterccinfimusapertusabsuperiorepartesilvestrisutnonfacilein
+CONTROL Latin homoph 2-letter + 30% null wordsLat-1st  mix 0.3 tstart 1000 | train H 3.31 (mixed model 3.32) | TEST H 3.34  gain(word order) +0.023  dict hits/1000ch   2.2
+                                                    test sample: etinereritisiserasiberosiritatorererinumimetesosetitetanaributiperetepesinatecisitaratemiseteritapetatererepinimoserenes
+CONTROL Italian 2-letter + 10% null words   Ita-70%  mix 0.3 tstart 1000 | train H 3.36 (mixed model 3.37) | TEST H 3.34  gain(word order) +1.246  dict hits/1000ch  34.8
+                                                    test sample: iprelatoacnequestesonlequestioncheneltspuovellepontanoiguanalmenteepiueroprichatratteroquellachepiuhuiadifellezidiserafi
+CONTROL Italian 2-letter + 40% null words   Ita-70%  mix 0.3 tstart 1000 | train H 3.44 (mixed model 3.48) | TEST H 3.44  gain(word order) -0.006  dict hits/1000ch   0.9
+                                                    test sample: cecoseseritapeperedicedolalinenorodefonicifunemimavemimamanenepunelisopodiremiranodinonimavolicetiveperesonenetinesematu
+CONTROL Italian homoph 2-letter + 20% null wordsIta-70%  mix 0.3 tstart 1000 | train H 3.37 (mixed model 3.44) | TEST H 3.39  gain(word order) +0.043  dict hits/1000ch   0.5
+                                                    test sample: nedilanilofacarerenilosedusononalarareminaririlasirimatatemitapaconedisisecanosereveconacominanicocotolonisutatedirenero
+CONTROL Latin 2-letter + 0% null words      Lat-1st  mix 0.6 tstart 1000 | train H 3.28 (mixed model 3.39) | TEST H 3.30  gain(word order) +0.197  dict hits/1000ch   1.9
+                                                    test sample: retererurusereliteraticonitodesetitemitinerenereriteratiteretinitetiteremaresenitocameseratipotusarevitutitinerecotilire
+CONTROL Latin 2-letter + 30% null words     Lat-1st  mix 0.6 tstart 1000 | train H 3.41 (mixed model 3.45) | TEST H 3.42  gain(word order) +0.059  dict hits/1000ch   1.1
+                                                    test sample: sutoseretitetureretarirenituriredelinomatasideresitivesuretaminedicesesetiredetutoresubanisisenirevesiresirenunarenipose
+CONTROL Latin homoph 2-letter + 10% null wordsLat-1st  mix 0.6 tstart 1000 | train H 3.33 (mixed model 3.42) | TEST H 3.37  gain(word order) +0.111  dict hits/1000ch   1.8
+                                                    test sample: uterirepitesesurarerilamitatusanitotimadotuminoperutalilaterebunimutisatimesosirepeseseserumodesitalenanituperatonovamit
+CONTROL Latin homoph 2-letter + 40% null wordsLat-1st  mix 0.6 tstart 1000 | train H 3.41 (mixed model 3.45) | TEST H 3.42  gain(word order) -0.001  dict hits/1000ch   1.8
+                                                    test sample: iresenasibeselenatesererimeranatutitutanutitusitirisuneponitisepisumetocepatesumitutimetunitatoretusepesisederibotitevis
+CONTROL Italian 2-letter + 20% null words   Ita-70%  mix 0.6 tstart 1000 | train H 3.50 (mixed model 3.57) | TEST H 3.49  gain(word order) +0.049  dict hits/1000ch   0.8
+                                                    test sample: ralapetopavemenatirosinalanotiresenenalarenotopenotadiresacoresedirilonocomerunitoremirehacomerudihasisirocuiesanotariti
+CONTROL Italian homoph 2-letter + 0% null wordsIta-70%  mix 0.6 tstart 1000 | train H 2.93 (mixed model 3.35) | TEST H 2.93  gain(word order) +1.680  dict hits/1000ch  50.9
+                                                    test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoi
+CONTROL Italian homoph 2-letter + 30% null wordsIta-70%  mix 0.6 tstart 1000 | train H 3.46 (mixed model 3.57) | TEST H 3.49  gain(word order) +0.011  dict hits/1000ch   0.9
+                                                    test sample: medesunoderonelesesenetocateneririrelesecomicogaverorenenenatalasemotalolilomenasiranaleminasecavifanatotacorenenelinano
+CONTROL Latin 2-letter + 10% null words     Lat-1st  mix 0.6 tstart 1000 | train H 3.33 (mixed model 3.42) | TEST H 3.36  gain(word order) +0.130  dict hits/1000ch   2.0
+                                                    test sample: setacataritasimamiturepenumisameseninemunelenoratibeperepetaturoneneridesesaracatatisitatarerusacepeterosesatirerorimece
+CONTROL Latin 2-letter + 40% null words     Lat-1st  mix 0.6 tstart 1000 | train H 3.44 (mixed model 3.47) | TEST H 3.46  gain(word order) -0.008  dict hits/1000ch   2.0
+                                                    test sample: anitiretevitilisetisinutetumiseresosatuceraratosemoteribisosatideserudimiberiseroretotineceretinqpatibisetitumeviserimat
+CONTROL Latin homoph 2-letter + 20% null wordsLat-1st  mix 0.6 tstart 1000 | train H 3.36 (mixed model 3.43) | TEST H 3.38  gain(word order) +0.045  dict hits/1000ch   2.0
+                                                    test sample: oranerisatimuvatisisisetutupenecisinitilinitisoteperereranepotisusecisetumapeneratipesosesapecinasenerutisutuseseseratas
+CONTROL Italian 2-letter + 0% null words    Ita-70%  mix 0.6 tstart 1000 | train H 2.97 (mixed model 3.37) | TEST H 2.97  gain(word order) +1.653  dict hits/1000ch  50.0
+                                                    test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoi
+CONTROL Italian 2-letter + 30% null words   Ita-70%  mix 0.6 tstart 1000 | train H 3.47 (mixed model 3.57) | TEST H 3.48  gain(word order) +0.003  dict hits/1000ch   0.8
+                                                    test sample: tanareciloticametaneremidosonanatunaroraditadipolesisaresosemomenepileviramitocitasoserataconogolafidilimodenosocerasesi
+CONTROL Italian homoph 2-letter + 10% null wordsIta-70%  mix 0.6 tstart 1000 | train H 3.45 (mixed model 3.57) | TEST H 3.46  gain(word order) +0.037  dict hits/1000ch   0.7
+                                                    test sample: telalanodenacoricononeseronesonunonalenerocoteresinanoriranatisecoretosidelacodelanesireralidenoterorasetemilohalanalata
+CONTROL Italian homoph 2-letter + 40% null wordsIta-70%  mix 0.6 tstart 1000 | train H 3.47 (mixed model 3.58) | TEST H 3.48  gain(word order) +0.009  dict hits/1000ch   0.3
+                                                    test sample: dihasesinonoliratatedaliceleleminilafaradefesicecoricacoperadererilosiriletapenelitalimacagicedaneraranevidamenodisacano
+CONTROL Latin 2-letter + 20% null words     Lat-1st  mix 0.6 tstart 1000 | train H 3.36 (mixed model 3.43) | TEST H 3.38  gain(word order) +0.057  dict hits/1000ch   2.4
+                                                    test sample: eraterisatinipatusisiletisomesecanitisunitisilusibererarisemusinureconatumameteritumeteralumecatineserusinusosenareritir
+CONTROL Latin homoph 2-letter + 0% null wordsLat-1st  mix 0.6 tstart 1000 | train H 3.29 (mixed model 3.40) | TEST H 3.33  gain(word order) +0.224  dict hits/1000ch   2.5
+                                                    test sample: cateteteresadelisacetibitutatesesusarititadatererusoresusaretititatinotereroretusaberoserutinitererecisemisutadacatilita
+CONTROL Latin homoph 2-letter + 30% null wordsLat-1st  mix 0.6 tstart 1000 | train H 3.39 (mixed model 3.45) | TEST H 3.42  gain(word order) +0.032  dict hits/1000ch   1.7
+                                                    test sample: enitorerotocisedecubeterititeteraratitumumataresatitereserubutitateratacinerapusigerenomisatedisatereteratetisimecetemar
+CONTROL Italian 2-letter + 10% null words   Ita-70%  mix 0.6 tstart 1000 | train H 3.64 (mixed model 3.56) | TEST H 3.65  gain(word order) +0.496  dict hits/1000ch   4.3
+                                                    test sample: iproiatoesnomaestononleciontionsuonoitnpionoilepeltanoigianaiveltoepiaereprachetratterecioilesuoiaihiaedideliofacanoraia
+CONTROL Italian 2-letter + 40% null words   Ita-70%  mix 0.6 tstart 1000 | train H 3.53 (mixed model 3.60) | TEST H 3.54  gain(word order) +0.005  dict hits/1000ch   0.4
+                                                    test sample: isutonesonalusinosevineralaninococenotilinovesepedeseleretosinivosanoriceponepoticelicoletaravisanesisonorisonanisenetai
+CONTROL Italian homoph 2-letter + 20% null wordsIta-70%  mix 0.6 tstart 1000 | train H 3.42 (mixed model 3.55) | TEST H 3.44  gain(word order) +0.033  dict hits/1000ch   0.3
+                                                    test sample: penolaselihamitesopelinesanosipalitatesopitosolanesonimatenomatadipononocemapenoreramitadinerapudiditiletoculatenoreposi

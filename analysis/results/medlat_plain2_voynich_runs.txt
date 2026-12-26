@@ -1,0 +1,6 @@
+VOYNICH B R32 s0            medlat  prefix+suffix    528 | train H 3.32 | TEST H 3.49  gain(word order) +0.136  gain(all order) +1.392  dict hits/1000ch   1.5 (x6.60 vs shuffled)
+                            test sample: birilaainatenenemateaseretemisberepoitebisilitebetecitetebeureleeciposinisusileturerureretebutinodetutelitemipotalitesaterelitamicicasametemeiiibetuinairinapeta
+VOYNICH B R32 s1            medlat  prefix+suffix    528 | train H 3.33 | TEST H 3.50  gain(word order) +0.154  gain(all order) +1.352  dict hits/1000ch   1.1 (x4.80 vs shuffled)
+                            test sample: tiremeainoteseserateoseretelisberecoitelisimitupetesiteteseuremeepicolilisusimuturerureretetetinoretutemitedicotamitesateremitalicisetatetedeiiisetuinairilabeta
+VOYNICH B R32 s2            medlat  prefix+suffix    528 | train H 3.33 | TEST H 3.48  gain(word order) +0.161  gain(all order) +1.379  dict hits/1000ch   1.8 (x8.00 vs shuffled)
+                            test sample: simumaainatenenuratuaneretelisnerepoitebisimitetutelitetetuuremeusipolisisunimeturerureretemetinotetutemitepiponamitenateremitalicilamasetedeiiitetuinairisabema

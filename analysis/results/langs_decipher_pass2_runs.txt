@@ -1,0 +1,36 @@
+CONTROL 2-letter            czech   prefix+suffix     49 | train H 3.05 | TEST H 3.04  gain(word order) +1.766  gain(all order) +2.717  dict hits/1000ch  44.6 (x509.50 vs shuffled)
+                            test sample: istinaucetcestnostinasichlekaruzejmenamladychvetsijichcastumisizaslouzitiuctubailaskuprostehoclovekaasponjapisuotomcojsemsamvidelazakusilnejednouanamnohamistech
+CONTROL 2-letter            catalan prefix+suffix     51 | train H 2.91 | TEST H 2.90  gain(word order) +1.920  gain(all order) +2.793  dict hits/1000ch  53.9 (x307.50 vs shuffled)
+                            test sample: trobaraunavellaquerabruixotalaquinalsprometequesilidonavancentlliuraslosfariaperdreveusaquiquelavellasenhivaylsdiunoysnoyetsquinacasayjardinettanbonichscomteniu
+CONTROL 2-letter            occitan prefix+suffix     46 | train H 3.29 | TEST H 3.31  gain(word order) +0.245  gain(all order) +2.013  dict hits/1000ch   0.7 (x3.40 vs shuffled)
+                            test sample: remesenedosesatalerodemirerelabamapouelanoueremeditolevesorerenanidipatolenedemquagasanisesiresisanoredelasenanelameredodidateueseuquanesererelasacaneuesolirete
+CONTROL 2-letter            greek   prefix+suffix     50 | train H 2.88 | TEST H 2.85  gain(word order) +1.900  gain(all order) +2.808  dict hits/1000ch  45.1 (x205.80 vs shuffled)
+                            test sample: miatoushaptoplomouqakatebeisstonadhsouglismenoseipekieftusmiakontariatouzafteisthnaspidakaitoplotouisadiabhkethfwtobolaaspidakaimesstamastrodouleftatoucwqhketsa
+CONTROL 2-letter            hebrew  prefix+suffix     46 | train H 3.31 | TEST H 3.33  gain(word order) +1.025  gain(all order) +1.292  dict hits/1000ch  40.6 (x77.25 vs shuffled)
+                            test sample: rryvalhwmvtbnygrwvmlbnyvwmoyvbnyqhtomrmvychrvxbrvnvozyalbnymrrymxlyvmwyvalhmwvxvthlvylabvtyhmlgrwvmlbnybnvyxtbnvzmhbnvyvaxbnvodvbnvzrxbnvyatrybnvbnyqhtomyndbbnv
+CONTROL 2-letter            arabic  prefix+suffix     54 | train H 3.22 | TEST H 3.20  gain(word order) +1.325  gain(all order) +1.669  dict hits/1000ch  44.5 (x101.60 vs shuffled)
+                            test sample: kantaoynhmfyauaaonvkryikanialaystuyoinsmoaalcsbalvynkfriaanytxviaobadymndinyailyaaanaaotdnajhnmllkalrynnalaplhlnnbykmbalaxsrynaomalaalvynelsoyhmfyalcyahaldnyaih
+CONTROL word-homoph         czech   word              37 | train H 3.05 | TEST H 3.07  gain(word order) +2.676  gain(all order) +2.682  dict hits/1000ch  43.2 (x493.00 vs shuffled)
+                            test sample: nemociprisnostvjidlepovestioneuprosnebezohlednostiranhojicuvalekaruvopitvaniakuchanimrtvolapodmimotorozumujelidlecitihobudoupaninebotlekarijsouprecjentakepaniav
+CONTROL word-homoph         catalan word              38 | train H 2.91 | TEST H 2.92  gain(word order) +2.792  gain(all order) +2.768  dict hits/1000ch  52.4 (x199.67 vs shuffled)
+                            test sample: uessinloshivadirquesivolianquedarseabellalasuamortlosdeixariasafortunaaloqualellshivinguerenbepertalquilshodeyaeraunhomedecienciayellseranmassapetitsperperegrin
+CONTROL word-homoph         occitan word              36 | train H 2.93 | TEST H 2.92  gain(word order) +2.658  gain(all order) +2.663  dict hits/1000ch  44.0 (x167.67 vs shuffled)
+                            test sample: istrauestroupoemaidescouifoequedetantquavistlusilaglorinacounservaquelinchaiencodelotoutilibrassaubouronlequipagelipassagieremironbabilounocoumelisitalianjalous
+CONTROL word-homoph         greek   word              38 | train H 2.85 | TEST H 2.89  gain(word order) +2.741  gain(all order) +2.733  dict hits/1000ch  45.5 (x74.29 vs shuffled)
+                            test sample: asetocwmakatopikaitocaropaqanatwsetapasougiokaitouswkouaftaderfotarcontogennhmenoukietrexenantonswseiaftosisoqeoslesantraspouphgeomproskaistaqhkekontakontatouki
+CONTROL word-homoph         hebrew  word              36 | train H 3.31 | TEST H 3.35  gain(word order) +1.333  gain(all order) +1.337  dict hits/1000ch  40.8 (x42.36 vs shuffled)
+                            test sample: vlydatozryhvozryhhvlydatyvxnnvyvxnnhvlydatozryhhvaawrkhnbbytawrbnhwlmhbyrvwlmvyvldozryhatamryhvamryhhvlydataxyjvbvaxyjvbhvlydatcdvqvcdvqhvlydatwlvmvwlvmhvlydatx
+CONTROL word-homoph         arabic  word              40 | train H 3.24 | TEST H 3.26  gain(word order) +1.645  gain(all order) +1.662  dict hits/1000ch  41.8 (x43.45 vs shuffled)
+                            test sample: rbyxyrfaoyninybpihajolbynkmibynhmrdmaatinyzbralcdydctyavasaiybynalqdfynpalanfxiactyavajolhnarapalatinyafraolyhpurafmaasuaoiaanyuhrihimaastuaoialhnpbapalhvarcmhm
+NONSENSE self-citation      czech   word            1308 | train H 4.11 | TEST H 5.29  gain(word order) +0.003  gain(all order) -0.018  dict hits/1000ch   0.0 (x0.50 vs shuffled)
+                            test sample: knoesoekaaaknaneoeuvnniloekaseklneuinteanoieeiueueneainleetzenonraaaneivnonlnileanuoiunesndklnnnnoouteurasetnoaaaoeoantneaenersaemsasvneinnaasaamsisaiouunnmvaan
+NONSENSE self-citation      catalan word            1308 | train H 3.62 | TEST H 4.78  gain(word order) +0.060  gain(all order) +0.013  dict hits/1000ch   0.2 (x0.50 vs shuffled)
+                            test sample: ageasaaataeaseaalreiaaalerlaeaaaareaatraalaaraeaeanaaasnaaeurgenrnaaaaaanealaanaynelalariarrnngaalleerlrasannlanalrayannaaanaieeolsaliaranaansaeseasarllennliena
+NONSENSE self-citation      occitan word            1308 | train H 3.76 | TEST H 4.92  gain(word order) +0.049  gain(all order) +0.007  dict hits/1000ch   0.2 (x0.75 vs shuffled)
+                            test sample: srarteeseeestuaoseniaaueaeteaosraennareeasureunenoieeutmrerteraicaeeaeueialraumeiinenlleoaormiraaeentelcereoieeaeeeeiaoieeeirgauestenlleeiaeareusauteeelniisluaa
+NONSENSE self-citation      greek   word            1308 | train H 3.71 | TEST H 4.85  gain(word order) -0.015  gain(all order) -0.050  dict hits/1000ch   0.4 (x2.00 vs shuffled)
+                            test sample: sraitsasttasaiiosiaoiiteaisaposaiiaiioieistiitaaaoaoetariossiraafoteiateaansitronaaaieniriksrariiaaaniefapoaaaeoeaisniaaoeoaimpiapteirnieaieopeiopttaoaeaaaprioi
+NONSENSE self-citation      hebrew  word            1308 | train H 3.51 | TEST H 4.17  gain(word order) -0.004  gain(all order) -0.010  dict hits/1000ch   1.2 (x1.38 vs shuffled)
+                            test sample: mmlktvvmymmmyrmvvythmmbwlyavwvmmmythmayymvbkybtvtvyyybyrkyyhymlyvmmymvbyylhmmbrymythhbhybmabrymmmhhtvybvvdyayhymyhyvmmayyyyykawrabtyarhytymymdyrawbtvvhbtyybrrmm
+NONSENSE self-citation      arabic  word            1308 | train H 3.16 | TEST H 3.80  gain(word order) +0.006  gain(all order) -0.016  dict hits/1000ch   2.7 (x0.89 vs shuffled)
+                            test sample: ldyylailynallaaalaaaaaalyayaialnaaaaaaaaalayaaaiaalaaalbyamladylpnnaaiaalymbaabahlamaamaiallbldaammanaapalanlmanamaahanlaaalyniaallaahmamlaanlaalialaamaalllhana

@@ -1,0 +1,153 @@
+CONTROL Latin 2-letter + nulls      Lat-1st  glyph types by neighbour dependence (bits, tokens): j 0.296 (1755), z 0.296 (1806), b 0.297 (1849), o 2.196 (7846), ch 2.486 (1264), l 2.818 (2058), cth 2.954 (462), k 3.038 (2144)
+CONTROL Latin 2-letter + nulls -[]Lat-1st prefix+suffix    631 | train H 3.12 | TEST H 3.29  gain(word order) +0.161  gain(all order) +1.402  dict hits/1000ch   1.3 (x5.60 vs shuffled)
+                            test sample: sitastatunisecotisemrenaneratesesuoetitenelinerutiseseruseratutitabimrepolatiterementitiideresitiesetinenireraderatadieseraetemideraniseereetisereresematitutise
+                            dict hits from: satis 37%, itinere 11%, fines 7%
+CONTROL Latin 2-letter + nulls -[j]Lat-1st prefix+suffix    450 | train H 3.12 | TEST H 3.24  gain(word order) +0.159  gain(all order) +1.504  dict hits/1000ch   2.3 (x24.50 vs shuffled)
+                            test sample: teresresereninoratinmitesmutetititeoureruduramuteretitinetiseretararentimotaserinidissareeditutemeitirenuretutatumarerasamitisemisimoliteratiisiutetitititimeres
+                            dict hits from: satis 18%, misit 14%, rerum 12%
+CONTROL Latin 2-letter + nulls -[j z]Lat-1st prefix+suffix    260 | train H 3.10 | TEST H 3.17  gain(word order) +0.208  gain(all order) +1.547  dict hits/1000ch   2.0 (x9.00 vs shuffled)
+                            test sample: tusitatatatumirerutisesresatirerinesesuoetitenetirerutiseseruseratinitatisrepinatitereneratitiorateresulueseretusimirerareratutamireseragetelinerimiseseresunise
+                            dict hits from: rerum 20%, misit 20%, itinere 15%
+CONTROL Latin 2-letter + nulls -[j z b]Lat-1st prefix+suffix     44 | train H 3.14 | TEST H 3.14  gain(word order) +0.274  gain(all order) +1.659  dict hits/1000ch   2.6 (x30.00 vs shuffled)
+                            test sample: acalivitaticolerenasasatereteviteremuraseconetatirepaserecitaresecaremimusapiteretasupitiresetetisilesetererenonetaresinetoterepitepiciposeseretetitesiletemoses
+                            dict hits from: remis 13%, satis 11%, misit 10%
+CONTROL Latin 2-letter + nulls -[j z b o]Lat-1st prefix+suffix     48 | train H 3.21 | TEST H 3.24  gain(word order) +1.462  gain(all order) +2.032  dict hits/1000ch  30.1 (x135.40 vs shuffled)
+                            test sample: accltuilatecollisnascebaturadversushuicetcontrarespassuscipciterccinfimusapertusabsuperirepartesumrestrisutnonfacileistrorsusperspieiuossetintraeassumrashostesi
+                            dict hits from: erant 4%, caesar 3%, nostri 2%
+CONTROL Latin 2-letter + nulls      Lat-1st  CHOSEN (lowest train bits/letter 3.099): delete [j z]
+NONSENSE self-citation              Italian  glyph types by neighbour dependence (bits, tokens): s 1.733 (528), l 2.319 (2818), ch 2.693 (2105), p 2.771 (290), sh 2.825 (1120), o 2.974 (8413), t 2.986 (2029), ee 3.012 (2187)
+NONSENSE self-citation -[]  Italian prefix+suffix    758 | train H 3.28 | TEST H 3.48  gain(word order) -0.000  gain(all order) +1.435  dict hits/1000ch   0.4 (x2.00 vs shuffled)
+                            test sample: nelaresarolamenenivedenenemalureranecosorerereserorecotasederanenirecoasoreresicorerenesesacosesomesorasesereseemacosasetenacolareseneradereremesesiseresesorese
+                            dict hits from: cotal 33%, vedea 11%, siete 11%
+NONSENSE self-citation -[s] Italian prefix+suffix    725 | train H 3.29 | TEST H 3.48  gain(word order) +0.005  gain(all order) +1.409  dict hits/1000ch   0.3 (x1.00 vs shuffled)
+                            test sample: radireranadisaranortemalarasisinenarecolaranenererarecosisemenararinecolaneneleconanerereracorelasalanalalenareesicoraletaracodirelamaramananesaresolarelelenere
+                            dict hits from: cotal 28%, siete 14%, parer 14%
+NONSENSE self-citation -[s l]Italian prefix+suffix    677 | train H 3.32 | TEST H 3.49  gain(word order) +0.001  gain(all order) +1.458  dict hits/1000ch   0.8 (x1.31 vs shuffled)
+                            test sample: decositirineledelaesiresedenecoriridicomiseriritisisicocolamiridedericomirarincoreridititicotimilemirimemiretianetatimidedicocosimesesirereriletilamesimamaritit
+                            dict hits from: cotal 37%, siete 12%, veder 6%
+NONSENSE self-citation -[s l ch]Italian prefix+suffix    610 | train H 3.33 | TEST H 3.50  gain(word order) -0.001  gain(all order) +1.409  dict hits/1000ch   1.3 (x3.38 vs shuffled)
+                            test sample: lecosadiricomelemirsaretolecocorarilanosiseraradasisanonolasarileliranosirarannoreraladadinodasimesirisesaredaacotadisalelinocosasetosirereramedalisesasaseradat
+                            dict hits from: cotal 15%, veder 7%, lieta 7%
+NONSENSE self-citation -[s l ch p]Italian prefix+suffix    592 | train H 3.31 | TEST H 3.46  gain(word order) +0.002  gain(all order) +1.489  dict hits/1000ch   1.5 (x2.58 vs shuffled)
+                            test sample: vilasidiselamivimeesisitavilalasisivicoresisisidisesicocotarisivivesicoeresasircosisivididicodiremiresiririsidialaradiridivicolasiritasisisisimiditerisirarosidi
+                            dict hits from: cotal 30%, tanta 16%, veder 6%
+NONSENSE self-citation              Italian  CHOSEN (lowest train bits/letter 3.277): delete []
+VOYNICH B                           German   glyph types by neighbour dependence (bits, tokens): s 1.801 (584), l 2.279 (3239), f 2.760 (126), o 2.763 (6729), ch 2.874 (3013), t 2.915 (1641), p 2.961 (464), cth 2.993 (139)
+VOYNICH B -[]               German  prefix+suffix    528 | train H 3.46 | TEST H 3.64  gain(word order) +0.058  gain(all order) +0.992  dict hits/1000ch   3.1 (x1.86 vs shuffled)
+                            test sample: wernionnundeieiesndennereieseniereinnhebeieieheheieseheseleereieeseinunseseneiehererererederthnunlegedeiehegaininiehennsemeiehnsemasoiegedelennelegenunnrasnhein
+                            dict hits from: tiere 20%, herein 16%, nieder 8%
+VOYNICH B -[s]              German  prefix+suffix    509 | train H 3.41 | TEST H 3.56  gain(word order) +0.026  gain(all order) +1.198  dict hits/1000ch   3.0 (x1.61 vs shuffled)
+                            test sample: eneneshagerereitheigerereraltcrereleheroneneneieierenererdinereneiereleneseneseienenegererertsfalonenerenertelcheneiehenerenehagtesemeienerenenesdnenauenehenshe
+                            dict hits from: tiere 10%, sehen 10%, reich 7%
+VOYNICH B -[s l]            German  prefix+suffix    500 | train H 3.35 | TEST H 3.50  gain(word order) -0.009  gain(all order) +1.100  dict hits/1000ch   5.1 (x2.72 vs shuffled)
+                            test sample: enehehistenenestiestenenenstddnenstsienonenenalusenunenenusbenersscmstelerelerleberehenenenehistorebenenenisteieneneieraneneisttuhehenerenalalerurebstaleiertieh
+                            dict hits from: engen 25%, erste 20%, ersten 6%
+VOYNICH B -[s l f]          German  prefix+suffix    494 | train H 3.40 | TEST H 3.54  gain(word order) -0.005  gain(all order) +1.186  dict hits/1000ch   3.6 (x2.21 vs shuffled)
+                            test sample: enibunnagererestnesgerereraldorerelanerunenunaseserenereresserurasuhelesinesenseseieserererehtaloieserunerwelenuneieneierunenagteneieiererosaseneresalasindrtnes
+                            dict hits from: sehen 20%, engen 10%, einen 8%
+VOYNICH B -[s l f o]        German  prefix+suffix    430 | train H 3.38 | TEST H 3.49  gain(word order) +0.007  gain(all order) +1.081  dict hits/1000ch   5.5 (x2.97 vs shuffled)
+                            test sample: enuneltelererenutenlsrererendsrerdeterinunengenerenererennreresenenddanlsnereienerereretdeneiererenerddsteneisteierenetelgeluneieserggeneserergmatesstentnuneier
+                            dict hits from: erste 22%, engen 21%, ersten 8%
+VOYNICH B                           German   CHOSEN (lowest train bits/letter 3.355): delete [s l]
+CONTROL Italian 2-letter + nulls    Ita-70%  glyph types by neighbour dependence (bits, tokens): z 0.295 (1812), b 0.296 (1771), j 0.299 (1715), o 2.175 (7254), ch 2.322 (1503), l 2.723 (1744), sh 3.069 (1082), y 3.118 (6263)
+CONTROL Italian 2-letter + nulls -[]Ita-70% prefix+suffix    652 | train H 3.32 | TEST H 3.46  gain(word order) +0.046  gain(all order) +1.487  dict hits/1000ch   1.3 (x2.45 vs shuffled)
+                            test sample: loseeterisopecotosuepadifalelatoerisonnnoliranamidisasolofadicoesilovelonidecosiroriririfalosiriralilamelatipamalaneudotudisonemicoreconanatesetevedusiasidinoli
+                            dict hits from: cotal 19%, color 19%, siete 11%
+CONTROL Italian 2-letter + nulls -[z]Ita-70% prefix+suffix    457 | train H 3.15 | TEST H 3.25  gain(word order) +1.346  gain(all order) +2.091  dict hits/1000ch  35.0 (x106.43 vs shuffled)
+                            test sample: riatratteroqueprhepiuhrifelcairrafincoluiciusindiamoisesamuelemaelgirannieprendervuoliiodononmarianonhannnaltroeloiloroscanichequestispiichemotapparironehannoal
+                            dict hits from: quest 4%, quell 2%, perch 2%
+CONTROL Italian 2-letter + nulls -[z b]Ita-70% prefix+suffix    272 | train H 3.06 | TEST H 3.10  gain(word order) +1.518  gain(all order) +2.308  dict hits/1000ch  42.7 (x135.00 vs shuffled)
+                            test sample: riatratteroquellachepiuhadifelledirrafincoluilepiusindiamoisesamuelemaelgirannileprendervuoliiodicononmarianonhannoinaltroeloiloroscanichequestispirtichemotappa
+                            dict hits from: quest 3%, quell 2%, perch 2%
+CONTROL Italian 2-letter + nulls -[z b j]Ita-70% prefix+suffix     45 | train H 2.97 | TEST H 2.97  gain(word order) +1.672  gain(all order) +2.482  dict hits/1000ch  50.0 (x142.75 vs shuffled)
+                            test sample: riatratteroquellachepiuhadifellediserafincoluichepiusindiamoisesamuelequelgiovannicheprendervuoliiodicononmarianonhannoinaltrocieloiloroscannichequestispirtiche
+                            dict hits from: quest 3%, quell 3%, perch 2%
+CONTROL Italian 2-letter + nulls -[z b j o]Ita-70% prefix+suffix     49 | train H 3.27 | TEST H 3.29  gain(word order) +1.245  gain(all order) +1.942  dict hits/1000ch  33.3 (x124.17 vs shuffled)
+                            test sample: rianratteroquellacrepiuaarifellediserafincoluicaepiusindiamoisesacuelequellioeanicaeprendervuoliiodicononmariaonrannoinaltrocieloiloroscanicaequestispirticremot
+                            dict hits from: quest 5%, quell 4%, quella 2%
+CONTROL Italian 2-letter + nulls    Ita-70%  CHOSEN (lowest train bits/letter 2.966): delete [z b j]
+VOYNICH B                           Latin    glyph types by neighbour dependence (bits, tokens): s 1.801 (584), l 2.279 (3239), f 2.760 (126), o 2.763 (6729), ch 2.874 (3013), t 2.915 (1641), p 2.961 (464), cth 2.993 (139)
+VOYNICH B -[]               Latin   prefix+suffix    528 | train H 3.25 | TEST H 3.40  gain(word order) +0.133  gain(all order) +1.314  dict hits/1000ch   3.0 (x22.33 vs shuffled)
+                            test sample: sidutiassunededetaneuseretemisberecuunetititinedetetinesepeereteemicusumitusitenereroreredemanusuxesenetineticusatinesaseretinamititimatenereuuipesessuurimadera
+                            dict hits from: tenere 21%, remis 21%, itinere 15%
+VOYNICH B -[s]              Latin   prefix+suffix    509 | train H 3.25 | TEST H 3.41  gain(word order) +0.109  gain(all order) +1.292  dict hits/1000ch   2.0 (x7.33 vs shuffled)
+                            test sample: tirimeututededosutouteresetasteretatuneliniminenoseminesesoeremetoditanemisetimenererereredesastameteteminentacuminetusereminutunmeseseterenelecisetetulemutecut
+                            dict hits from: tenere 23%, misit 20%, satis 9%
+VOYNICH B -[s l]            Latin   prefix+suffix    500 | train H 3.28 | TEST H 3.46  gain(word order) +0.066  gain(all order) +1.263  dict hits/1000ch   2.0 (x6.00 vs shuffled)
+                            test sample: nidasiicotenenudituomeresecosnerenocitesimisimapuseditesesuareseculinotatiramiatarerareretesescometatesiteanonisitamisemesiticoidilenatetemamasisetacomaticetita
+                            dict hits from: inter 29%, tenere 17%, misit 12%
+VOYNICH B -[s l f]          Latin   prefix+suffix    494 | train H 3.26 | TEST H 3.41  gain(word order) +0.102  gain(all order) +1.309  dict hits/1000ch   1.2 (x6.50 vs shuffled)
+                            test sample: didutianotededulatuomeresenosnereconatelimititasusetitesesuuretenulicotalinamiaturerireretecaonomerutetitescomatitemaseretitanostimetetesetatatiserunotalaverati
+                            dict hits from: tenere 32%, petere 16%, misit 12%
+VOYNICH B -[s l f o]        Latin   prefix+suffix    430 | train H 3.28 | TEST H 3.44  gain(word order) +0.074  gain(all order) +1.221  dict hits/1000ch   1.6 (x5.33 vs shuffled)
+                            test sample: tiriteitutepepacitauderesetiolerentitecinitistasetitetemareretetacinocisditererareremetistisesetetiteonmititaditemetititustededatepessvimesetusscipenitaiamutese
+                            dict hits from: inter 25%, tanta 22%, erant 12%
+VOYNICH B                           Latin    CHOSEN (lowest train bits/letter 3.249): delete [s]
+VOYNICH A                           Latin    glyph types by neighbour dependence (bits, tokens): s 1.594 (523), o 2.235 (4277), k 2.240 (1120), t 2.251 (820), f 2.397 (61), y 2.425 (2294), ch 2.458 (1999), d 2.476 (1577)
+VOYNICH A -[]               Latin   prefix+suffix    371 | train H 3.31 | TEST H 3.54  gain(word order) +0.038  gain(all order) +1.139  dict hits/1000ch   0.8 (x1.80 vs shuffled)
+                            test sample: aeconisuterecosatecociniuetunmaataasaureremereriumuaterereretumuleamatesiiteneunisetasadicoutiresumeresimeriueteditetatesetuteretineteretareteninsiretuiburetumu
+                            dict hits from: satis 25%, rebus 25%, remis 12%
+VOYNICH A -[s]              Latin   prefix+suffix    346 | train H 3.29 | TEST H 3.51  gain(word order) +0.034  gain(all order) +1.147  dict hits/1000ch   1.4 (x4.67 vs shuffled)
+                            test sample: teecosstisilininusicocemiaisasmeeteunearerarireremiraetarederisitaqeeresanistaseititasenelicosuranitaratitariaatadesatesanasasaretisasarateritamistiritairiresas
+                            dict hits from: remis 15%, petere 15%, inter 15%
+VOYNICH A -[s o]            Latin   prefix+suffix    329 | train H 3.29 | TEST H 3.52  gain(word order) +0.035  gain(all order) +1.164  dict hits/1000ch   1.9 (x6.00 vs shuffled)
+                            test sample: siussserataneceraorintidariusiiriemiitatetitiresiiretinataretituisirensresaeraseriminssretemenetetenesiesediresiremeriretureseretesitarerestaritapetariritesasos
+                            dict hits from: satis 23%, misit 23%, remis 17%
+VOYNICH A -[s o k]          Latin   prefix+suffix    296 | train H 3.31 | TEST H 3.50  gain(word order) -0.014  gain(all order) +1.171  dict hits/1000ch   1.6 (x5.33 vs shuffled)
+                            test sample: teessmutepenodatestebnaretaeteeselanemarerisreratutaesirederetutatebetetisssiniutinitenessncirinusiririsisacistatistinitatiresistirisresicisresateduretataripepo
+                            dict hits from: tamen 13%, remis 13%, petere 13%
+VOYNICH A -[s o k t]        Latin   prefix+suffix    256 | train H 3.33 | TEST H 3.51  gain(word order) +0.014  gain(all order) +1.167  dict hits/1000ch   1.2 (x12.00 vs shuffled)
+                            test sample: teusstetisineratistentatitaomeesedanetatutiotetatetamesitenutitetenoretetiassinietetitenessnmitinerititirisapisretistinitatitusistitistisiristisanivetutatamitip
+                            dict hits from: tenere 27%, remis 27%, misit 18%
+VOYNICH A                           Latin    CHOSEN (lowest train bits/letter 3.293): delete [s]
+NONSENSE self-citation              Latin    glyph types by neighbour dependence (bits, tokens): s 1.733 (528), l 2.319 (2818), ch 2.693 (2105), p 2.771 (290), sh 2.825 (1120), o 2.974 (8413), t 2.986 (2029), ee 3.012 (2187)
+NONSENSE self-citation -[]  Latin   prefix+suffix    758 | train H 3.23 | TEST H 3.52  gain(word order) +0.011  gain(all order) +1.215  dict hits/1000ch   1.1 (x5.75 vs shuffled)
+                            test sample: setoreresetaseserireneresetatisesesetunereseserereretumasedesesesisetuanesesenatuseseserereturenesenesenenesereetatoreneresetutorenetereneseseseresinerenenasere
+                            dict hits from: remis 31%, tenere 9%, satis 9%
+NONSENSE self-citation -[s] Latin   prefix+suffix    725 | train H 3.22 | TEST H 3.49  gain(word order) -0.013  gain(all order) +1.180  dict hits/1000ch   1.6 (x6.80 vs shuffled)
+                            test sample: nebatereretanenerenrenesenetatirerenetuseterereretetetucatanereneniretuseraresiturerenerereturesenesereseserereatatoreserenetubatesenetenerereneretisetesaserere
+                            dict hits from: tenere 30%, remis 21%, misit 15%
+NONSENSE self-citation -[s l]Latin   prefix+suffix    677 | train H 3.24 | TEST H 3.51  gain(word order) +0.022  gain(all order) +1.217  dict hits/1000ch   1.6 (x8.50 vs shuffled)
+                            test sample: requnereteturererisnetereretutateteretuseneteterenenetuturesetereritetuseteteotuteterereretureseresetesesetereetumereseseretuqunesereneteteterererisenesesaterem
+                            dict hits from: tenere 27%, remis 18%, satis 12%
+NONSENSE self-citation -[s l ch]Latin   prefix+suffix    610 | train H 3.26 | TEST H 3.47  gain(word order) +0.030  gain(all order) +1.246  dict hits/1000ch   1.3 (x4.00 vs shuffled)
+                            test sample: taretimutunetatatustitaretanepotitutiretutatitimitutirereretitutatitiretutetisretatitimimuremitutatututatitamienetemutisatureretitaretutatatitamiritatitetitimit
+                            dict hits from: remis 44%, tenere 14%, satis 11%
+NONSENSE self-citation -[s l ch p]Latin   prefix+suffix    592 | train H 3.21 | TEST H 3.35  gain(word order) +0.010  gain(all order) +1.332  dict hits/1000ch   2.8 (x19.00 vs shuffled)
+                            test sample: isprinisiserisisidfiniserisererinisinumisisinininisinumumatinisisitinumiisitinuumisinininisuminisisisisisinisinteratisinesisumpriniserisisisinisinatisinitilinin
+                            dict hits from: rerum 33%, satis 17%, misit 14%
+NONSENSE self-citation              Latin    CHOSEN (lowest train bits/letter 3.208): delete [s l ch p]
+VOYNICH B                           Italian  glyph types by neighbour dependence (bits, tokens): s 1.801 (584), l 2.279 (3239), f 2.760 (126), o 2.763 (6729), ch 2.874 (3013), t 2.915 (1641), p 2.961 (464), cth 2.993 (139)
+VOYNICH B -[]               Italian prefix+suffix    528 | train H 3.32 | TEST H 3.44  gain(word order) +0.016  gain(all order) +1.457  dict hits/1000ch   0.7 (x1.23 vs shuffled)
+                            test sample: vecacoeeludididimediusisininervisilaariretecerudininerimidiasiceinalalaponasocuracesicicidiparalanetadicerisalanecerisemericerenolanopemidesiaaodetaelaasapememe
+                            dict hits from: dicer 20%, dicea 13%, verace 6%
+VOYNICH B -[s]              Italian prefix+suffix    509 | train H 3.30 | TEST H 3.41  gain(word order) +0.014  gain(all order) +1.497  dict hits/1000ch   1.4 (x5.17 vs shuffled)
+                            test sample: dididoecotafafeteteosalasaconpalaconemabividimufesasimarateeladenegecomosirosidumeralerarataseecovasetadimancopedimaseraladimeconsosesateranosonitesecososetepet
+                            dict hits from: cotal 60%, tanta 6%, disio 6%
+VOYNICH B -[s l]            Italian prefix+suffix    500 | train H 3.34 | TEST H 3.47  gain(word order) +0.013  gain(all order) +1.558  dict hits/1000ch   1.3 (x6.75 vs shuffled)
+                            test sample: cosusuecorararaberaonadamaconpadacocelaconosotaramatolatalaodasicanecolasesanealovidevavalapencomitorasolaecolesolanetilasolecoaturusarifamatagelitocotaselitere
+                            dict hits from: mente 15%, siete 11%, ancora 11%
+VOYNICH B -[s l f]          Italian prefix+suffix    494 | train H 3.33 | TEST H 3.45  gain(word order) +0.003  gain(all order) +1.489  dict hits/1000ch   1.5 (x4.00 vs shuffled)
+                            test sample: seretuocodididerodeopililiconcilinocosiresetevidelitesirideilitacerinosiraripaisimalemimisinencolatiditesienopoteseporasitesocoetulamedavivivitadaticovirodapode
+                            dict hits from: tanta 22%, cotal 19%, veder 6%
+VOYNICH B -[s l f o]        Italian prefix+suffix    430 | train H 3.35 | TEST H 3.46  gain(word order) +0.001  gain(all order) +1.517  dict hits/1000ch   1.0 (x2.50 vs shuffled)
+                            test sample: lafuleecodididinediovirimiconviriecesitatalansimilasisidiuirileciloenlauvasilorililisisencomotidilasinevelasivesosilaseconlelalidedienladeticonnledevedieivadomi
+                            dict hits from: cotal 26%, tante 15%, santa 10%
+VOYNICH B                           Italian  CHOSEN (lowest train bits/letter 3.299): delete [s]
+VOYNICH A                           Italian  glyph types by neighbour dependence (bits, tokens): s 1.594 (523), o 2.235 (4277), k 2.240 (1120), t 2.251 (820), f 2.397 (61), y 2.425 (2294), ch 2.458 (1999), d 2.476 (1577)
+VOYNICH A -[]               Italian prefix+suffix    371 | train H 3.35 | TEST H 3.53  gain(word order) +0.008  gain(all order) +1.346  dict hits/1000ch   0.6 (x1.75 vs shuffled)
+                            test sample: eidierroteledirotedidoraeetesceeleomeesesavososeoveelasogesetocevievetamarlareodavatememadiatosamonasavanasaeacarotacetamatetasilaratasaceselaraeraseleafosetece
+                            dict hits from: tante 16%, tanta 16%, quand 16%
+VOYNICH A -[s]              Italian prefix+suffix    346 | train H 3.34 | TEST H 3.49  gain(word order) -0.003  gain(all order) +1.427  dict hits/1000ch   0.9 (x3.33 vs shuffled)
+                            test sample: toaconrdisavacotosacocoreiasiedeereodeilalimelalarimierilalalasitinaemesiderrimaitevisedemecosolidinililenileiitinositesidisisilaremisilitelarirendelarietilasis
+                            dict hits from: animo 44%, dicer 22%, siede 11%
+VOYNICH A -[s o]            Italian prefix+suffix    329 | train H 3.37 | TEST H 3.52  gain(word order) +0.014  gain(all order) +1.444  dict hits/1000ch   0.5 (x1.50 vs shuffled)
+                            test sample: taonndaseterenaseesenlecesenleereameecocicocosateericosocesaleloetesinnritoasetisemernadicimaricicirineitidasitesimisesicoritisiciteceridincerelevacoseselinetaa
+                            dict hits from: verace 20%, veder 20%, tante 20%
+VOYNICH A -[s o k]          Italian prefix+suffix    296 | train H 3.41 | TEST H 3.57  gain(word order) -0.014  gain(all order) +1.375  dict hits/1000ch   1.0 (x1.25 vs shuffled)
+                            test sample: reinnlarevecodareereetaseraoteelevadelasisonsisiraraelosiciseratativereronnlocoaratoredennncosodalososoloeatonteronrodorarosilanrosonselotarselatemasiraravodefu
+                            dict hits from: testa 11%, siete 11%, siede 11%
+VOYNICH A -[s o k t]        Italian prefix+suffix    256 | train H 3.38 | TEST H 3.52  gain(word order) -0.018  gain(all order) +1.435  dict hits/1000ch   1.4 (x3.50 vs shuffled)
+                            test sample: seonnsisotolinesoesentacosaileerelemesacocincocosisamericovocosicelanesesinnriliisetisemennrdiciminiciciniaavindesirsimisasicoransicircorilancoralavicosasaminot
+                            dict hits from: ancor 15%, terra 7%, siede 7%
+VOYNICH A                           Italian  CHOSEN (lowest train bits/letter 3.337): delete [s]

@@ -1,0 +1,12 @@
+KNOWN Italian Naibbe-style  Ita-70%  R8 iters 300000 seed 1000 unit types   101 one-letter words 34% | train bits/char 3.39 | TEST bits/char 3.41  word-order gain +0.169  dict hits/1000ch   2.5 (x12.00)
+                            test sample: sedodaralierrondiselarolavierisicolisipedutanlalarrandecotarnfardintacaridieviseecortarodelodiemanmoelisilansuedironfoneefonticoriconcolamolavipiecotu
+KNOWN Latin Naibbe-style    Lat-1st  R8 iters 300000 seed 1000 unit types   102 one-letter words 35% | train bits/char 3.29 | TEST bits/char 3.34  word-order gain +0.251  dict hits/1000ch   1.3 (x5.20)
+                            test sample: rentuserecitetatiarirenrestistuntetioareseritirepestivetitucerennsesimesnastituanadesnaratiasentesrentuosansetiresentitatiterecutunseresentipenmecuoar
+KNOWN Italian Naibbe-style  Ita-70%  R8 iters 300000 seed 2000 unit types   101 one-letter words 34% | train bits/char 3.36 | TEST bits/char 3.38  word-order gain +0.335  dict hits/1000ch   2.3 (x4.40)
+                            test sample: alerenonomitostecalonononamiobadenolamalegentonontondelesantconteltenonolepiamalientenorelasepiesperioramonoagueloncospiuontaderolertenonenonacaluenov
+KNOWN Latin Naibbe-style    Lat-1st  R8 iters 300000 seed 2000 unit types   102 one-letter words 35% | train bits/char 3.29 | TEST bits/char 3.35  word-order gain +0.245  dict hits/1000ch   1.4 (x4.50)
+                            test sample: rentuseremitetatiaridenrentintuntetioareseritirepestisetitumerennsesiressastituasaressaratiamentesrentuosassecidesesticititeremutunseresescipenremioad
+KNOWN Italian Naibbe-style  Ita-70%  R8 iters 300000 seed 3000 unit types   101 one-letter words 34% | train bits/char 3.39 | TEST bits/char 3.41  word-order gain +0.302  dict hits/1000ch   2.6 (x5.10)
+                            test sample: ararenenoditescecaronesonadiavadesolamarecontonontentemesentconteltononelepiamariestonererasepienpelioradoneacieloncospiiontemerolertesonesosacaliesov
+KNOWN Latin Naibbe-style    Lat-1st  R8 iters 300000 seed 3000 unit types   102 one-letter words 35% | train bits/char 3.29 | TEST bits/char 3.31  word-order gain +0.256  dict hits/1000ch   5.6 (x17.67)
+                            test sample: osterusosaremereriarintustepterteneriiusenorerusisterumeceranisttunumanttiteceritionttiorepiententunteritituserimustemederemusarertuminenterintanabiii
