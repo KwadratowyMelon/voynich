@@ -1,6 +1,6 @@
 # Solving the Voynich Manuscript with Claude
 
-The Voynich manuscript is a 600-year-old book in a script nobody can read. I'm trying to work out what it is together with Claude, an AI, and I post the progress as short videos. Everything we've tested is in this repo, including the parts that didn't work.
+The Voynich manuscript is a 600-year-old book in a script nobody can read. I'm trying to work out what it is together with Claude, an AI, and I post the progress as short videos on [YouTube](https://www.youtube.com/@voynich67), [TikTok](https://www.tiktok.com/@voynich67), [Instagram](https://www.instagram.com/voynich_67/) and [X](https://x.com/voynich_67). Everything we've tested is in this repo, including the parts that didn't work.
 
 You can join in, and you don't need to code.
 
