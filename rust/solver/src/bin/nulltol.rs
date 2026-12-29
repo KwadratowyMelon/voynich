@@ -5,20 +5,11 @@
 //! where the context is the last three letters of the words kept so far. eps starts at 0.1 and is set to the share
 //! called null after each round (at most 0.5). The next solve starts from the previous key. Test pages get the same
 //! marking with the final key, and the word-order gain is measured on the words kept. Known-answer tests: the Round 48
-//! two-letter ciphers with 0, 20, 30 and 40% null words; then nonsense and Voynich under the same procedure.
+//! two-letter ciphers with 0, 25, 43 and 67% null words (called 20 to 40% in the Round 51 output); then nonsense and Voynich under the same procedure.
 //! Usage: nulltol <data_dir> [k/n] [restarts=8] [rounds=4]
 use solver::{dec::*, letters::{solve, solve_from, S, K}, setup::*, *};
 use std::collections::HashMap;
 
-fn with_nulls(words: &[String], p: f64, n: usize, rng: &mut Rng) -> Vec<String> {
-    let mut out = Vec::with_capacity(n);
-    for w in words {
-        while out.len() < n && rng.unit() < p { out.push(words[rng.below(words.len())].clone()); }
-        if out.len() >= n { break; }
-        out.push(w.clone());
-    }
-    out
-}
 fn letters_of(w: &str, suf: &[&str], vi: &HashMap<String, usize>, key: &[usize]) -> Vec<usize> {
     ps_units(w, suf).iter().filter_map(|u| vi.get(u)).map(|&i| key[i]).collect()
 }
@@ -65,7 +56,7 @@ fn main() {
             let base = verbose2(plain, dt.n_tok, hom, &mut Rng(49 + hom as u64));
             for p in [0.0, 0.2, 0.3, 0.4] {
                 let ws = with_nulls(&base, p / (1.0 - p), dt.n_tok, &mut Rng(4900 + (100.0 * p) as u64));
-                jobs.push((format!("CONTROL {lang} {} + {:.0}% nulls", if hom { "homoph 2-letter" } else { "2-letter" }, 100.0 * p), paginate(&ws), lm));
+                jobs.push((format!("CONTROL {lang} {} + {:.0}% nulls", if hom { "homoph 2-letter" } else { "2-letter" }, 100.0 * p / (1.0 - p)), paginate(&ws), lm));
             }
         }
     }

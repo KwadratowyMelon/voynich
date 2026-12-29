@@ -12,9 +12,8 @@
 //! Second set: the same test on pages with one identification only, as an independent check.
 //! Twins: pages with the same plant (scabious, thistle, knotgrass, bindweed): do they share a rare word? Needs no key.
 //! Usage: ventris <data_dir> [real | single | power | twins | names]
-use solver::{dec::*, *};
+use solver::{crib::*, dec::*, *};
 use std::collections::{HashMap, HashSet};
-use std::sync::atomic::{AtomicUsize, Ordering};
 
 /// folio and the plant's medieval Latin and Italian names (u for v, i for j and y). Identifications: the table at
 /// voynich.nu/extra/herb_oldid.html (R. Zandbergen) and the notes in ZL3b-n.txt; the names are my own compilation.
@@ -57,7 +56,6 @@ const SINGLE: [(&str, &str); 48] = [
     ("f56v", "aristologia aristolochia"), ("f65r", "ruta filipendula geranium"), ("f90r1", "papauer papauero"), ("f95v1", "absinthium absintium assenzio artemisia")];
 const TWINS: [(&str, &str, &str); 4] = [("f33v", "f34r", "scabious"), ("f41r", "f54r", "thistle"), ("f7v", "f43v", "knotgrass"), ("f4v", "f49r", "bindweed")];
 
-type Pair = (Vec<u16>, Vec<u8>); // cipher signs, letters they must stand for
 #[derive(Clone, Copy, PartialEq)] enum Scope { First, Line, Stream }
 #[derive(Clone, Copy, PartialEq)] enum Spell { Full, Short, Cons }
 #[derive(Clone, Copy)] struct Cell { two: bool, bare: bool, scope: Scope, spell: Spell }
@@ -95,29 +93,6 @@ fn pairs(o: &Opening, names: &str, c: &Cell) -> Vec<Pair> {
     }
     out.sort(); out.dedup(); out
 }
-const FREE: u8 = 255;
-fn page_score(ps: &[Pair], key: &[u8]) -> i32 {
-    ps.iter().map(|(u, l)| { let m = u.iter().zip(l).filter(|(u, l)| key[**u as usize] == **l).count() as i32; m - 2 * (l.len() as i32 - m) }).max().unwrap_or(0).max(0)
-}
-/// best key found for a dealing of names to pages: annealing whose moves change one sign or force one whole crib
-fn search(ps: &[&Vec<Pair>], nu: usize, rng: &mut Rng) -> (i32, Vec<u8>) {
-    let all: Vec<(usize, usize)> = ps.iter().enumerate().flat_map(|(i, p)| (0..p.len()).map(move |j| (i, j))).collect();
-    if all.is_empty() { return (0, vec![FREE; nu]); }
-    let (mut best, mut bk) = (0, vec![FREE; nu]);
-    for _ in 0..RESTARTS {
-        let mut key = vec![FREE; nu]; let mut s = 0;
-        for step in 0..STEPS {
-            let t = 4.0 * (0.1f64 / 4.0).powf(step as f64 / STEPS as f64);
-            let (i, j) = all[rng.below(all.len())]; let (u, l) = &ps[i][j];
-            let mut nk = key.clone();
-            if rng.unit() < 0.5 { for (a, b) in u.iter().zip(l) { nk[*a as usize] = *b; } } else { let k = rng.below(u.len()); nk[u[k] as usize] = l[k]; }
-            if nk == key { continue; }
-            let n: i32 = ps.iter().map(|p| page_score(p, &nk)).sum();
-            if n >= s || rng.unit() < ((n - s) as f64 / t).exp() { key = nk; s = n; if s > best { best = s; bk = key.clone(); } }
-        }
-    }
-    (best, bk)
-}
 const RESTARTS: usize = 3;
 const STEPS: usize = 3000;
 
@@ -152,7 +127,7 @@ fn load(pages: &[Page], set: &Set) -> Texts {
 fn table(op: &[Option<Opening>], c: &Cell, set: &Set) -> Vec<Vec<Vec<Pair>>> {
     op.iter().flatten().map(|o| op.iter().zip(set).filter(|x| x.0.is_some()).map(|(_, p)| pairs(o, p.1, c)).collect()).collect()
 }
-fn deal(tb: &[Vec<Vec<Pair>>], perm: &[usize], nu: usize, rng: &mut Rng) -> (i32, Vec<u8>) { search(&tb.iter().zip(perm).map(|(t, &k)| &t[k]).collect::<Vec<_>>(), nu, rng) }
+fn deal(tb: &[Vec<Vec<Pair>>], perm: &[usize], nu: usize, rng: &mut Rng) -> (i32, Vec<u8>) { search(&tb.iter().zip(perm).map(|(t, &k)| &t[k]).collect::<Vec<_>>(), nu, RESTARTS, STEPS, rng) }
 /// plant enciphered names on a share of the pages
 fn plant(op: &[Option<Opening>], c: &Cell, set: &Set, nu: usize, units: &[String], share: f64, rng: &mut Rng) -> Vec<Option<Opening>> {
     // sign tables: letter -> sign (glyph rule), or front and ending tables with one or two signs a letter
@@ -171,12 +146,6 @@ fn plant(op: &[Option<Opening>], c: &Cell, set: &Set, nu: usize, units: &[String
         }
         o
     })).collect()
-}
-/// run jobs 0..n on three threads, results in order
-fn par<T: Send, F: Fn(usize) -> T + Sync>(n: usize, f: F) -> Vec<T> {
-    let next = AtomicUsize::new(0); let out = std::sync::Mutex::new(Vec::new());
-    std::thread::scope(|s| for _ in 0..3 { s.spawn(|| loop { let i = next.fetch_add(1, Ordering::Relaxed); if i >= n { break; } let r = f(i); out.lock().unwrap().push((i, r)); }); });
-    let mut v = out.into_inner().unwrap(); v.sort_by_key(|x| x.0); v.into_iter().map(|x| x.1).collect()
 }
 fn perm(n: usize, k: usize, rng: &mut Rng) -> Vec<usize> { let mut p: Vec<usize> = (0..n).collect(); if k > 0 { rng.shuffle(&mut p); } p }
 

@@ -1,6 +1,6 @@
 //! Round 48 (TODO "token nulls inside a verbose cipher"): the two-letters-per-word cipher, plain or homophonic, with
-//! null WORDS dropped in token by token: before each real word, with probability p, a copy of a random real cipher
-//! word from elsewhere in the text. The nulls use the same word types as the message, so no key can mark a type as
+//! null WORDS dropped in token by token: copies of random real cipher words from elsewhere in the text (setup::with_nulls;
+//! p = 0.1 to 0.4 below gives 11, 25, 43 and 67% nulls, which the output of Rounds 48 and 51 called 10 to 40%). The nulls use the same word types as the message, so no key can mark a type as
 //! null (Round 38 covered nulls the key can mark). The attack is the plain prefix+suffix solve of Rounds 4 and 26; the
 //! question is up to which null rate the known ciphers still break. Voynich's own scores for this cut are in Rounds
 //! 4, 26 and 44 (+0.01 to +0.14).
@@ -9,16 +9,6 @@
 //! test pages are still scored with the plain model. With "voynich" the nonsense and Voynich jobs run too.
 //! Usage: wordnulls <data_dir> [k/n] [restarts=8] [tstart=50] [mix=<m>] [voynich]
 use solver::{dec::*, letters::{solve, S, K}, setup::*, *};
-
-fn with_nulls(words: &[String], p: f64, n: usize, rng: &mut Rng) -> Vec<String> {
-    let mut out = Vec::with_capacity(n);
-    for w in words {
-        while out.len() < n && rng.unit() < p { out.push(words[rng.below(words.len())].clone()); }
-        if out.len() >= n { break; }
-        out.push(w.clone());
-    }
-    out
-}
 
 /// Round 51 diagnostic: bits per letter of the decoded train stream under a model that may skip any word as a null
 /// (prior eps, a null's letters scored by letter frequency), best path by dynamic programming. The context of a kept
@@ -70,7 +60,7 @@ fn main() {
             let base = verbose2(plain, dt.n_tok, hom, &mut Rng(49 + hom as u64));
             for p in if mix.is_some() { vec![0.0, 0.1, 0.2, 0.3, 0.4] } else { vec![0.1, 0.2, 0.3, 0.4] } {
                 let ws = with_nulls(&base, p / (1.0 - p), dt.n_tok, &mut Rng(4900 + (100.0 * p) as u64));
-                jobs.push((format!("CONTROL {lang} {} + {:.0}% null words", if hom { "homoph 2-letter" } else { "2-letter" }, 100.0 * p), paginate(&ws), lm));
+                jobs.push((format!("CONTROL {lang} {} + {:.0}% null words", if hom { "homoph 2-letter" } else { "2-letter" }, 100.0 * p / (1.0 - p)), paginate(&ws), lm));
                 // the true key, rebuilt from the same (deterministic) tables verbose2 uses
                 let freq = freq_order(&letters(plain));
                 let (pt, st) = (homophone_table(&freq, &owned(&PRE), hom), homophone_table(&freq, &owned(&SUFS), hom));

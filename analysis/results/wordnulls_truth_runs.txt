@@ -1,3 +1,4 @@
+NOTE (Round 57): the null rates printed below are too low. 10 / 20 / 30 / 40% are really 11 / 25 / 43 / 67%.
 CONTROL Latin 2-letter + 0% null words      Lat-1st  mix 0.3 tstart 1000 | train H 3.31 (mixed model 3.34) | TEST H 3.33  gain(word order) +0.165  dict hits/1000ch   2.5 | TRUE key: train H 2.84 (mixed 2.98) | skip model: found 3.431 true 2.997
                                                     test sample: itelidicicitalaretinesutumeteditememoresutatutitimedinemetiteruseteregisoniditumetunoditiresetecinileseceremutateterasit
 CONTROL Latin 2-letter + 30% null words     Lat-1st  mix 0.3 tstart 1000 | train H 3.32 (mixed model 3.32) | TEST H 3.33  gain(word order) +0.027  dict hits/1000ch   2.5 | TRUE key: train H 4.17 (mixed 3.87) | skip model: found 3.421 true 3.706

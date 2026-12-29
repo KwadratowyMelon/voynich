@@ -1,3 +1,4 @@
+NOTE (Round 57): the null rates printed below are too low. 10 / 20 / 30 / 40% are really 11 / 25 / 43 / 67%.
 CONTROL Latin 2-letter + 10% null wordsLat-1st prefix+suffix     44 | train H 3.14 | TEST H 3.17  gain(word order) +0.172  gain(all order) +1.626  dict hits/1000ch   1.4 (x8.50 vs shuffled) | tstart 50
                             test sample: eroselivesisadalumineretetusesunerasetunareterevitererererisomaretareteretacecelivitaticolatenasererinererevitereremutereconetatatirenaserumeciteterecetamimusan
                             dict hits from: remis 27%, satis 18%, itinere 15%

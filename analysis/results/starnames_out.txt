@@ -1,0 +1,110 @@
+== starnames twins
+word types on just two zodiac pages, by pair of pages (twins: the same sign)
+  f70v1 and f71r: 0 shared []; per 10,000 type pairs 0.0, other pairs 1.4 (64 of 64 as high), neighbouring pages 1.9
+  f71v and f72r1: 2 shared ["chal", "okeodaly"]; per 10,000 type pairs 2.8, other pairs 1.4 (10 of 64 as high), neighbouring pages 1.9
+
+== starnames power
+12 zodiac pages, 1291 words, 344 of them in labels
+power: share of 20 planted texts in which the true dealing beats 19 wrong ones (chance 5%); names planted on 50% / 75% / 100% of the pages
+signs, Latin     any word, in full             95%   100%   100%
+signs, Latin     any word, consonants          65%    85%   100%
+signs, Latin     a label, in full              95%   100%   100%
+signs, Latin     a label, cut short            80%    95%   100%
+signs, Latin     2 letters/word, ring start    60%    80%   100%
+months, French   any word, in full             85%   100%   100%
+months, French   any word, consonants          75%    95%   100%
+months, French   a label, in full              95%   100%   100%
+months, French   a label, cut short            75%   100%   100%
+months, French   2 letters/word, ring start    75%    75%   100%
+
+== starnames orderpower
+power: share of 20 planted diagrams in which the true order beats 19 shuffled ones; names planted on 50% / 100% of the labels
+f67r1, 12 spokes           signs, Latin        95%   100%
+f67r1, 12 spokes           months, French      95%   100%
+f67r2, 12 outside          signs, Latin       100%   100%
+f67r2, 12 outside          months, French      95%   100%
+f67r2, 12 moons            signs, Latin        90%   100%
+f67r2, 12 moons            months, French      90%   100%
+f67v1, 12 round the sun    signs, Latin        95%   100%
+f67v1, 12 round the sun    months, French      90%   100%
+f69v, 28 spokes            mansions           100%   100%
+
+== starnames zodiac
+12 zodiac pages, 1291 words, 344 of them in labels
+score of the best key, true dealing against 499 wrong ones
+signs, Latin     any word, in full          score   17 | wrong   19.1 ±  1.9 | z -1.10 p = 0.904
+signs, Latin     any word, consonants       score   27 | wrong   26.0 ±  1.6 | z +0.62 p = 0.388
+signs, Latin     a label, in full           score   14 | wrong   14.2 ±  1.6 | z -0.13 p = 0.650
+signs, Latin     a label, cut short         score   19 | wrong   18.4 ±  1.6 | z +0.36 p = 0.460
+signs, Latin     2 letters/word, ring start score   50 | wrong   48.3 ±  3.6 | z +0.47 p = 0.352
+signs, Italian   any word, in full          score   19 | wrong   17.2 ±  1.9 | z +0.94 p = 0.318
+signs, Italian   any word, consonants       score   20 | wrong   20.9 ±  1.7 | z -0.50 p = 0.796
+signs, Italian   a label, in full           score   13 | wrong   12.8 ±  1.4 | z +0.13 p = 0.616
+signs, Italian   a label, cut short         score   18 | wrong   18.1 ±  1.6 | z -0.07 p = 0.646
+signs, Italian   2 letters/word, ring start score   47 | wrong   48.7 ±  3.1 | z -0.56 p = 0.764
+signs, French    any word, in full          score   17 | wrong   17.7 ±  2.2 | z -0.30 p = 0.714
+signs, French    any word, consonants       score   24 | wrong   23.3 ±  1.9 | z +0.38 p = 0.436
+signs, French    a label, in full           score   13 | wrong   13.2 ±  1.5 | z -0.14 p = 0.766
+signs, French    a label, cut short         score   17 | wrong   18.2 ±  1.8 | z -0.67 p = 0.846
+signs, French    2 letters/word, ring start score   45 | wrong   46.9 ±  2.9 | z -0.65 p = 0.796
+signs, German    any word, in full          score   19 | wrong   20.6 ±  1.9 | z -0.84 p = 0.878
+signs, German    any word, consonants       score   19 | wrong   20.1 ±  1.6 | z -0.70 p = 0.876
+signs, German    a label, in full           score   15 | wrong   14.9 ±  1.8 | z +0.05 p = 0.562
+signs, German    a label, cut short         score   22 | wrong   19.8 ±  2.4 | z +0.94 p = 0.242
+signs, German    2 letters/word, ring start score   44 | wrong   47.1 ±  2.7 | z -1.14 p = 0.910
+months, Latin    any word, in full          score   20 | wrong   21.0 ±  1.9 | z -0.50 p = 0.812
+months, Latin    any word, consonants       score   23 | wrong   23.3 ±  2.0 | z -0.17 p = 0.650
+months, Latin    a label, in full           score   18 | wrong   16.0 ±  1.7 | z +1.20 p = 0.154
+months, Latin    a label, cut short         score   23 | wrong   21.0 ±  2.2 | z +0.93 p = 0.228
+months, Latin    2 letters/word, ring start score   50 | wrong   47.6 ±  3.1 | z +0.76 p = 0.266
+months, Italian  any word, in full          score   18 | wrong   17.0 ±  1.9 | z +0.54 p = 0.310
+months, Italian  any word, consonants       score   23 | wrong   23.0 ±  1.9 | z +0.00 p = 0.558
+months, Italian  a label, in full           score   15 | wrong   14.4 ±  1.7 | z +0.37 p = 0.436
+months, Italian  a label, cut short         score   17 | wrong   19.4 ±  1.9 | z -1.30 p = 0.960
+months, Italian  2 letters/word, ring start score   49 | wrong   45.3 ±  2.8 | z +1.33 p = 0.152
+months, French   any word, in full          score   20 | wrong   20.2 ±  1.8 | z -0.13 p = 0.650
+months, French   any word, consonants       score   25 | wrong   22.6 ±  1.9 | z +1.30 p = 0.174
+months, French   a label, in full           score   14 | wrong   14.2 ±  1.7 | z -0.11 p = 0.716
+months, French   a label, cut short         score   14 | wrong   15.6 ±  1.6 | z -0.99 p = 0.938
+months, French   2 letters/word, ring start score   50 | wrong   46.6 ±  3.2 | z +1.06 p = 0.176
+months, German   any word, in full          score   20 | wrong   16.9 ±  1.8 | z +1.73 p = 0.120
+months, German   any word, consonants       score   22 | wrong   20.3 ±  1.9 | z +0.92 p = 0.260
+months, German   a label, in full           score   16 | wrong   12.7 ±  1.8 | z +1.83 p = 0.104
+months, German   a label, cut short         score   19 | wrong   18.9 ±  2.0 | z +0.03 p = 0.582
+months, German   2 letters/word, ring start score   46 | wrong   45.2 ±  3.2 | z +0.25 p = 0.454
+
+== starnames order
+score of the best key over all starting points and directions, true order against 199 shuffled orders
+f67r1, 12 spokes           signs, Latin     start 2, forward     score   10 | wrong   11.3 ±  1.2 | z -1.08 p = 1.000
+f67r1, 12 spokes           signs, Italian   start 2, forward     score   10 | wrong   11.6 ±  1.0 | z -1.51 p = 1.000
+f67r1, 12 spokes           signs, French    start 7, forward     score   13 | wrong   11.9 ±  1.0 | z +1.11 p = 0.265
+f67r1, 12 spokes           signs, German    start 3, forward     score   10 | wrong   10.6 ±  1.1 | z -0.56 p = 0.985
+f67r1, 12 spokes           months, Latin    start 0, backward    score   13 | wrong   12.4 ±  1.1 | z +0.56 p = 0.480
+f67r1, 12 spokes           months, Italian  start 0, forward     score   10 | wrong   12.1 ±  1.5 | z -1.40 p = 1.000
+f67r1, 12 spokes           months, French   start 0, forward     score   10 | wrong   10.6 ±  0.9 | z -0.66 p = 1.000
+f67r1, 12 spokes           months, German   start 9, backward    score   12 | wrong   10.4 ±  0.8 | z +2.07 p = 0.125
+f67r2, 12 outside          signs, Latin     start 4, forward     score   11 | wrong   11.2 ±  0.9 | z -0.22 p = 0.880
+f67r2, 12 outside          signs, Italian   start 4, forward     score   11 | wrong   11.4 ±  1.1 | z -0.38 p = 0.885
+f67r2, 12 outside          signs, French    start 10, backward   score   11 | wrong   11.7 ±  1.2 | z -0.59 p = 0.910
+f67r2, 12 outside          signs, German    start 9, forward     score   10 | wrong   10.4 ±  0.9 | z -0.51 p = 0.915
+f67r2, 12 outside          months, Latin    start 0, forward     score   11 | wrong   11.4 ±  1.3 | z -0.34 p = 0.820
+f67r2, 12 outside          months, Italian  start 6, backward    score   13 | wrong   10.5 ±  0.9 | z +2.81 p = 0.090
+f67r2, 12 outside          months, French   start 0, forward     score   11 | wrong   10.6 ±  0.8 | z +0.48 p = 0.530
+f67r2, 12 outside          months, German   start 0, backward    score   11 | wrong   11.2 ±  1.2 | z -0.19 p = 0.760
+f67r2, 12 moons            signs, Latin     start 9, forward     score   11 | wrong   10.9 ±  1.1 | z +0.07 p = 0.655
+f67r2, 12 moons            signs, Italian   start 9, forward     score   11 | wrong   11.0 ±  1.1 | z +0.02 p = 0.680
+f67r2, 12 moons            signs, French    start 9, forward     score   11 | wrong   11.0 ±  1.3 | z +0.00 p = 0.620
+f67r2, 12 moons            signs, German    start 10, forward    score   10 | wrong   10.1 ±  0.7 | z -0.19 p = 0.885
+f67r2, 12 moons            months, Latin    start 8, forward     score   11 | wrong   11.1 ±  0.9 | z -0.15 p = 0.860
+f67r2, 12 moons            months, Italian  start 6, forward     score   10 | wrong   10.3 ±  0.6 | z -0.48 p = 0.955
+f67r2, 12 moons            months, French   start 0, backward    score    9 | wrong   10.7 ±  0.8 | z -1.96 p = 0.995
+f67r2, 12 moons            months, German   start 2, backward    score   12 | wrong   10.5 ±  1.4 | z +1.08 p = 0.365
+f67v1, 12 round the sun    signs, Latin     start 10, forward    score   10 | wrong    9.9 ±  0.5 | z +0.25 p = 0.830
+f67v1, 12 round the sun    signs, Italian   start 10, forward    score   10 | wrong   10.1 ±  0.5 | z -0.17 p = 0.970
+f67v1, 12 round the sun    signs, French    start 7, forward     score   10 | wrong   10.3 ±  0.7 | z -0.39 p = 1.000
+f67v1, 12 round the sun    signs, German    start 11, backward   score   10 | wrong   10.0 ±  0.4 | z +0.02 p = 0.950
+f67v1, 12 round the sun    months, Latin    start 9, forward     score   11 | wrong   10.9 ±  0.8 | z +0.18 p = 0.750
+f67v1, 12 round the sun    months, Italian  start 8, forward     score   10 | wrong    9.6 ±  0.6 | z +0.71 p = 0.605
+f67v1, 12 round the sun    months, French   start 9, forward     score   10 | wrong    9.8 ±  0.4 | z +0.46 p = 0.820
+f67v1, 12 round the sun    months, German   start 10, forward    score   10 | wrong   10.1 ±  0.7 | z -0.18 p = 0.915
+f69v, 28 spokes            mansions         start 6, forward     score   19 | wrong   18.9 ±  1.2 | z +0.07 p = 0.580

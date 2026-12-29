@@ -34,6 +34,19 @@ pub fn verbose2(plain: &[String], n: usize, hom: bool, rng: &mut Rng) -> Vec<Str
         format!("{a}{b}")
     }).collect()
 }
+/// `words` with null words dropped in: before each word, copies of random other words for as long as a coin with
+/// probability `share` says so. That makes `share` of all n words nulls. (Rounds 48 and 51 passed p / (1 - p) here and
+/// called the result p, so their "10, 20, 30, 40%" are 11, 25, 43 and 67%.)
+pub fn with_nulls(words: &[String], share: f64, n: usize, rng: &mut Rng) -> Vec<String> {
+    let (mut out, mut nulls) = (Vec::with_capacity(n), 0);
+    for w in words {
+        while out.len() < n && rng.unit() < share { out.push(words[rng.below(words.len())].clone()); nulls += 1; }
+        if out.len() >= n { break; }
+        out.push(w.clone());
+    }
+    assert!((nulls as f64 / out.len() as f64 - share).abs() < 0.02, "{nulls} nulls in {} words, wanted {share}", out.len());
+    out
+}
 /// every cipher word = 1 plaintext letter, homophonic (3/2/1 Voynich words per letter)
 pub fn word_cipher(plain: &[String], n: usize, voy: &[String], rng: &mut Rng) -> Vec<String> {
     let lt: String = letters(plain).chars().take(n).collect();

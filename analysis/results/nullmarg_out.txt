@@ -1,0 +1,158 @@
+== nullmarg truth (bits per word above 'all nulls': true key, half its signs shuffled, best of 20 frequency-matched keys)
+Latin plain       0% nulls         +1.429  -1.044  -0.551
+Latin plain      10% nulls         +1.184  -1.028  -0.479
+Latin plain      20% nulls         +0.911  -1.162  -0.475
+Latin plain      30% nulls         +0.660  -1.340  -0.526
+Latin plain      40% nulls         +0.437  -1.266  -0.644
+Latin plain      50% nulls         +0.178  -1.141  -0.671
+Latin plain      60% nulls         -0.034  -1.511  -0.609
+Latin homophonic  0% nulls         +1.452  -0.652  -0.832
+Latin homophonic 10% nulls         +1.195  -0.617  -0.805
+Latin homophonic 20% nulls         +0.927  -0.751  -0.823
+Latin homophonic 30% nulls         +0.673  -0.658  -0.831
+Latin homophonic 40% nulls         +0.440  -0.701  -0.825
+Latin homophonic 50% nulls         +0.177  -0.712  -0.844
+Latin homophonic 60% nulls         -0.051  -0.716  -0.845
+Italian plain       0% nulls       +1.094  -1.211  -0.455
+Italian plain      10% nulls       +0.868  -1.054  -0.435
+Italian plain      20% nulls       +0.682  -1.070  -0.466
+Italian plain      30% nulls       +0.470  -1.024  -0.524
+Italian plain      40% nulls       +0.299  -0.989  -0.503
+Italian plain      50% nulls       +0.096  -0.995  -0.545
+Italian plain      60% nulls       -0.035  -0.984  -0.591
+Italian homophonic  0% nulls       +1.092  -0.497  -0.737
+Italian homophonic 10% nulls       +0.885  -0.510  -0.759
+Italian homophonic 20% nulls       +0.675  -0.581  -0.769
+Italian homophonic 30% nulls       +0.459  -0.676  -0.743
+Italian homophonic 40% nulls       +0.283  -0.619  -0.713
+Italian homophonic 50% nulls       +0.089  -0.724  -0.770
+Italian homophonic 60% nulls       -0.046  -0.689  -0.736
+Latin 4-sign      0% nulls         +1.277  -0.987  -0.886
+Latin 4-sign     10% nulls         +1.019  -0.886  -0.886
+Latin 4-sign     20% nulls         +0.766  -1.258  -0.909
+Latin 4-sign     30% nulls         +0.527  -1.008  -0.901
+Latin 4-sign     40% nulls         +0.295  -0.952  -0.903
+Latin 4-sign     50% nulls         +0.064  -0.942  -0.933
+Latin 4-sign     60% nulls         -0.148  -1.060  -0.918
+Latin 8-sign      0% nulls         +0.799  -1.086  -1.083
+Latin 8-sign     10% nulls         +0.572  -1.089  -1.100
+Latin 8-sign     20% nulls         +0.362  -1.192  -1.114
+Latin 8-sign     30% nulls         +0.153  -1.158  -1.093
+Latin 8-sign     40% nulls         -0.033  -1.011  -1.120
+Latin 8-sign     50% nulls         -0.232  -1.274  -1.129
+Latin 8-sign     60% nulls         -0.409  -1.279  -1.105
+Italian 4-sign      0% nulls       +0.928  -0.788  -0.796
+Italian 4-sign     10% nulls       +0.733  -0.806  -0.819
+Italian 4-sign     20% nulls       +0.524  -0.858  -0.795
+Italian 4-sign     30% nulls       +0.339  -0.825  -0.845
+Italian 4-sign     40% nulls       +0.155  -1.068  -0.859
+Italian 4-sign     50% nulls       -0.019  -0.982  -0.820
+Italian 4-sign     60% nulls       -0.157  -0.911  -0.853
+Italian 8-sign      0% nulls       +0.510  -1.121  -0.993
+Italian 8-sign     10% nulls       +0.337  -0.947  -1.016
+Italian 8-sign     20% nulls       +0.153  -1.064  -1.048
+Italian 8-sign     30% nulls       +0.014  -1.117  -1.044
+Italian 8-sign     40% nulls       -0.154  -0.988  -1.048
+Italian 8-sign     50% nulls       -0.299  -1.159  -1.065
+Italian 8-sign     60% nulls       -0.420  -1.142  -1.059
+German 4-sign      0% nulls        +1.207  -0.902  -1.001
+German 4-sign     10% nulls        +0.935  -0.992  -1.002
+German 4-sign     20% nulls        +0.696  -0.995  -1.032
+German 4-sign     30% nulls        +0.485  -1.257  -1.001
+German 4-sign     40% nulls        +0.281  -1.096  -1.030
+German 4-sign     50% nulls        +0.039  -1.179  -1.048
+German 4-sign     60% nulls        -0.142  -1.188  -1.047
+German 8-sign      0% nulls        +0.720  -1.240  -1.203
+German 8-sign     10% nulls        +0.470  -1.226  -1.192
+German 8-sign     20% nulls        +0.288  -1.202  -1.218
+German 8-sign     30% nulls        +0.133  -1.113  -1.226
+German 8-sign     40% nulls        -0.040  -1.132  -1.238
+German 8-sign     50% nulls        -0.265  -1.388  -1.263
+German 8-sign     60% nulls        -0.409  -1.144  -1.250
+
+== nullmarg solve, 20 searches each (8 signs a letter, German 4 signs, nonsense, Voynich); 6 searches each for the other test ciphers
+German 4-sign      0% nulls        179 signs | best +1.207 (next runs +1.093 +1.088 +1.075 +1.063, 19 of 20 found it) | unseen pages +1.067, word order +1.650 | signs right 100%, true key +1.207
+German 4-sign     10% nulls        180 signs | best +0.935 (next runs +0.819 +0.817 +0.816 +0.810, 19 of 20 found it) | unseen pages +0.857, word order +1.455 | signs right 100%, true key +0.935
+German 4-sign     20% nulls        180 signs | best +0.697 (next runs +0.561 +0.558 +0.555 +0.543, 18 of 20 found it) | unseen pages +0.666, word order +1.246 | signs right 100%, true key +0.696
+German 4-sign     30% nulls        178 signs | best +0.487 (next runs +0.352 +0.351 +0.343 +0.339, 19 of 20 found it) | unseen pages +0.431, word order +1.024 | signs right 100%, true key +0.485
+German 4-sign     40% nulls        180 signs | best +0.283 (next runs +0.109 +0.108 +0.095 +0.091, 14 of 20 found it) | unseen pages +0.231, word order +0.833 | signs right 100%, true key +0.281
+German 4-sign     50% nulls        178 signs | best +0.041 (next runs -0.160 -0.161 -0.163 -0.178, 18 of 20 found it) | unseen pages +0.020, word order +0.618 | signs right  99%, true key +0.039
+German 8-sign      0% nulls        344 signs | best +0.723 (next runs +0.135 +0.048 -0.054 -0.083, 12 of 20 found it) | unseen pages +0.548, word order +1.334 | signs right 100%, true key +0.720
+German 8-sign     10% nulls        339 signs | best +0.477 (next runs -0.103 -0.107 -0.213 -0.230, 13 of 20 found it) | unseen pages +0.374, word order +1.173 | signs right  99%, true key +0.470
+German 8-sign     20% nulls        340 signs | best +0.297 (next runs -0.299 -0.313 -0.329 -0.404, 8 of 20 found it) | unseen pages +0.194, word order +1.000 | signs right  99%, true key +0.288
+German 8-sign     30% nulls        342 signs | best +0.141 (next runs -0.402 -0.532 -0.546 -0.573, 10 of 20 found it) | unseen pages -0.015, word order +0.807 | signs right  99%, true key +0.133
+German 8-sign     40% nulls        336 signs | best -0.033 (next runs -0.702 -0.787 -0.810 -0.859, 3 of 20 found it) | unseen pages -0.145, word order +0.673 | signs right  99%, true key -0.040
+German 8-sign     50% nulls        341 signs | best -0.245 (next runs -0.853 -0.943 -0.976 -0.977, 1 of 20 found it) | unseen pages -0.380, word order +0.450 | signs right  96%, true key -0.265
+Italian 4-sign      0% nulls       168 signs | best +0.928 (next runs +0.818 +0.793 +0.793 +0.779, 6 of 6 found it) | unseen pages +0.915, word order +1.362 | signs right 100%, true key +0.928
+Italian 4-sign     10% nulls       168 signs | best +0.733 (next runs +0.587 +0.569 +0.566 +0.549, 6 of 6 found it) | unseen pages +0.689, word order +1.141 | signs right 100%, true key +0.733
+Italian 4-sign     20% nulls       168 signs | best +0.525 (next runs +0.388 +0.375 +0.373 +0.362, 6 of 6 found it) | unseen pages +0.504, word order +0.962 | signs right 100%, true key +0.524
+Italian 4-sign     30% nulls       167 signs | best +0.340 (next runs +0.212 +0.210 +0.200 +0.171, 6 of 6 found it) | unseen pages +0.289, word order +0.756 | signs right 100%, true key +0.339
+Italian 4-sign     40% nulls       167 signs | best +0.156 (next runs -0.002 -0.014 -0.014 -0.018, 6 of 6 found it) | unseen pages +0.137, word order +0.622 | signs right 100%, true key +0.155
+Italian 4-sign     50% nulls       167 signs | best -0.014 (next runs -0.280 -0.409 -0.439 -0.475, 3 of 6 found it) | unseen pages -0.049, word order +0.434 | signs right 100%, true key -0.019
+Italian 8-sign      0% nulls       326 signs | best +0.513 (next runs -0.006 -0.033 -0.044 -0.050, 16 of 20 found it) | unseen pages +0.432, word order +1.103 | signs right 100%, true key +0.510
+Italian 8-sign     10% nulls       326 signs | best +0.337 (next runs -0.225 -0.228 -0.244 -0.273, 12 of 20 found it) | unseen pages +0.254, word order +0.931 | signs right 100%, true key +0.337
+Italian 8-sign     20% nulls       324 signs | best +0.157 (next runs -0.390 -0.439 -0.476 -0.497, 6 of 20 found it) | unseen pages +0.098, word order +0.780 | signs right  99%, true key +0.153
+Italian 8-sign     30% nulls       317 signs | best +0.016 (next runs -0.537 -0.551 -0.563 -0.607, 4 of 20 found it) | unseen pages -0.090, word order +0.617 | signs right 100%, true key +0.014
+Italian 8-sign     40% nulls       314 signs | best -0.145 (next runs -0.650 -0.663 -0.679 -0.683, 1 of 20 found it) | unseen pages -0.213, word order +0.494 | signs right  98%, true key -0.154
+Italian 8-sign     50% nulls       318 signs | best -0.438 (next runs -0.739 -0.746 -0.755 -0.773, 0 of 20 found it) | unseen pages -0.684, word order +0.119 | signs right  64%, true key -0.299
+Italian homophonic  0% nulls        70 signs | best +1.086 (next runs +1.056 +1.056 +1.052 +1.046, 6 of 6 found it) | unseen pages +1.093, word order +1.464 | signs right 100%, true key +1.092
+Italian homophonic 10% nulls        70 signs | best +0.875 (next runs +0.875 +0.875 +0.875 +0.834, 6 of 6 found it) | unseen pages +0.861, word order +1.233 | signs right 100%, true key +0.885
+Italian homophonic 20% nulls        70 signs | best +0.675 (next runs +0.626 +0.614 +0.614 +0.604, 6 of 6 found it) | unseen pages +0.672, word order +1.040 | signs right 100%, true key +0.675
+Italian homophonic 30% nulls        70 signs | best +0.459 (next runs +0.402 +0.402 +0.398 +0.385, 6 of 6 found it) | unseen pages +0.459, word order +0.832 | signs right 100%, true key +0.459
+Italian homophonic 40% nulls        70 signs | best +0.283 (next runs +0.204 +0.190 +0.187 +0.183, 6 of 6 found it) | unseen pages +0.296, word order +0.675 | signs right 100%, true key +0.283
+Italian homophonic 50% nulls        70 signs | best +0.089 (next runs +0.009 +0.005 +0.004 -0.006, 6 of 6 found it) | unseen pages +0.115, word order +0.495 | signs right 100%, true key +0.089
+Italian plain       0% nulls        44 signs | best +1.109 (next runs +1.090 +1.089 +1.089 +1.088, 6 of 6 found it) | unseen pages +1.104, word order +1.460 | signs right  99%, true key +1.094
+Italian plain      10% nulls        44 signs | best +0.889 (next runs +0.871 +0.863 +0.863 +0.862, 6 of 6 found it) | unseen pages +0.888, word order +1.236 | signs right  99%, true key +0.868
+Italian plain      20% nulls        44 signs | best +0.696 (next runs +0.661 +0.661 +0.660 +0.636, 6 of 6 found it) | unseen pages +0.690, word order +1.037 | signs right  99%, true key +0.682
+Italian plain      30% nulls        44 signs | best +0.482 (next runs +0.437 +0.435 +0.435 +0.435, 6 of 6 found it) | unseen pages +0.483, word order +0.835 | signs right  99%, true key +0.470
+Italian plain      40% nulls        44 signs | best +0.309 (next runs +0.252 +0.252 +0.252 +0.242, 6 of 6 found it) | unseen pages +0.308, word order +0.667 | signs right  99%, true key +0.299
+Italian plain      50% nulls        44 signs | best +0.106 (next runs +0.030 +0.023 +0.020 +0.019, 6 of 6 found it) | unseen pages +0.141, word order +0.494 | signs right  99%, true key +0.096
+Latin 4-sign      0% nulls         166 signs | best +1.277 (next runs +1.151 +1.131 +1.098 +1.069, 6 of 6 found it) | unseen pages +1.188, word order +1.714 | signs right 100%, true key +1.277
+Latin 4-sign     10% nulls         167 signs | best +1.019 (next runs +0.884 +0.880 +0.869 +0.837, 6 of 6 found it) | unseen pages +0.968, word order +1.500 | signs right 100%, true key +1.019
+Latin 4-sign     20% nulls         168 signs | best +0.766 (next runs +0.589 +0.577 +0.566 +0.553, 6 of 6 found it) | unseen pages +0.730, word order +1.281 | signs right 100%, true key +0.766
+Latin 4-sign     30% nulls         167 signs | best +0.527 (next runs +0.348 +0.309 +0.277 +0.239, 6 of 6 found it) | unseen pages +0.476, word order +1.015 | signs right 100%, true key +0.527
+Latin 4-sign     40% nulls         168 signs | best +0.295 (next runs +0.089 +0.064 -0.013 -0.595, 4 of 6 found it) | unseen pages +0.283, word order +0.838 | signs right 100%, true key +0.295
+Latin 4-sign     50% nulls         168 signs | best +0.067 (next runs -0.134 -0.171 -0.189 -0.253, 5 of 6 found it) | unseen pages +0.038, word order +0.601 | signs right 100%, true key +0.064
+Latin 8-sign      0% nulls         318 signs | best +0.799 (next runs +0.276 +0.041 -0.012 -0.028, 7 of 20 found it) | unseen pages +0.675, word order +1.415 | signs right 100%, true key +0.799
+Latin 8-sign     10% nulls         320 signs | best +0.574 (next runs -0.278 -0.517 -0.670 -0.672, 3 of 20 found it) | unseen pages +0.472, word order +1.228 | signs right 100%, true key +0.572
+Latin 8-sign     20% nulls         326 signs | best +0.365 (next runs -0.372 -0.390 -0.493 -0.503, 6 of 20 found it) | unseen pages +0.272, word order +1.054 | signs right 100%, true key +0.362
+Latin 8-sign     30% nulls         326 signs | best +0.159 (next runs -0.680 -0.733 -0.752 -0.771, 2 of 20 found it) | unseen pages +0.069, word order +0.838 | signs right 100%, true key +0.153
+Latin 8-sign     40% nulls         318 signs | best -0.029 (next runs -0.727 -0.832 -0.854 -0.855, 0 of 20 found it) | unseen pages -0.102, word order +0.665 | signs right  99%, true key -0.033
+Latin 8-sign     50% nulls         324 signs | best -0.555 (next runs -0.877 -0.884 -0.885 -0.885, 0 of 20 found it) | unseen pages -0.857, word order +0.071 | signs right  45%, true key -0.232
+Latin homophonic  0% nulls          70 signs | best +1.446 (next runs +1.446 +1.379 +1.321 -0.580, 4 of 6 found it) | unseen pages +1.417, word order +1.870 | signs right 100%, true key +1.452
+Latin homophonic 10% nulls          71 signs | best +1.195 (next runs +1.185 +1.185 +1.161 +1.132, 5 of 6 found it) | unseen pages +1.165, word order +1.622 | signs right 100%, true key +1.195
+Latin homophonic 20% nulls          70 signs | best +0.927 (next runs +0.898 +0.879 +0.876 +0.840, 5 of 6 found it) | unseen pages +0.918, word order +1.380 | signs right 100%, true key +0.927
+Latin homophonic 30% nulls          70 signs | best +0.673 (next runs +0.619 +0.618 +0.603 -0.670, 4 of 6 found it) | unseen pages +0.647, word order +1.093 | signs right 100%, true key +0.673
+Latin homophonic 40% nulls          70 signs | best +0.440 (next runs +0.368 +0.341 +0.338 -0.665, 4 of 6 found it) | unseen pages +0.430, word order +0.895 | signs right 100%, true key +0.440
+Latin homophonic 50% nulls          70 signs | best +0.177 (next runs +0.062 +0.056 +0.039 -0.697, 4 of 6 found it) | unseen pages +0.196, word order +0.659 | signs right 100%, true key +0.177
+Latin plain       0% nulls          44 signs | best +1.447 (next runs +1.436 +1.436 +1.436 +1.436, 6 of 6 found it) | unseen pages +1.422, word order +1.858 | signs right  99%, true key +1.429
+Latin plain      10% nulls          45 signs | best +1.200 (next runs +1.184 +1.184 +1.184 +1.183, 6 of 6 found it) | unseen pages +1.160, word order +1.599 | signs right  99%, true key +1.184
+Latin plain      20% nulls          44 signs | best +0.925 (next runs +0.889 +0.889 +0.889 +0.889, 6 of 6 found it) | unseen pages +0.935, word order +1.375 | signs right  99%, true key +0.911
+Latin plain      30% nulls          44 signs | best +0.676 (next runs +0.626 +0.626 +0.626 +0.626, 6 of 6 found it) | unseen pages +0.667, word order +1.094 | signs right  99%, true key +0.660
+Latin plain      40% nulls          44 signs | best +0.449 (next runs +0.367 +0.367 +0.367 +0.367, 6 of 6 found it) | unseen pages +0.454, word order +0.892 | signs right  99%, true key +0.437
+Latin plain      50% nulls          44 signs | best +0.189 (next runs +0.088 +0.088 +0.088 +0.088, 6 of 6 found it) | unseen pages +0.218, word order +0.656 | signs right  99%, true key +0.178
+VOYNICH A, as German               337 signs | best -0.186 (next runs -0.442 -0.459 -0.483 -0.483) | unseen pages -0.614, word order -0.021
+VOYNICH A, as Italian              337 signs | best -0.195 (next runs -0.427 -0.434 -0.460 -0.462) | unseen pages -0.531, word order -0.004
+VOYNICH A, as Latin                337 signs | best -0.177 (next runs -0.422 -0.423 -0.428 -0.435) | unseen pages -0.526, word order -0.026
+VOYNICH B, as German               277 signs | best -0.381 (next runs -0.645 -0.649 -0.654 -0.665) | unseen pages -0.628, word order +0.052
+VOYNICH B, as Italian              277 signs | best -0.343 (next runs -0.586 -0.591 -0.593 -0.602) | unseen pages -0.638, word order +0.021
+VOYNICH B, as Latin                277 signs | best -0.338 (next runs -0.611 -0.612 -0.621 -0.629) | unseen pages -0.642, word order +0.011
+nonsense, as German                323 signs | best -0.599 (next runs -0.891 -0.895 -0.896 -0.898) | unseen pages -0.865, word order -0.007
+nonsense, as Italian               323 signs | best -0.531 (next runs -0.777 -0.778 -0.778 -0.779) | unseen pages -0.746, word order +0.005
+nonsense, as Latin                 323 signs | best -0.481 (next runs -0.760 -0.781 -0.784 -0.797) | unseen pages -0.747, word order +0.016
+
+== the first, weaker settings (16 searches of 20,000 steps, t0 = 200, looking back 5 words): 8-sign Latin, nonsense, Voynich
+Latin 8-sign      0% nulls         318 signs | best -0.434 (runs -0.434 -0.632 -0.664 -0.673 -0.687 -0.701 -0.701 -0.701 -0.711 -0.727 -0.748 -0.776 -0.811 -0.821 -0.839 -0.839) | unseen pages -0.767, word order +0.151 | signs right  29%, true key +0.799
+Latin 8-sign     10% nulls         320 signs | best -0.534 (runs -0.534 -0.696 -0.700 -0.702 -0.712 -0.713 -0.714 -0.714 -0.714 -0.723 -0.745 -0.782 -0.820 -0.835 -0.839 -0.841) | unseen pages -0.901, word order +0.072 | signs right  27%, true key +0.572
+Latin 8-sign     20% nulls         326 signs | best -0.552 (runs -0.552 -0.719 -0.726 -0.726 -0.731 -0.753 -0.762 -0.764 -0.784 -0.801 -0.836 -0.841 -0.844 -0.873 -0.876 -0.885) | unseen pages -0.904, word order +0.056 | signs right  16%, true key +0.362
+Latin 8-sign     30% nulls         326 signs | best +0.159 (runs +0.159 -0.747 -0.777 -0.781 -0.791 -0.798 -0.819 -0.822 -0.823 -0.834 -0.836 -0.861 -0.870 -0.875 -0.880 -0.884) | unseen pages +0.069, word order +0.838 | signs right 100%, true key +0.153
+Latin 8-sign     50% nulls         324 signs | best -0.629 (runs -0.629 -0.789 -0.802 -0.805 -0.811 -0.818 -0.823 -0.823 -0.835 -0.842 -0.851 -0.854 -0.857 -0.868 -0.869 -0.904) | unseen pages -0.983, word order +0.033 | signs right  13%, true key -0.232
+VOYNICH A, as German               337 signs | best -0.204 (runs -0.204 -0.393 -0.408 -0.418 -0.423 -0.427 -0.429 -0.454 -0.465 -0.466 -0.467 -0.470 -0.471 -0.471 -0.472 -0.520) | unseen pages -0.640, word order -0.024
+VOYNICH A, as Italian              337 signs | best -0.204 (runs -0.204 -0.371 -0.373 -0.375 -0.380 -0.384 -0.385 -0.390 -0.393 -0.403 -0.405 -0.411 -0.415 -0.424 -0.458 -0.483) | unseen pages -0.593, word order -0.012
+VOYNICH A, as Latin                337 signs | best -0.215 (runs -0.215 -0.350 -0.358 -0.364 -0.382 -0.385 -0.395 -0.397 -0.398 -0.401 -0.404 -0.410 -0.414 -0.428 -0.429 -0.448) | unseen pages -0.569, word order -0.015
+VOYNICH B, as German               277 signs | best -0.346 (runs -0.346 -0.540 -0.543 -0.553 -0.573 -0.589 -0.608 -0.614 -0.615 -0.624 -0.629 -0.635 -0.636 -0.643 -0.643 -0.670) | unseen pages -0.610, word order +0.014
+VOYNICH B, as Italian              277 signs | best -0.345 (runs -0.345 -0.503 -0.518 -0.532 -0.541 -0.547 -0.556 -0.557 -0.559 -0.562 -0.563 -0.567 -0.572 -0.589 -0.599 -0.609) | unseen pages -0.622, word order -0.019
+VOYNICH B, as Latin                277 signs | best -0.375 (runs -0.375 -0.513 -0.515 -0.518 -0.541 -0.542 -0.547 -0.572 -0.573 -0.577 -0.578 -0.584 -0.605 -0.609 -0.618 -0.634) | unseen pages -0.668, word order +0.006
+nonsense, as German                323 signs | best -0.601 (runs -0.601 -0.733 -0.778 -0.778 -0.781 -0.784 -0.788 -0.792 -0.792 -0.804 -0.805 -0.805 -0.813 -0.825 -0.826 -0.831) | unseen pages -0.932, word order -0.034
+nonsense, as Italian               323 signs | best -0.561 (runs -0.561 -0.683 -0.688 -0.692 -0.693 -0.693 -0.694 -0.699 -0.705 -0.705 -0.711 -0.717 -0.729 -0.738 -0.744 -0.745) | unseen pages -0.790, word order +0.007
+nonsense, as Latin                 323 signs | best -0.523 (runs -0.523 -0.685 -0.689 -0.693 -0.699 -0.706 -0.717 -0.723 -0.726 -0.750 -0.751 -0.762 -0.766 -0.801 -0.803 -0.816) | unseen pages -0.824, word order -0.005
