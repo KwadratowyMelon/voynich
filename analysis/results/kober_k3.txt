@@ -1,0 +1,360 @@
+endings and starts of 3 letters, 300 draws per null; information in millibits, then observed minus null, then z
+
+Voynich B: 2328 lines, 22591 words
+  vs order d=1 | end-end  42.89 +21.96 z +14.4 | end-start 135.53 +117.02 z +84.0 | same end %   6.85  +0.24 z  +1.6 | copy %   4.82  +0.01 z  +0.1 | misfit end-end +14.20 z +15.8 | misfit end-start +85.74 z +110.9
+  vs order d=2 | end-end  26.41  +3.71 z  +2.3 | end-start  21.94  +1.85 z  +1.1 | same end %   6.96  +0.46 z  +2.6 | copy %   5.28  +0.48 z  +3.2 | misfit end-end  +6.02 z  +5.6 | misfit end-start +11.18 z +11.8
+  vs order d=3 | end-end  25.98  +0.88 z  +0.4 | end-start  19.38  -3.12 z  -1.6 | same end %   6.63  +0.26 z  +1.4 | copy %   4.66  -0.12 z  -0.7 | misfit end-end  +8.33 z  +6.4 | misfit end-start  +7.00 z  +5.3
+  vs order d=4 | end-end  23.76  -4.94 z  -2.1 | end-start  24.45  -1.42 z  -0.6 | same end %   5.86  -0.38 z  -1.9 | copy %   5.00  +0.20 z  +0.9 | misfit end-end  +8.74 z  +5.8 | misfit end-start +12.06 z  +6.8
+  vs chain d=1 | end-end  42.89  -5.83 z  -2.5 | end-start 135.53  -4.99 z  -1.3 | same end %   6.85  -0.07 z  -0.5 | copy %   4.82  +0.07 z  +0.5 | misfit end-end  -5.46 z  -6.4 | misfit end-start  -5.61 z  -6.8
+  vs chain d=2 | end-end  26.41  +4.92 z  +3.0 | end-start  21.94  +3.92 z  +2.6 | same end %   6.96  +0.42 z  +2.5 | copy %   5.28  +0.31 z  +1.9 | misfit end-end  +1.73 z  +1.6 | misfit end-start  +2.08 z  +2.0
+  vs chain d=3 | end-end  25.98  +2.89 z  +1.6 | end-start  19.38  -0.07 z  -0.0 | same end %   6.63  +0.35 z  +1.7 | copy %   4.66  -0.08 z  -0.5 | misfit end-end  +3.13 z  +2.5 | misfit end-start  +0.77 z  +0.6
+  vs chain d=4 | end-end  23.76  -3.28 z  -1.4 | end-start  24.45  +1.49 z  +0.7 | same end %   5.86  -0.21 z  -1.0 | copy %   5.00  +0.26 z  +1.3 | misfit end-end  +0.79 z  +0.5 | misfit end-start  +1.05 z  +0.6
+  strongest at d=2 (seen/chain null): -hey..-eol 19/11 (z 2.8), -kal..-edy 51/37 (z 2.6), -ain..-ol 25/16 (z 2.3), -ol..-dar 8/4 (z 2.2), -eey..-ol 24/16 (z 2.2), -ody..-khy 5/2 (z 2.2)
+NULL DRAW from Voynich B: 2328 lines, 22591 words
+  vs order d=1 | end-end  50.35 +29.23 z +18.9 | end-start 149.24 +130.83 z +90.8 | same end %   6.97  +0.36 z  +2.4 | copy %   4.79  -0.01 z  -0.1 | misfit end-end +21.32 z +25.6 | misfit end-start +98.31 z +112.2
+  vs order d=2 | end-end  23.39  +0.77 z  +0.5 | end-start  20.95  +0.83 z  +0.5 | same end %   6.57  +0.05 z  +0.3 | copy %   5.04  +0.25 z  +1.8 | misfit end-end  +4.00 z  +4.2 | misfit end-start  +9.53 z  +9.3
+  vs order d=3 | end-end  20.17  -5.02 z  -2.3 | end-start  19.55  -2.92 z  -1.5 | same end %   6.16  -0.22 z  -1.1 | copy %   4.71  -0.08 z  -0.4 | misfit end-end  +0.43 z  +0.3 | misfit end-start  +5.88 z  +4.9
+  vs order d=4 | end-end  26.14  -2.61 z  -1.1 | end-start  21.77  -4.36 z  -1.8 | same end %   5.91  -0.33 z  -1.6 | copy %   4.69  -0.09 z  -0.4 | misfit end-end  +3.10 z  +1.9 | misfit end-start  +6.09 z  +3.6
+  vs chain d=1 | end-end  50.35  -6.98 z  -2.9 | end-start 149.24  -6.30 z  -1.5 | same end %   6.97  -0.13 z  -0.9 | copy %   4.79  +0.05 z  +0.4 | misfit end-end  -6.10 z  -7.2 | misfit end-start  -5.96 z  -7.0
+  vs chain d=2 | end-end  23.39  +1.06 z  +0.6 | end-start  20.95  +2.62 z  +1.7 | same end %   6.57  +0.08 z  +0.5 | copy %   5.04  +0.02 z  +0.1 | misfit end-end  -0.17 z  -0.2 | misfit end-start  +0.34 z  +0.3
+  vs chain d=3 | end-end  20.17  -3.52 z  -1.8 | end-start  19.55  +0.03 z  +0.0 | same end %   6.16  -0.04 z  -0.2 | copy %   4.71  -0.00 z  -0.0 | misfit end-end  -2.63 z  -2.0 | misfit end-start  +0.30 z  +0.2
+  vs chain d=4 | end-end  26.14  -1.04 z  -0.5 | end-start  21.77  -1.43 z  -0.7 | same end %   5.91  -0.07 z  -0.3 | copy %   4.69  -0.05 z  -0.2 | misfit end-end  -0.60 z  -0.4 | misfit end-start  -0.56 z  -0.3
+  strongest at d=2 (seen/chain null): -eol..-ol 11/5 (z 2.7), -ody..-kal 12/7 (z 2.2), -edy..-khy 55/43 (z 2.2), -khy..-chy 9/5 (z 2.1), -ain..-eey 65/53 (z 2.0), -khy..-dar 6/3 (z 2.0)
+PLANTED agreement, 2% of distance-2 pairs, in that draw: 2328 lines, 22591 words
+  vs order d=1 | end-end  48.27 +27.40 z +18.6 | end-start 143.17 +124.76 z +83.3 | same end %   6.87  +0.27 z  +1.8 | copy %   4.77  -0.04 z  -0.3 | misfit end-end +20.49 z +29.8 | misfit end-start +92.93 z +102.9
+  vs order d=2 | end-end  24.46  +1.84 z  +1.0 | end-start  20.60  +0.77 z  +0.5 | same end %   6.97  +0.45 z  +2.6 | copy %   4.97  +0.18 z  +1.0 | misfit end-end  +4.54 z  +4.7 | misfit end-start  +9.81 z +10.9
+  vs order d=3 | end-end  21.09  -4.08 z  -2.0 | end-start  20.29  -2.24 z  -1.1 | same end %   6.07  -0.34 z  -1.7 | copy %   4.72  -0.07 z  -0.4 | misfit end-end  +1.62 z  +1.1 | misfit end-start  +6.18 z  +4.4
+  vs order d=4 | end-end  25.47  -3.10 z  -1.3 | end-start  23.76  -2.34 z  -1.0 | same end %   5.84  -0.38 z  -1.8 | copy %   4.72  -0.07 z  -0.3 | misfit end-end  +3.77 z  +2.3 | misfit end-start  +7.84 z  +4.5
+  vs chain d=1 | end-end  48.27  -7.06 z  -2.8 | end-start 143.17  -6.82 z  -1.6 | same end %   6.87  -0.11 z  -0.8 | copy %   4.77  +0.06 z  +0.4 | misfit end-end  -6.14 z  -8.3 | misfit end-start  -5.99 z  -7.8
+  vs chain d=2 | end-end  24.46  +2.30 z  +1.4 | end-start  20.60  +2.28 z  +1.4 | same end %   6.97  +0.42 z  +2.4 | copy %   4.97  -0.01 z  -0.1 | misfit end-end  -0.23 z  -0.2 | misfit end-start  +0.23 z  +0.2
+  vs chain d=3 | end-end  21.09  -2.65 z  -1.4 | end-start  20.29  +0.52 z  +0.3 | same end %   6.07  -0.14 z  -0.7 | copy %   4.72  -0.02 z  -0.1 | misfit end-end  -2.12 z  -1.9 | misfit end-start  +0.07 z  +0.1
+  vs chain d=4 | end-end  25.47  -2.05 z  -0.9 | end-start  23.76  +0.52 z  +0.2 | same end %   5.84  -0.19 z  -1.0 | copy %   4.72  -0.01 z  -0.1 | misfit end-end  -1.32 z  -0.9 | misfit end-start  +0.48 z  +0.3
+  strongest at d=2 (seen/chain null): -eol..-ol 11/6 (z 2.4), -khy..-chy 9/5 (z 2.2), -edy..-khy 54/42 (z 2.2), -iin..-iin 169/148 (z 2.1), -khy..-dar 6/3 (z 1.9), -ody..-kal 11/7 (z 1.8)
+PLANTED agreement, 5% of distance-2 pairs, in that draw: 2328 lines, 22591 words
+  vs order d=1 | end-end  47.75 +26.66 z +18.1 | end-start 130.08 +111.73 z +77.4 | same end %   6.65  +0.04 z  +0.3 | copy %   4.88  +0.07 z  +0.5 | misfit end-end +19.63 z +23.7 | misfit end-start +81.66 z +98.4
+  vs order d=2 | end-end  27.54  +4.93 z  +2.7 | end-start  20.32  +0.26 z  +0.2 | same end %   7.53  +1.01 z  +5.7 | copy %   4.94  +0.13 z  +0.9 | misfit end-end  +6.82 z  +6.6 | misfit end-start  +9.91 z +10.5
+  vs order d=3 | end-end  20.24  -4.90 z  -2.6 | end-start  20.18  -2.22 z  -1.2 | same end %   5.89  -0.51 z  -2.6 | copy %   4.73  -0.06 z  -0.3 | misfit end-end  +2.08 z  +1.7 | misfit end-start  +6.72 z  +5.0
+  vs order d=4 | end-end  25.58  -3.11 z  -1.3 | end-start  22.40  -3.64 z  -1.5 | same end %   5.75  -0.47 z  -2.2 | copy %   4.67  -0.11 z  -0.6 | misfit end-end  +3.97 z  +2.3 | misfit end-start  +7.47 z  +4.6
+  vs chain d=1 | end-end  47.75  -5.68 z  -2.3 | end-start 130.08  -6.65 z  -1.6 | same end %   6.65  -0.16 z  -1.1 | copy %   4.88  +0.04 z  +0.3 | misfit end-end  -6.01 z  -7.9 | misfit end-start  -6.01 z  -7.9
+  vs chain d=2 | end-end  27.54  +5.34 z  +3.1 | end-start  20.32  +2.18 z  +1.3 | same end %   7.53  +0.95 z  +6.0 | copy %   4.94  -0.05 z  -0.3 | misfit end-end  +1.43 z  +1.4 | misfit end-start  +0.15 z  +0.1
+  vs chain d=3 | end-end  20.24  -3.49 z  -1.8 | end-start  20.18  +0.11 z  +0.1 | same end %   5.89  -0.37 z  -2.0 | copy %   4.73  +0.05 z  +0.3 | misfit end-end  -1.80 z  -1.3 | misfit end-start  +0.68 z  +0.5
+  vs chain d=4 | end-end  25.58  -1.82 z  -0.8 | end-start  22.40  -0.91 z  -0.4 | same end %   5.75  -0.36 z  -1.6 | copy %   4.67  -0.04 z  -0.2 | misfit end-end  -1.50 z  -1.1 | misfit end-start  -0.43 z  -0.3
+  strongest at d=2 (seen/chain null): -iin..-iin 186/148 (z 4.0), -edy..-edy 521/471 (z 3.5), -eol..-eol 7/3 (z 3.1), -eol..-dar 11/5 (z 2.7), -kal..-dar 9/5 (z 2.3), -hdy..-ody 15/9 (z 2.3)
+PLANTED agreement, 10% of distance-2 pairs, in that draw: 2328 lines, 22591 words
+  vs order d=1 | end-end  45.70 +24.74 z +16.6 | end-start 110.44 +91.91 z +62.6 | same end %   6.39  -0.21 z  -1.5 | copy %   4.88  +0.06 z  +0.5 | misfit end-end +19.12 z +22.9 | misfit end-start +66.03 z +81.4
+  vs order d=2 | end-end  35.38 +12.64 z  +7.3 | end-start  22.26  +1.94 z  +1.1 | same end %   8.51  +1.99 z +12.0 | copy %   4.84  +0.04 z  +0.2 | misfit end-end +12.17 z +10.9 | misfit end-start  +9.88 z  +9.5
+  vs order d=3 | end-end  21.28  -3.88 z  -1.9 | end-start  18.82  -3.61 z  -1.9 | same end %   5.67  -0.73 z  -4.2 | copy %   4.64  -0.15 z  -0.8 | misfit end-end  +3.59 z  +3.3 | misfit end-start  +6.02 z  +4.6
+  vs order d=4 | end-end  26.54  -2.21 z  -0.9 | end-start  24.11  -1.94 z  -0.8 | same end %   5.56  -0.68 z  -3.1 | copy %   4.76  -0.04 z  -0.2 | misfit end-end  +6.10 z  +3.5 | misfit end-start  +8.10 z  +4.9
+  vs chain d=1 | end-end  45.70  -7.51 z  -3.0 | end-start 110.44  -8.99 z  -2.5 | same end %   6.39  -0.28 z  -2.1 | copy %   4.88  +0.07 z  +0.5 | misfit end-end  -6.09 z  -8.5 | misfit end-start  -5.87 z  -7.3
+  vs chain d=2 | end-end  35.38 +13.30 z  +7.5 | end-start  22.26  +4.42 z  +2.8 | same end %   8.51  +1.88 z +10.9 | copy %   4.84  -0.14 z  -1.0 | misfit end-end  +6.51 z  +6.1 | misfit end-start  +1.78 z  +1.9
+  vs chain d=3 | end-end  21.28  -2.46 z  -1.3 | end-start  18.82  -1.27 z  -0.8 | same end %   5.67  -0.65 z  -3.5 | copy %   4.64  -0.05 z  -0.3 | misfit end-end  -0.77 z  -0.5 | misfit end-start  -0.08 z  -0.1
+  vs chain d=4 | end-end  26.54  -0.82 z  -0.3 | end-start  24.11  +0.75 z  +0.3 | same end %   5.56  -0.59 z  -3.0 | copy %   4.76  +0.04 z  +0.2 | misfit end-end  +0.48 z  +0.3 | misfit end-start  +1.89 z  +1.1
+  strongest at d=2 (seen/chain null): -edy..-edy 592/477 (z 7.5), -iin..-iin 203/152 (z 5.4), -ain..-ain 84/62 (z 3.6), -hey..-hey 40/26 (z 3.5), -ody..-kal 12/6 (z 2.6), -khy..-dar 7/3 (z 2.5)
+PLANTED agreement, 20% of distance-2 pairs, in that draw: 2328 lines, 22591 words
+  vs order d=1 | end-end  41.04 +19.96 z +12.7 | end-start  92.18 +73.64 z +55.1 | same end %   5.91  -0.68 z  -4.6 | copy %   4.87  +0.06 z  +0.4 | misfit end-end +16.14 z +18.3 | misfit end-start +49.85 z +68.6
+  vs order d=2 | end-end  52.31 +29.84 z +16.7 | end-start  23.32  +3.42 z  +1.9 | same end %   9.79  +3.27 z +19.9 | copy %   4.79  -0.00 z  -0.0 | misfit end-end +28.60 z +28.8 | misfit end-start +11.02 z +10.4
+  vs order d=3 | end-end  24.88  -0.27 z  -0.1 | end-start  18.70  -3.76 z  -1.8 | same end %   5.13  -1.28 z  -6.4 | copy %   4.79  +0.00 z  +0.0 | misfit end-end +10.27 z  +7.9 | misfit end-start  +6.70 z  +4.8
+  vs order d=4 | end-end  26.24  -2.48 z  -1.0 | end-start  21.68  -4.28 z  -1.8 | same end %   5.24  -0.98 z  -4.4 | copy %   4.71  -0.08 z  -0.4 | misfit end-end +12.96 z  +8.3 | misfit end-start  +8.63 z  +5.0
+  vs chain d=1 | end-end  41.04  -6.69 z  -2.7 | end-start  92.18  -9.62 z  -2.8 | same end %   5.91  -0.35 z  -2.4 | copy %   4.87  +0.04 z  +0.3 | misfit end-end  -5.80 z  -7.2 | misfit end-start  -6.42 z  -8.2
+  vs chain d=2 | end-end  52.31 +29.94 z +17.5 | end-start  23.32  +5.82 z  +3.7 | same end %   9.79  +3.05 z +18.6 | copy %   4.79  -0.16 z  -1.0 | misfit end-end +19.89 z +20.8 | misfit end-start  +3.44 z  +3.3
+  vs chain d=3 | end-end  24.88  +0.51 z  +0.2 | end-start  18.70  -1.31 z  -0.8 | same end %   5.13  -1.28 z  -7.0 | copy %   4.79  +0.11 z  +0.6 | misfit end-end  +4.10 z  +3.0 | misfit end-start  +1.11 z  +0.9
+  vs chain d=4 | end-end  26.24  -1.76 z  -0.7 | end-start  21.68  -1.89 z  -0.9 | same end %   5.24  -1.03 z  -4.5 | copy %   4.71  +0.00 z  +0.0 | misfit end-end  +2.71 z  +1.6 | misfit end-start  +1.93 z  +1.1
+  strongest at d=2 (seen/chain null): -edy..-edy 656/488 (z 11.3), -iin..-iin 234/149 (z 8.3), -eey..-eey 101/60 (z 6.8), -ain..-ain 98/65 (z 5.5), -hey..-hey 47/27 (z 4.9), -hdy..-hdy 36/22 (z 4.0)
+
+Voynich A: 1270 lines, 10264 words
+  vs order d=1 | end-end  46.32  +3.22 z  +1.0 | end-start  75.22 +37.15 z +11.8 | same end %   3.18  +0.18 z  +1.1 | copy %   5.53  +0.41 z  +2.0 | misfit end-end  +5.14 z  +2.7 | misfit end-start +30.47 z +15.6
+  vs order d=2 | end-end  43.01  -6.00 z  -1.5 | end-start  43.57  -0.96 z  -0.3 | same end %   3.04  +0.06 z  +0.3 | copy %   5.40  +0.26 z  +1.1 | misfit end-end  +0.12 z  +0.0 | misfit end-start  +8.18 z  +3.3
+  vs order d=3 | end-end  58.34  -0.90 z  -0.2 | end-start  59.01  +4.12 z  +0.9 | same end %   3.17  +0.25 z  +1.1 | copy %   4.80  -0.31 z  -1.0 | misfit end-end  +6.80 z  +1.9 | misfit end-start +14.58 z  +4.1
+  vs order d=4 | end-end  74.83  -0.09 z  -0.0 | end-start  65.10  -5.39 z  -0.9 | same end %   2.83  -0.10 z  -0.4 | copy %   5.06  -0.08 z  -0.2 | misfit end-end  +7.69 z  +1.5 | misfit end-start +19.78 z  +4.3
+  vs chain d=1 | end-end  46.32 -15.23 z  -3.7 | end-start  75.22  -9.58 z  -2.2 | same end %   3.18  +0.14 z  +0.9 | copy %   5.53  -0.12 z  -0.5 | misfit end-end -11.95 z  -6.5 | misfit end-start -10.77 z  -5.9
+  vs chain d=2 | end-end  43.01  -5.60 z  -1.4 | end-start  43.57  -0.06 z  -0.0 | same end %   3.04  +0.06 z  +0.3 | copy %   5.40  +0.46 z  +1.9 | misfit end-end  -5.45 z  -2.1 | misfit end-start  +1.26 z  +0.5
+  vs chain d=3 | end-end  58.34  +0.13 z  +0.0 | end-start  59.01  +4.90 z  +1.1 | same end %   3.17  +0.21 z  +0.9 | copy %   4.80  -0.09 z  -0.3 | misfit end-end  -1.25 z  -0.4 | misfit end-start  +1.84 z  +0.5
+  vs chain d=4 | end-end  74.83  -0.05 z  -0.0 | end-start  65.10  -4.91 z  -0.9 | same end %   2.83  -0.03 z  -0.1 | copy %   5.06  +0.18 z  +0.5 | misfit end-end  -3.63 z  -0.7 | misfit end-start  +0.65 z  +0.1
+  strongest at d=2 (seen/chain null): -iin..-dar 11/6 (z 2.2), -eey..-ody 18/11 (z 2.1), -ain..-dal 2/1 (z 2.1), -dal..-dar 2/1 (z 2.0), -ain..-ain 5/3 (z 1.9), -dal..-chy 5/2 (z 1.9)
+
+part of B: even pages: 1146 lines, 11141 words
+  vs order d=1 | end-end  60.86 +27.88 z +10.3 | end-start 144.63 +115.93 z +47.8 | same end %   7.15  +0.22 z  +1.0 | copy %   4.88  +0.02 z  +0.1 | misfit end-end +15.56 z  +8.3 | misfit end-start +87.52 z +44.6
+  vs order d=2 | end-end  34.46  -2.19 z  -0.8 | end-start  36.55  +4.16 z  +1.4 | same end %   7.15  +0.31 z  +1.2 | copy %   5.31  +0.48 z  +2.1 | misfit end-end  +4.20 z  +2.0 | misfit end-start +10.59 z  +4.9
+  vs order d=3 | end-end  44.63  +2.76 z  +0.8 | end-start  34.42  -3.39 z  -0.9 | same end %   7.40  +0.69 z  +2.6 | copy %   4.64  -0.18 z  -0.7 | misfit end-end +11.98 z  +4.3 | misfit end-start  +7.77 z  +2.9
+  vs order d=4 | end-end  51.54  +2.06 z  +0.5 | end-start  52.96  +7.77 z  +2.0 | same end %   5.77  -0.79 z  -2.6 | copy %   5.11  +0.20 z  +0.7 | misfit end-end +12.73 z  +4.0 | misfit end-start +21.84 z  +6.9
+  vs chain d=1 | end-end  60.86 -12.77 z  -3.2 | end-start 144.63 -10.69 z  -1.9 | same end %   7.15  -0.11 z  -0.6 | copy %   4.88  -0.01 z  -0.1 | misfit end-end -10.91 z  -8.2 | misfit end-start -11.56 z  -7.9
+  vs chain d=2 | end-end  34.46  -0.45 z  -0.2 | end-start  36.55  +4.98 z  +1.8 | same end %   7.15  +0.24 z  +1.0 | copy %   5.31  +0.33 z  +1.5 | misfit end-end  -0.87 z  -0.4 | misfit end-start  +0.80 z  +0.4
+  vs chain d=3 | end-end  44.63  +5.63 z  +1.7 | end-start  34.42  -0.92 z  -0.3 | same end %   7.40  +0.79 z  +2.7 | copy %   4.64  -0.11 z  -0.4 | misfit end-end  +4.92 z  +1.8 | misfit end-start  -0.09 z  -0.0
+  vs chain d=4 | end-end  51.54  +4.99 z  +1.1 | end-start  52.96 +10.79 z  +2.8 | same end %   5.77  -0.60 z  -1.9 | copy %   5.11  +0.33 z  +1.1 | misfit end-end  +2.49 z  +0.7 | misfit end-start  +6.80 z  +2.1
+  strongest at d=2 (seen/chain null): -khy..-hdy 7/2 (z 3.6), -ain..-ol 18/9 (z 3.2), -kal..-dar 6/2 (z 2.9), -dar..-dal 2/0 (z 2.3), -kar..-kal 5/2 (z 2.2), -kal..-edy 29/21 (z 2.1)
+
+part of B: odd pages: 1182 lines, 11450 words
+  vs order d=1 | end-end  47.89 +17.89 z  +7.2 | end-start 145.73 +116.77 z +47.7 | same end %   6.52  +0.24 z  +1.2 | copy %   4.76  -0.05 z  -0.2 | misfit end-end +12.88 z  +7.2 | misfit end-start +84.02 z +49.8
+  vs order d=2 | end-end  39.23  +5.62 z  +2.0 | end-start  34.86  +2.16 z  +0.7 | same end %   6.70  +0.51 z  +2.3 | copy %   5.25  +0.50 z  +2.3 | misfit end-end  +6.50 z  +3.3 | misfit end-start +14.50 z  +6.5
+  vs order d=3 | end-end  40.79  +2.30 z  +0.7 | end-start  34.59  -2.70 z  -0.8 | same end %   5.89  -0.20 z  -0.8 | copy %   4.68  -0.06 z  -0.2 | misfit end-end  +9.16 z  +3.8 | misfit end-start  +6.54 z  +2.7
+  vs order d=4 | end-end  41.71  -4.75 z  -1.1 | end-start  44.31  -0.57 z  -0.1 | same end %   6.02  +0.09 z  +0.3 | copy %   4.89  +0.19 z  +0.7 | misfit end-end  +7.67 z  +2.4 | misfit end-start +10.10 z  +3.2
+  vs chain d=1 | end-end  47.89 -12.17 z  -3.2 | end-start 145.73 -10.92 z  -1.9 | same end %   6.52  -0.06 z  -0.3 | copy %   4.76  +0.12 z  +0.7 | misfit end-end -11.65 z  -6.9 | misfit end-start -11.29 z  -7.1
+  vs chain d=2 | end-end  39.23  +5.61 z  +2.0 | end-start  34.86  +4.64 z  +1.6 | same end %   6.70  +0.48 z  +2.3 | copy %   5.25  +0.26 z  +1.1 | misfit end-end  +1.47 z  +0.7 | misfit end-start  +3.47 z  +1.7
+  vs chain d=3 | end-end  40.79  +2.91 z  +0.9 | end-start  34.59  +0.13 z  +0.0 | same end %   5.89  -0.06 z  -0.2 | copy %   4.68  -0.03 z  -0.1 | misfit end-end  +3.81 z  +1.5 | misfit end-start  -0.37 z  -0.1
+  vs chain d=4 | end-end  41.71  -4.10 z  -1.0 | end-start  44.31  +2.16 z  +0.5 | same end %   6.02  +0.24 z  +0.8 | copy %   4.89  +0.22 z  +0.8 | misfit end-end  -0.03 z  -0.0 | misfit end-start  +2.12 z  +0.7
+  strongest at d=2 (seen/chain null): -air..-ol 3/1 (z 3.4), -ol..-dar 5/2 (z 2.8), -ol..-iin 21/13 (z 2.5), -eey..-khy 14/8 (z 2.3), -hey..-eol 10/6 (z 2.2), -kal..-hdy 5/2 (z 2.1)
+
+part of B: stars section: 1040 lines, 10681 words
+  vs order d=1 | end-end  58.16 +29.50 z +11.9 | end-start 146.09 +118.24 z +45.9 | same end %   6.04  +0.14 z  +0.6 | copy %   4.73  +0.47 z  +2.5 | misfit end-end +22.69 z +14.0 | misfit end-start +91.07 z +47.3
+  vs order d=2 | end-end  32.52  +0.33 z  +0.1 | end-start  30.56  -0.49 z  -0.2 | same end %   6.60  +0.72 z  +3.0 | copy %   4.57  +0.29 z  +1.4 | misfit end-end  +4.18 z  +1.7 | misfit end-start  +6.24 z  +3.1
+  vs order d=3 | end-end  39.12  +2.10 z  +0.6 | end-start  40.74  +4.88 z  +1.4 | same end %   5.91  +0.05 z  +0.2 | copy %   4.05  -0.27 z  -1.2 | misfit end-end  +9.43 z  +3.6 | misfit end-start +12.38 z  +4.6
+  vs order d=4 | end-end  37.42  -6.54 z  -1.7 | end-start  45.95  +3.23 z  +0.9 | same end %   5.58  -0.20 z  -0.6 | copy %   4.46  +0.15 z  +0.5 | misfit end-end +10.06 z  +3.1 | misfit end-start +19.00 z  +6.2
+  vs chain d=1 | end-end  58.16 -11.94 z  -3.2 | end-start 146.09  -8.05 z  -1.4 | same end %   6.04  -0.09 z  -0.5 | copy %   4.73  -0.01 z  -0.0 | misfit end-end -12.64 z  -8.2 | misfit end-start -10.92 z  -6.7
+  vs chain d=2 | end-end  32.52  +1.27 z  +0.5 | end-start  30.56  +0.77 z  +0.3 | same end %   6.60  +0.59 z  +2.4 | copy %   4.57  +0.18 z  +0.8 | misfit end-end  -0.41 z  -0.2 | misfit end-start  -0.90 z  -0.4
+  vs chain d=3 | end-end  39.12  +3.57 z  +1.1 | end-start  40.74  +7.25 z  +2.5 | same end %   5.91  +0.06 z  +0.2 | copy %   4.05  -0.05 z  -0.2 | misfit end-end  +3.12 z  +1.3 | misfit end-start  +6.45 z  +2.8
+  vs chain d=4 | end-end  37.42  -4.79 z  -1.3 | end-start  45.95  +5.99 z  +1.6 | same end %   5.58  -0.14 z  -0.5 | copy %   4.46  +0.35 z  +1.3 | misfit end-end  -0.16 z  -0.0 | misfit end-start  +6.77 z  +2.4
+  strongest at d=2 (seen/chain null): -iin..-kar 23/13 (z 3.0), -edy..-edy 195/169 (z 2.8), -chy..-chy 3/1 (z 2.4), -eol..-ar 5/2 (z 2.3), -hey..-eol 12/7 (z 2.3), -iin..-air 29/21 (z 2.0)
+
+part of B: biological section: 694 lines, 6098 words
+  vs order d=1 | end-end 100.80 +45.27 z +11.8 | end-start 217.95 +165.31 z +35.5 | same end %   9.90  +0.33 z  +1.0 | copy %   5.20  -0.76 z  -2.4 | misfit end-end +34.90 z +11.9 | misfit end-start +119.52 z +38.7
+  vs order d=2 | end-end  63.06  -1.08 z  -0.2 | end-start  63.87  +2.84 z  +0.6 | same end %   9.39  -0.05 z  -0.1 | copy %   7.04  +1.05 z  +3.1 | misfit end-end  +6.40 z  +1.5 | misfit end-start +22.70 z  +5.8
+  vs order d=3 | end-end  79.75  +2.62 z  +0.4 | end-start  69.35  -4.17 z  -0.7 | same end %  10.22  +0.98 z  +2.3 | copy %   6.54  +0.50 z  +1.3 | misfit end-end  +7.73 z  +1.4 | misfit end-start  +9.68 z  +2.0
+  vs order d=4 | end-end  92.44  -4.57 z  -0.6 | end-start  90.20  -2.94 z  -0.4 | same end %   8.06  -0.92 z  -1.8 | copy %   6.24  +0.14 z  +0.3 | misfit end-end  +1.99 z  +0.3 | misfit end-start +15.44 z  +2.5
+  vs chain d=1 | end-end 100.80 -21.00 z  -3.2 | end-start 217.95 -31.60 z  -3.4 | same end %   9.90  -0.21 z  -0.7 | copy %   5.20  +0.19 z  +0.8 | misfit end-end -17.77 z  -6.4 | misfit end-start -19.78 z  -6.6
+  vs chain d=2 | end-end  63.06  -1.87 z  -0.4 | end-start  63.87  +2.81 z  +0.6 | same end %   9.39  +0.16 z  +0.4 | copy %   7.04  +0.39 z  +1.2 | misfit end-end  -4.30 z  -1.1 | misfit end-start  -0.68 z  -0.2
+  vs chain d=3 | end-end  79.75  +3.17 z  +0.5 | end-start  69.35  -0.83 z  -0.1 | same end %  10.22  +1.36 z  +3.3 | copy %   6.54  +0.36 z  +0.8 | misfit end-end  +3.56 z  +0.7 | misfit end-start  +2.33 z  +0.5
+  vs chain d=4 | end-end  92.44  -3.94 z  -0.5 | end-start  90.20  +0.29 z  +0.0 | same end %   8.06  -0.67 z  -1.4 | copy %   6.24  +0.05 z  +0.1 | misfit end-end  -6.95 z  -1.1 | misfit end-start  +1.23 z  +0.2
+  strongest at d=2 (seen/chain null): -hey..-eol 6/2 (z 3.0), -ol..-dar 5/2 (z 2.7), -kar..-hey 7/3 (z 2.7), -iin..-kal 9/5 (z 2.3), -hey..-ol 18/12 (z 2.0), -khy..-hdy 3/1 (z 2.0)
+
+part of B: the rest: 594 lines, 5812 words
+  vs order d=1 | end-end  72.42 +22.59 z  +5.1 | end-start 141.57 +93.31 z +22.6 | same end %   5.38  +0.36 z  +1.3 | copy %   4.59  -0.00 z  -0.0 | misfit end-end +17.31 z  +5.2 | misfit end-start +72.34 z +21.8
+  vs order d=2 | end-end  66.33  +9.47 z  +1.9 | end-start  57.25  +2.43 z  +0.5 | same end %   5.26  +0.32 z  +1.1 | copy %   4.92  +0.33 z  +1.1 | misfit end-end +10.82 z  +3.0 | misfit end-start  +7.30 z  +1.9
+  vs order d=3 | end-end  64.60  -2.76 z  -0.5 | end-start  60.03  -5.24 z  -1.0 | same end %   4.77  -0.07 z  -0.2 | copy %   4.08  -0.54 z  -1.6 | misfit end-end  +8.42 z  +1.7 | misfit end-start +13.97 z  +2.9
+  vs order d=4 | end-end  73.92  -6.51 z  -1.0 | end-start  81.78  +2.47 z  +0.4 | same end %   4.64  -0.14 z  -0.3 | copy %   4.97  +0.30 z  +0.8 | misfit end-end  +7.44 z  +1.3 | misfit end-start +14.39 z  +2.5
+  vs chain d=1 | end-end  72.42 -20.72 z  -3.4 | end-start 141.57 -18.66 z  -2.7 | same end %   5.38  -0.02 z  -0.1 | copy %   4.59  -0.04 z  -0.2 | misfit end-end -20.75 z  -7.1 | misfit end-start -20.08 z  -6.9
+  vs chain d=2 | end-end  66.33 +10.26 z  +2.1 | end-start  57.25  +2.22 z  +0.4 | same end %   5.26  +0.27 z  +1.0 | copy %   4.92  +0.22 z  +0.7 | misfit end-end  +7.07 z  +1.9 | misfit end-start  -0.21 z  -0.1
+  vs chain d=3 | end-end  64.60  -0.14 z  -0.0 | end-start  60.03  -3.33 z  -0.6 | same end %   4.77  +0.02 z  +0.1 | copy %   4.08  -0.49 z  -1.4 | misfit end-end  +1.41 z  +0.3 | misfit end-start  +1.29 z  +0.3
+  vs chain d=4 | end-end  73.92  -5.26 z  -0.8 | end-start  81.78  +3.34 z  +0.5 | same end %   4.64  +0.04 z  +0.1 | copy %   4.97  +0.44 z  +1.1 | misfit end-end  +1.41 z  +0.3 | misfit end-start  +8.63 z  +1.4
+  strongest at d=2 (seen/chain null): -kar..-chy 4/1 (z 4.0), -ody..-ol 5/2 (z 2.8), -eey..-iin 23/15 (z 2.5), -ody..-ody 16/11 (z 2.3), -or..-iin 19/13 (z 2.0), -hey..-kar 7/4 (z 2.0)
+
+Latin, Caesar, part 1: 2082 lines, 20090 words
+  vs order d=1 | end-end  46.52 +31.15 z +24.6 | end-start  36.34 +22.00 z +18.9 | same end %   0.54  +0.01 z  +0.1 | copy %   0.31  -0.34 z  -6.0 | misfit end-end +26.06 z +24.5 | misfit end-start +17.38 z +17.5
+  vs order d=2 | end-end  26.44  +9.17 z  +6.6 | end-start  20.88  +4.37 z  +2.9 | same end %   0.43  -0.12 z  -1.9 | copy %   0.54  -0.12 z  -1.7 | misfit end-end  +7.97 z  +6.7 | misfit end-start  +3.94 z  +3.1
+  vs order d=3 | end-end  23.94  +3.47 z  +1.9 | end-start  22.95  +3.49 z  +2.3 | same end %   0.51  -0.03 z  -0.5 | copy %   0.72  +0.06 z  +0.7 | misfit end-end  +4.48 z  +3.0 | misfit end-start  +6.49 z  +4.7
+  vs order d=4 | end-end  25.21  +0.45 z  +0.2 | end-start  20.95  -2.87 z  -1.3 | same end %   0.62  +0.06 z  +0.8 | copy %   0.91  +0.24 z  +2.8 | misfit end-end  +1.19 z  +0.6 | misfit end-start  +0.44 z  +0.2
+  vs chain d=1 | end-end  46.52  -6.17 z  -2.7 | end-start  36.34  -6.03 z  -2.8 | same end %   0.54  +0.04 z  +0.9 | copy %   0.31  +0.02 z  +0.6 | misfit end-end  -5.58 z  -6.6 | misfit end-start  -5.57 z  -6.7
+  vs chain d=2 | end-end  26.44  +8.62 z  +5.9 | end-start  20.88  +3.98 z  +2.6 | same end %   0.43  -0.11 z  -2.0 | copy %   0.54  -0.23 z  -3.4 | misfit end-end  +5.36 z  +4.5 | misfit end-start  +3.05 z  +2.6
+  vs chain d=3 | end-end  23.94  +4.04 z  +2.2 | end-start  22.95  +3.86 z  +2.3 | same end %   0.51  -0.05 z  -0.7 | copy %   0.72  -0.06 z  -0.7 | misfit end-end  +2.57 z  +1.7 | misfit end-start  +4.79 z  +3.2
+  vs chain d=4 | end-end  25.21  +1.58 z  +0.8 | end-start  20.95  -2.37 z  -1.2 | same end %   0.62  +0.05 z  +0.6 | copy %   0.91  +0.10 z  +1.2 | misfit end-end  -0.32 z  -0.2 | misfit end-start  +0.27 z  +0.1
+  strongest at d=2 (seen/chain null): -cum..-bus 15/7 (z 3.6), -et..-rum 15/7 (z 3.5), -in..-rum 13/6 (z 3.4), -ad..-unt 13/6 (z 3.0), -que..-in 22/12 (z 3.0), -in..-cum 10/4 (z 2.8)
+
+Italian, Dante, part 1: 2328 lines, 22591 words
+  vs order d=1 | end-end  82.74 +52.66 z +44.2 | end-start  87.34 +57.00 z +49.3 | same end %   0.05  +0.00 z  +0.0 | copy %   1.90  -1.46 z -12.4 | misfit end-end +42.94 z +50.3 | misfit end-start +47.61 z +57.9
+  vs order d=2 | end-end  39.44  +7.84 z  +5.9 | end-start  38.47  +6.67 z  +5.6 | same end %   0.08  +0.03 z  +2.0 | copy %   3.24  -0.15 z  -1.0 | misfit end-end  +9.29 z  +9.7 | misfit end-start  +8.95 z  +9.6
+  vs order d=3 | end-end  31.96  -1.84 z  -1.2 | end-start  32.11  -1.81 z  -1.2 | same end %   0.04  -0.01 z  -0.5 | copy %   4.14  +0.73 z  +4.9 | misfit end-end  +3.72 z  +3.1 | misfit end-start  +3.56 z  +2.8
+  vs order d=4 | end-end  36.21  -0.29 z  -0.2 | end-start  36.27  -0.38 z  -0.2 | same end %   0.04  -0.01 z  -0.7 | copy %   4.03  +0.59 z  +3.6 | misfit end-end  +3.61 z  +2.4 | misfit end-start  +3.97 z  +2.7
+  vs chain d=1 | end-end  82.74  -4.11 z  -1.8 | end-start  87.34  -3.70 z  -1.5 | same end %   0.05  -0.00 z  -0.0 | copy %   1.90  +0.01 z  +0.1 | misfit end-end  -3.41 z  -5.5 | misfit end-start  -3.31 z  -5.2
+  vs chain d=2 | end-end  39.44  +7.53 z  +5.4 | end-start  38.47  +6.10 z  +4.3 | same end %   0.08  +0.03 z  +1.7 | copy %   3.24  -0.65 z  -4.9 | misfit end-end  +5.33 z  +5.4 | misfit end-start  +4.55 z  +4.5
+  vs chain d=3 | end-end  31.96  -0.01 z  -0.0 | end-start  32.11  +0.10 z  +0.1 | same end %   0.04  -0.01 z  -0.5 | copy %   4.14  +0.25 z  +1.6 | misfit end-end  +1.02 z  +0.9 | misfit end-start  +0.95 z  +0.8
+  vs chain d=4 | end-end  36.21  +1.09 z  +0.7 | end-start  36.27  +0.90 z  +0.5 | same end %   0.04  -0.01 z  -0.5 | copy %   4.03  +0.15 z  +0.8 | misfit end-end  +1.84 z  +1.2 | misfit end-start  +1.10 z  +0.7
+  strongest at d=2 (seen/chain null): -tro..-li 4/1 (z 3.5), -l..-tro 8/3 (z 3.5), -tto..-ndo 6/2 (z 3.4), -e..-di 22/11 (z 3.3), -li..-ch 4/1 (z 3.2), -ch..-non 11/5 (z 3.1)
+
+Italian, Dante, part 2: 2328 lines, 22591 words
+  vs order d=1 | end-end  95.19 +65.25 z +58.8 | end-start  96.56 +66.47 z +57.1 | same end %   0.01  -0.01 z  -1.4 | copy %   1.94  -1.49 z -12.4 | misfit end-end +54.57 z +63.6 | misfit end-start +54.77 z +61.5
+  vs order d=2 | end-end  41.20 +10.00 z  +7.7 | end-start  40.25  +8.92 z  +6.7 | same end %   0.05  +0.02 z  +1.8 | copy %   3.61  +0.19 z  +1.5 | misfit end-end +12.55 z +11.9 | misfit end-start +12.04 z +10.9
+  vs order d=3 | end-end  33.09  -0.12 z  -0.1 | end-start  34.03  +0.62 z  +0.4 | same end %   0.05  +0.02 z  +1.4 | copy %   4.30  +0.85 z  +5.8 | misfit end-end  +4.86 z  +3.6 | misfit end-start  +5.75 z  +4.3
+  vs order d=4 | end-end  35.03  -1.40 z  -0.8 | end-start  34.33  -2.30 z  -1.3 | same end %   0.01  -0.01 z  -0.8 | copy %   3.99  +0.52 z  +3.0 | misfit end-end  -1.08 z  -0.7 | misfit end-start  -0.55 z  -0.4
+  vs chain d=1 | end-end  95.19  +0.68 z  +0.3 | end-start  96.56  +0.19 z  +0.1 | same end %   0.01  +0.00 z  +0.5 | copy %   1.94  +0.02 z  +0.2 | misfit end-end  -2.87 z  -5.4 | misfit end-start  -3.05 z  -5.5
+  vs chain d=2 | end-end  41.20  +9.15 z  +6.4 | end-start  40.25  +8.24 z  +5.4 | same end %   0.05  +0.02 z  +1.3 | copy %   3.61  -0.35 z  -2.5 | misfit end-end  +4.93 z  +4.7 | misfit end-start  +4.14 z  +3.9
+  vs chain d=3 | end-end  33.09  +1.50 z  +1.0 | end-start  34.03  +2.60 z  +1.8 | same end %   0.05  +0.01 z  +0.9 | copy %   4.30  +0.36 z  +2.2 | misfit end-end  +2.97 z  +2.3 | misfit end-start  +3.85 z  +2.9
+  vs chain d=4 | end-end  35.03  +0.06 z  +0.0 | end-start  34.33  -0.51 z  -0.3 | same end %   0.01  -0.02 z  -1.0 | copy %   3.99  +0.12 z  +0.7 | misfit end-end  -1.58 z  -1.0 | misfit end-start  -1.21 z  -0.8
+  strongest at d=2 (seen/chain null): -si..-e 17/7 (z 4.3), -l..-di 15/7 (z 3.0), -in..-la 10/4 (z 2.9), -che..-non 14/7 (z 2.8), -che..-nte 9/4 (z 2.6), -ndo..-ndo 5/2 (z 2.6)
+
+Italian, Dante, part 3: 2328 lines, 22591 words
+  vs order d=1 | end-end  77.37 +49.19 z +44.8 | end-start  79.10 +51.95 z +48.5 | same end %   0.03  -0.01 z  -0.8 | copy %   1.92  -1.20 z -10.0 | misfit end-end +43.78 z +57.5 | misfit end-start +45.33 z +59.6
+  vs order d=2 | end-end  38.56  +8.79 z  +7.3 | end-start  38.07  +9.33 z  +7.3 | same end %   0.06  +0.03 z  +1.9 | copy %   2.93  -0.22 z  -1.6 | misfit end-end  +7.46 z  +7.8 | misfit end-start  +8.50 z  +8.7
+  vs order d=3 | end-end  30.00  -1.94 z  -1.3 | end-start  28.35  -2.83 z  -1.8 | same end %   0.04  +0.00 z  +0.2 | copy %   4.05  +0.88 z  +6.4 | misfit end-end  +1.23 z  +1.0 | misfit end-start  +0.54 z  +0.4
+  vs order d=4 | end-end  31.15  -4.06 z  -2.5 | end-start  31.70  -2.75 z  -1.7 | same end %   0.05  +0.01 z  +0.5 | copy %   3.82  +0.61 z  +3.7 | misfit end-end  +0.08 z  +0.1 | misfit end-start  +0.24 z  +0.2
+  vs chain d=1 | end-end  77.37  -1.55 z  -0.9 | end-start  79.10  -1.54 z  -0.8 | same end %   0.03  -0.00 z  -0.2 | copy %   1.92  +0.01 z  +0.2 | misfit end-end  -2.67 z  -5.3 | misfit end-start  -3.20 z  -5.3
+  vs chain d=2 | end-end  38.56  +7.93 z  +5.7 | end-start  38.07  +8.69 z  +6.7 | same end %   0.06  +0.03 z  +1.9 | copy %   2.93  -0.65 z  -4.8 | misfit end-end  +3.41 z  +3.7 | misfit end-start  +4.52 z  +4.7
+  vs chain d=3 | end-end  30.00  -1.36 z  -1.0 | end-start  28.35  -1.82 z  -1.3 | same end %   0.04  -0.00 z  -0.1 | copy %   4.05  +0.50 z  +3.7 | misfit end-end  -0.10 z  -0.1 | misfit end-start  -0.57 z  -0.5
+  vs chain d=4 | end-end  31.15  -3.45 z  -2.1 | end-start  31.70  -1.90 z  -1.2 | same end %   0.05  +0.01 z  +0.4 | copy %   3.82  +0.28 z  +1.6 | misfit end-end  -1.25 z  -0.8 | misfit end-start  -0.88 z  -0.6
+  strongest at d=2 (seen/chain null): -per..-io 8/3 (z 3.4), -si..-per 12/6 (z 2.8), -nto..-di 4/1 (z 2.6), -l..-di 12/7 (z 2.3), -le..-che 10/5 (z 2.3), -l..-che 22/14 (z 2.3)
+
+German, Goethe, part 1: 2328 lines, 22591 words
+  vs order d=1 | end-end  43.62 +28.19 z +23.0 | end-start  41.80 +25.46 z +20.5 | same end %   0.34  +0.00 z  +0.1 | copy %   0.64  -0.91 z -10.8 | misfit end-end +20.73 z +25.7 | misfit end-start +18.10 z +21.7
+  vs order d=2 | end-end  20.01  +2.67 z  +1.8 | end-start  19.30  +1.22 z  +0.8 | same end %   0.26  -0.07 z  -1.7 | copy %   1.67  +0.10 z  +1.0 | misfit end-end  +5.06 z  +4.3 | misfit end-start  +3.51 z  +3.4
+  vs order d=3 | end-end  20.43  +0.49 z  +0.3 | end-start  19.62  -1.09 z  -0.7 | same end %   0.28  -0.06 z  -1.2 | copy %   1.79  +0.21 z  +2.1 | misfit end-end  +1.12 z  +0.8 | misfit end-start  -0.20 z  -0.2
+  vs order d=4 | end-end  19.31  -4.09 z  -2.1 | end-start  20.61  -3.53 z  -1.7 | same end %   0.35  +0.01 z  +0.1 | copy %   2.00  +0.41 z  +3.3 | misfit end-end  -1.03 z  -0.6 | misfit end-start  -0.58 z  -0.3
+  vs chain d=1 | end-end  43.62  -3.88 z  -1.9 | end-start  41.80  -5.11 z  -2.5 | same end %   0.34  -0.03 z  -0.8 | copy %   0.64  +0.01 z  +0.2 | misfit end-end  -4.99 z  -6.7 | misfit end-start  -5.46 z  -7.7
+  vs chain d=2 | end-end  20.01  +2.96 z  +2.2 | end-start  19.30  +1.65 z  +1.2 | same end %   0.26  -0.06 z  -1.3 | copy %   1.67  -0.26 z  -2.5 | misfit end-end  +1.87 z  +2.0 | misfit end-start  +1.07 z  +1.1
+  vs chain d=3 | end-end  20.43  +1.60 z  +1.1 | end-start  19.62  +0.06 z  +0.0 | same end %   0.28  -0.06 z  -1.2 | copy %   1.79  -0.06 z  -0.6 | misfit end-end  -0.26 z  -0.2 | misfit end-start  -1.07 z  -0.9
+  vs chain d=4 | end-end  19.31  -3.26 z  -1.7 | end-start  20.61  -2.82 z  -1.6 | same end %   0.35  +0.02 z  +0.3 | copy %   2.00  +0.11 z  +0.9 | misfit end-end  -2.85 z  -1.7 | misfit end-start  -2.32 z  -1.4
+  strongest at d=2 (seen/chain null): -nen..-ein 9/3 (z 3.4), -ich..-ein 33/20 (z 3.3), -nen..-und 11/5 (z 2.7), -den..-gen 5/2 (z 2.5), -das..-hen 4/1 (z 2.4), -ich..-cht 29/19 (z 2.3)
+
+Latin at Voynich A's size: 1270 lines, 10264 words
+  vs order d=1 | end-end  46.63 +18.21 z  +8.3 | end-start  39.45 +11.17 z  +5.0 | same end %   0.33  -0.10 z  -1.4 | copy %   0.39  -0.35 z  -4.1 | misfit end-end +14.24 z  +7.8 | misfit end-start  +9.55 z  +5.1
+  vs order d=2 | end-end  36.16  +1.36 z  +0.5 | end-start  34.57  +0.28 z  +0.1 | same end %   0.49  +0.05 z  +0.6 | copy %   0.66  -0.09 z  -0.8 | misfit end-end  +0.40 z  +0.2 | misfit end-start  +0.44 z  +0.2
+  vs order d=3 | end-end  46.77  +2.31 z  +0.7 | end-start  40.54  -3.20 z  -1.1 | same end %   0.36  -0.07 z  -0.8 | copy %   0.95  +0.20 z  +1.6 | misfit end-end  +5.07 z  +1.7 | misfit end-start  -1.89 z  -0.7
+  vs order d=4 | end-end  54.24  -4.09 z  -1.0 | end-start  54.96  -1.44 z  -0.4 | same end %   0.61  +0.16 z  +1.4 | copy %   1.27  +0.54 z  +3.6 | misfit end-end  -0.63 z  -0.2 | misfit end-start  -0.19 z  -0.0
+  vs chain d=1 | end-end  46.63 -10.35 z  -3.4 | end-start  39.45  -9.75 z  -3.5 | same end %   0.33  -0.02 z  -0.3 | copy %   0.39  +0.01 z  +0.1 | misfit end-end -10.14 z  -6.3 | misfit end-start  -8.97 z  -5.6
+  vs chain d=2 | end-end  36.16  +1.09 z  +0.4 | end-start  34.57  +0.21 z  +0.1 | same end %   0.49  +0.02 z  +0.2 | copy %   0.66  -0.24 z  -2.2 | misfit end-end  -2.68 z  -1.1 | misfit end-start  -3.07 z  -1.2
+  vs chain d=3 | end-end  46.77  +2.45 z  +0.7 | end-start  40.54  -3.66 z  -1.1 | same end %   0.36  -0.10 z  -1.1 | copy %   0.95  +0.04 z  +0.3 | misfit end-end  +3.33 z  +1.2 | misfit end-start  -3.97 z  -1.3
+  vs chain d=4 | end-end  54.24  -3.76 z  -0.9 | end-start  54.96  -2.11 z  -0.5 | same end %   0.61  +0.12 z  +0.9 | copy %   1.27  +0.42 z  +2.6 | misfit end-end  -4.41 z  -1.0 | misfit end-start  -0.78 z  -0.2
+  strongest at d=2 (seen/chain null): -ad..-ent 6/2 (z 3.5), -ium..-tum 3/1 (z 2.0), -que..-in 7/3 (z 1.9), -ant..-bus 4/2 (z 1.8), -que..-ere 4/2 (z 1.8), -que..-et 6/3 (z 1.8)
+
+Italian at Voynich A's size: 1270 lines, 10264 words
+  vs order d=1 | end-end  90.09 +45.90 z +20.6 | end-start  98.49 +54.08 z +23.0 | same end %   0.00  -0.02 z  -1.5 | copy %   1.77  -1.36 z  -7.9 | misfit end-end +36.37 z +22.0 | misfit end-start +43.08 z +23.6
+  vs order d=2 | end-end  54.15  +5.16 z  +1.9 | end-start  52.41  +2.94 z  +1.0 | same end %   0.04  +0.01 z  +0.8 | copy %   2.87  -0.32 z  -1.6 | misfit end-end  +9.87 z  +4.4 | misfit end-start  +7.06 z  +3.0
+  vs order d=3 | end-end  57.54  +1.57 z  +0.5 | end-start  57.60  +0.99 z  +0.3 | same end %   0.08  +0.05 z  +2.3 | copy %   4.88  +1.61 z  +6.5 | misfit end-end  +4.78 z  +1.9 | misfit end-start  +7.58 z  +2.6
+  vs order d=4 | end-end  60.39  -5.78 z  -1.6 | end-start  62.34  -5.60 z  -1.4 | same end %   0.00  -0.02 z  -0.9 | copy %   3.97  +0.64 z  +2.2 | misfit end-end  -4.24 z  -1.3 | misfit end-start  -1.62 z  -0.4
+  vs chain d=1 | end-end  90.09  -7.08 z  -2.3 | end-start  98.49  -6.74 z  -1.9 | same end %   0.00  -0.00 z  -0.1 | copy %   1.77  -0.07 z  -0.5 | misfit end-end  -6.18 z  -5.4 | misfit end-start  -6.87 z  -5.8
+  vs chain d=2 | end-end  54.15  +5.22 z  +2.0 | end-start  52.41  +3.04 z  +1.2 | same end %   0.04  +0.00 z  +0.1 | copy %   2.87  -0.90 z  -4.4 | misfit end-end  +3.20 z  +1.7 | misfit end-start  +0.19 z  +0.1
+  vs chain d=3 | end-end  57.54  +2.58 z  +0.8 | end-start  57.60  +2.37 z  +0.7 | same end %   0.08  +0.04 z  +1.5 | copy %   4.88  +1.12 z  +4.4 | misfit end-end  +0.87 z  +0.3 | misfit end-start  +2.04 z  +0.7
+  vs chain d=4 | end-end  60.39  -5.83 z  -1.5 | end-start  62.34  -4.86 z  -1.3 | same end %   0.00  -0.03 z  -1.1 | copy %   3.97  +0.11 z  +0.4 | misfit end-end  -7.04 z  -1.9 | misfit end-start  -4.69 z  -1.3
+  strongest at d=2 (seen/chain null): -io..-ndo 4/1 (z 4.2), -ndo..-per 3/1 (z 3.1), -ch..-non 6/3 (z 3.0), -e..-di 11/5 (z 2.8), -l..-tro 3/1 (z 2.5), -nto..-per 3/1 (z 2.5)
+
+German at Voynich A's size: 1270 lines, 10264 words
+  vs order d=1 | end-end  59.05 +27.40 z +11.1 | end-start  55.81 +23.76 z  +9.7 | same end %   0.30  -0.03 z  -0.4 | copy %   0.53  -0.87 z  -7.3 | misfit end-end +18.56 z  +9.7 | misfit end-start +18.76 z +10.0
+  vs order d=2 | end-end  36.29  -1.38 z  -0.4 | end-start  40.89  +2.93 z  +1.0 | same end %   0.35  +0.04 z  +0.5 | copy %   1.64  +0.21 z  +1.5 | misfit end-end  +3.57 z  +1.4 | misfit end-start  +5.49 z  +2.2
+  vs order d=3 | end-end  49.74  +2.18 z  +0.6 | end-start  47.16  -0.25 z  -0.1 | same end %   0.34  +0.02 z  +0.2 | copy %   1.87  +0.40 z  +2.5 | misfit end-end  +1.84 z  +0.5 | misfit end-start  +0.79 z  +0.3
+  vs order d=4 | end-end  58.46  -2.91 z  -0.6 | end-start  54.98  -5.86 z  -1.4 | same end %   0.25  -0.08 z  -0.9 | copy %   1.95  +0.47 z  +2.3 | misfit end-end  -2.04 z  -0.5 | misfit end-start  -3.97 z  -1.0
+  vs chain d=1 | end-end  59.05 -10.60 z  -3.2 | end-start  55.81  -8.46 z  -2.8 | same end %   0.30  +0.02 z  +0.5 | copy %   0.53  +0.02 z  +0.2 | misfit end-end -10.31 z  -5.9 | misfit end-start  -9.49 z  -6.2
+  vs chain d=2 | end-end  36.29  -0.52 z  -0.2 | end-start  40.89  +3.21 z  +1.1 | same end %   0.35  +0.02 z  +0.3 | copy %   1.64  -0.16 z  -1.0 | misfit end-end  +1.02 z  +0.4 | misfit end-start  +1.76 z  +0.8
+  vs chain d=3 | end-end  49.74  +2.75 z  +0.8 | end-start  47.16  +0.23 z  +0.1 | same end %   0.34  +0.02 z  +0.2 | copy %   1.87  +0.06 z  +0.3 | misfit end-end  -0.85 z  -0.3 | misfit end-start  +0.05 z  +0.0
+  vs chain d=4 | end-end  58.46  -3.15 z  -0.7 | end-start  54.98  -5.36 z  -1.2 | same end %   0.25  -0.10 z  -0.9 | copy %   1.95  +0.14 z  +0.6 | misfit end-end  -5.66 z  -1.4 | misfit end-start  -6.45 z  -1.6
+  strongest at d=2 (seen/chain null): -nen..-ein 5/2 (z 3.4), -ich..-cht 14/6 (z 3.4), -ein..-den 2/0 (z 2.4), -gen..-ich 11/6 (z 2.2), -das..-cht 7/4 (z 2.1), -cht..-ist 6/3 (z 2.1)
+
+manuscripts, Latin: 2528 lines, 22972 words
+  vs order d=1 | end-end  29.89 +13.56 z +14.3 | end-start  27.00 +11.01 z +11.4 | same end %   0.05  +0.01 z  +0.7 | copy %   1.96  -0.64 z  -6.2 | misfit end-end  +9.97 z +15.3 | misfit end-start  +8.49 z +11.4
+  vs order d=2 | end-end  18.40  +0.19 z  +0.2 | end-start  18.41  +0.62 z  +0.6 | same end %   0.06  +0.03 z  +1.9 | copy %   2.94  +0.22 z  +1.7 | misfit end-end  +0.70 z  +0.9 | misfit end-start  +1.68 z  +2.0
+  vs order d=3 | end-end  17.93  -2.70 z  -2.1 | end-start  17.96  -2.50 z  -1.9 | same end %   0.03  -0.00 z  -0.2 | copy %   3.04  +0.13 z  +0.9 | misfit end-end  -0.36 z  -0.4 | misfit end-start  -0.28 z  -0.3
+  vs order d=4 | end-end  26.05  +2.24 z  +1.4 | end-start  25.04  +1.29 z  +0.8 | same end %   0.03  -0.00 z  -0.1 | copy %   3.64  +0.47 z  +3.0 | misfit end-end  +2.74 z  +2.2 | misfit end-start  +2.41 z  +1.9
+  vs chain d=1 | end-end  29.89  -2.64 z  -2.0 | end-start  27.00  -2.59 z  -2.2 | same end %   0.05  -0.00 z  -0.2 | copy %   1.96  +0.04 z  +0.4 | misfit end-end  -2.93 z  -5.4 | misfit end-start  -3.01 z  -5.1
+  vs chain d=2 | end-end  18.40  +0.81 z  +0.7 | end-start  18.41  +0.95 z  +0.9 | same end %   0.06  +0.03 z  +2.1 | copy %   2.94  -0.07 z  -0.6 | misfit end-end  -0.65 z  -0.8 | misfit end-start  +0.04 z  +0.0
+  vs chain d=3 | end-end  17.93  -2.07 z  -1.7 | end-start  17.96  -1.72 z  -1.3 | same end %   0.03  -0.00 z  -0.1 | copy %   3.04  -0.01 z  -0.1 | misfit end-end  -0.63 z  -0.6 | misfit end-start  -0.75 z  -0.7
+  vs chain d=4 | end-end  26.05  +3.02 z  +2.1 | end-start  25.04  +1.93 z  +1.4 | same end %   0.03  +0.00 z  +0.0 | copy %   3.64  +0.29 z  +1.7 | misfit end-end  +3.00 z  +2.5 | misfit end-start  +2.06 z  +1.6
+  strongest at d=2 (seen/chain null): -tur..-tur 2/0 (z 2.9), -ad..-tũ 4/1 (z 2.3), -est..-ut 4/2 (z 2.0), -ib..-ut 3/1 (z 2.0), -in..-ut 7/4 (z 2.0), -de..-ib 4/2 (z 1.9)
+
+manuscripts, Italian: 2272 lines, 19103 words
+  vs order d=1 | end-end  53.97 +28.44 z +19.0 | end-start  69.76 +42.92 z +29.3 | same end %   0.02  -0.02 z  -1.1 | copy %   0.98  -1.30 z -11.8 | misfit end-end +24.85 z +24.0 | misfit end-start +32.71 z +32.8
+  vs order d=2 | end-end  37.47  +8.84 z  +5.9 | end-start  44.33 +14.55 z  +8.6 | same end %   0.04  +0.00 z  +0.0 | copy %   2.49  +0.13 z  +1.1 | misfit end-end  +8.54 z  +7.5 | misfit end-start +15.40 z +13.2
+  vs order d=3 | end-end  32.30  -0.50 z  -0.2 | end-start  31.19  -2.86 z  -1.3 | same end %   0.07  +0.03 z  +1.4 | copy %   3.09  +0.59 z  +3.8 | misfit end-end  +1.88 z  +1.2 | misfit end-start  +0.75 z  +0.5
+  vs order d=4 | end-end  37.48  -1.95 z  -0.7 | end-start  36.63  -3.85 z  -1.3 | same end %   0.00  -0.04 z  -1.5 | copy %   2.98  +0.33 z  +1.8 | misfit end-end  -1.41 z  -0.7 | misfit end-start  -1.41 z  -0.6
+  vs chain d=1 | end-end  53.97  -5.38 z  -2.6 | end-start  69.76  -5.61 z  -2.4 | same end %   0.02  +0.01 z  +0.5 | copy %   0.98  -0.09 z  -1.1 | misfit end-end  -4.21 z  -5.6 | misfit end-start  -4.19 z  -5.3
+  vs chain d=2 | end-end  37.47  +7.73 z  +4.6 | end-start  44.33 +14.05 z  +7.5 | same end %   0.04  -0.01 z  -0.6 | copy %   2.49  -0.36 z  -2.8 | misfit end-end  +3.41 z  +3.0 | misfit end-start  +7.47 z  +6.1
+  vs chain d=3 | end-end  32.30  +0.04 z  +0.0 | end-start  31.19  -1.95 z  -0.9 | same end %   0.07  +0.02 z  +0.7 | copy %   3.09  +0.15 z  +0.9 | misfit end-end  +0.99 z  +0.7 | misfit end-start  -0.37 z  -0.3
+  vs chain d=4 | end-end  37.48  -1.90 z  -0.7 | end-start  36.63  -3.43 z  -1.2 | same end %   0.00  -0.05 z  -1.6 | copy %   2.98  -0.06 z  -0.3 | misfit end-end  -2.86 z  -1.3 | misfit end-start  -2.52 z  -1.1
+  strongest at d=2 (seen/chain null): -il..-di 15/7 (z 3.7), -sto..-di 7/2 (z 3.7), -de..-in 3/1 (z 3.2), -sto..-ndo 4/1 (z 3.0), -de..-ndo 2/0 (z 2.9), -il..-are 2/0 (z 2.8)
+
+manuscripts, French: 3101 lines, 23041 words
+  vs order d=1 | end-end  92.14 +58.56 z +41.2 | end-start  87.30 +53.42 z +37.3 | same end %   0.12  -0.01 z  -0.4 | copy %   1.73  -1.17 z -10.4 | misfit end-end +46.08 z +51.5 | misfit end-start +44.89 z +53.0
+  vs order d=2 | end-end  47.43 +10.49 z  +6.0 | end-start  46.03  +8.80 z  +4.8 | same end %   0.14  +0.02 z  +0.5 | copy %   3.31  +0.32 z  +2.4 | misfit end-end +15.29 z +13.1 | misfit end-start +16.37 z +13.9
+  vs order d=3 | end-end  42.89  +0.30 z  +0.1 | end-start  42.13  -0.86 z  -0.4 | same end %   0.08  -0.03 z  -1.0 | copy %   4.01  +0.81 z  +4.6 | misfit end-end  +8.00 z  +4.0 | misfit end-start  +6.13 z  +3.3
+  vs order d=4 | end-end  49.87  -3.78 z  -1.1 | end-start  48.21  -5.71 z  -1.7 | same end %   0.11  +0.00 z  +0.0 | copy %   3.92  +0.57 z  +2.7 | misfit end-end  +3.62 z  +1.2 | misfit end-start  +0.75 z  +0.3
+  vs chain d=1 | end-end  92.14  -2.22 z  -0.9 | end-start  87.30  -2.46 z  -1.1 | same end %   0.12  +0.01 z  +0.4 | copy %   1.73  -0.11 z  -1.2 | misfit end-end  -4.02 z  -5.7 | misfit end-start  -4.37 z  -6.6
+  vs chain d=2 | end-end  47.43 +12.59 z  +7.6 | end-start  46.03 +11.03 z  +6.7 | same end %   0.14  +0.00 z  +0.1 | copy %   3.31  -0.21 z  -1.5 | misfit end-end  +7.54 z  +6.3 | misfit end-start  +7.91 z  +6.8
+  vs chain d=3 | end-end  42.89  +2.59 z  +1.1 | end-start  42.13  +1.16 z  +0.5 | same end %   0.08  -0.03 z  -1.0 | copy %   4.01  +0.37 z  +2.0 | misfit end-end  +1.16 z  +0.6 | misfit end-start  -0.25 z  -0.1
+  vs chain d=4 | end-end  49.87  -1.78 z  -0.6 | end-start  48.21  -3.95 z  -1.3 | same end %   0.11  -0.01 z  -0.1 | copy %   3.92  +0.08 z  +0.3 | misfit end-end  +0.44 z  +0.2 | misfit end-start  -2.74 z  -1.0
+  strongest at d=2 (seen/chain null): -la..-de 25/11 (z 5.1), -il..-a 17/7 (z 4.7), -ne..-oit 11/5 (z 3.3), -en..-ant 8/3 (z 2.9), -la..-⁊ 8/4 (z 2.5), -la..-il 10/6 (z 2.1)
+
+manuscripts, Castilian: 3137 lines, 22980 words
+  vs order d=1 | end-end 106.16 +69.64 z +46.3 | end-start 107.40 +73.10 z +47.2 | same end %   0.24  +0.02 z  +0.7 | copy %   0.70  -1.62 z -15.3 | misfit end-end +51.63 z +58.0 | misfit end-start +53.40 z +56.3
+  vs order d=2 | end-end  48.02  +8.56 z  +4.3 | end-start  51.48 +14.14 z  +6.8 | same end %   0.18  -0.03 z  -0.8 | copy %   2.30  -0.12 z  -0.9 | misfit end-end +16.63 z +13.4 | misfit end-start +18.92 z +13.8
+  vs order d=3 | end-end  39.94  -5.49 z  -2.3 | end-start  37.92  -6.04 z  -2.3 | same end %   0.19  +0.03 z  +0.6 | copy %   3.89  +1.27 z  +8.0 | misfit end-end  +3.32 z  +2.0 | misfit end-start  +3.32 z  +1.9
+  vs order d=4 | end-end  52.65  -3.07 z  -1.0 | end-start  51.25  -3.75 z  -1.1 | same end %   0.09  -0.03 z  -0.7 | copy %   4.16  +1.27 z  +5.8 | misfit end-end  +3.12 z  +1.2 | misfit end-start  +2.88 z  +1.1
+  vs chain d=1 | end-end 106.16  +1.70 z  +0.7 | end-start 107.40  -0.22 z  -0.1 | same end %   0.24  +0.01 z  +0.3 | copy %   0.70  -0.17 z  -2.5 | misfit end-end  -3.02 z  -4.7 | misfit end-start  -3.31 z  -4.6
+  vs chain d=2 | end-end  48.02 +11.45 z  +6.2 | end-start  51.48 +15.98 z  +9.0 | same end %   0.18  -0.01 z  -0.4 | copy %   2.30  -0.79 z  -6.0 | misfit end-end  +7.25 z  +6.2 | misfit end-start  +8.90 z  +7.2
+  vs chain d=3 | end-end  39.94  -0.49 z  -0.2 | end-start  37.92  -1.68 z  -0.7 | same end %   0.19  +0.03 z  +0.8 | copy %   3.89  +0.48 z  +2.7 | misfit end-end  -0.77 z  -0.4 | misfit end-start  -0.72 z  -0.4
+  vs chain d=4 | end-end  52.65  -0.34 z  -0.1 | end-start  51.25  -1.29 z  -0.4 | same end %   0.09  -0.03 z  -0.6 | copy %   4.16  +0.69 z  +2.9 | misfit end-end  +0.71 z  +0.2 | misfit end-start  +0.44 z  +0.1
+  strongest at d=2 (seen/chain null): -es..-de 18/7 (z 4.6), -el..-mas 5/1 (z 4.5), -es..-los 11/4 (z 4.5), -la..-es 15/7 (z 3.6), -q̃..-es 21/11 (z 3.6), -las..-⁊ 20/11 (z 3.0)
+
+manuscripts, Middle Dutch: 3192 lines, 23076 words
+  vs order d=1 | end-end  76.36 +48.23 z +32.0 | end-start  73.77 +46.21 z +27.6 | same end %   0.25  +0.09 z  +3.2 | copy %   0.96  -1.36 z -13.3 | misfit end-end +35.61 z +36.0 | misfit end-start +35.56 z +36.8
+  vs order d=2 | end-end  37.70  +5.75 z  +3.2 | end-start  37.80  +6.25 z  +3.3 | same end %   0.09  -0.07 z  -2.0 | copy %   2.49  +0.07 z  +0.6 | misfit end-end +11.17 z  +9.0 | misfit end-start +13.33 z +10.3
+  vs order d=3 | end-end  31.73  -7.17 z  -2.8 | end-start  36.36  -2.06 z  -0.8 | same end %   0.18  +0.02 z  +0.6 | copy %   3.85  +1.22 z  +7.0 | misfit end-end  +3.72 z  +1.8 | misfit end-start  +8.55 z  +4.3
+  vs order d=4 | end-end  47.10  -5.59 z  -1.6 | end-start  49.90  -2.21 z  -0.6 | same end %   0.05  -0.11 z  -2.3 | copy %   3.85  +0.98 z  +4.3 | misfit end-end  +1.88 z  +0.6 | misfit end-start  +4.26 z  +1.5
+  vs chain d=1 | end-end  76.36  -3.00 z  -1.3 | end-start  73.77  -5.00 z  -2.3 | same end %   0.25  +0.04 z  +1.4 | copy %   0.96  -0.09 z  -1.2 | misfit end-end  -4.14 z  -5.8 | misfit end-start  -4.08 z  -5.6
+  vs chain d=2 | end-end  37.70  +8.35 z  +5.0 | end-start  37.80  +8.72 z  +5.0 | same end %   0.09  -0.04 z  -1.3 | copy %   2.49  -0.55 z  -4.0 | misfit end-end  +4.34 z  +3.9 | misfit end-start  +5.03 z  +4.1
+  vs chain d=3 | end-end  31.73  -3.64 z  -1.8 | end-start  36.36  +0.87 z  +0.4 | same end %   0.18  +0.04 z  +1.1 | copy %   3.85  +0.54 z  +2.7 | misfit end-end  -1.78 z  -1.0 | misfit end-start  +1.69 z  +0.9
+  vs chain d=4 | end-end  47.10  -2.33 z  -0.7 | end-start  49.90  +0.37 z  +0.1 | same end %   0.05  -0.08 z  -1.6 | copy %   3.85  +0.30 z  +1.3 | misfit end-end  -3.13 z  -1.1 | misfit end-start  -1.50 z  -0.5
+  strongest at d=2 (seen/chain null): -de..-uã 14/5 (z 4.9), -uã..-dẽ 17/7 (z 4.2), -tẽ..-die 6/2 (z 2.7), -tẽ..-de 7/3 (z 2.6), -eñ..-dat 11/6 (z 2.4), -dẽ..-eñ 29/20 (z 2.4)
+
+self-citation nonsense 1: 2321 lines, 22552 words
+  vs order d=1 | end-end  67.47  +1.80 z  +0.6 | end-start  23.80  +1.03 z  +0.6 | same end %   6.55  -0.01 z  -0.1 | copy %   5.68  -0.13 z  -0.8 | misfit end-end  +2.28 z  +2.7 | misfit end-start  +2.02 z  +2.2
+  vs order d=2 | end-end  71.46  +4.30 z  +1.4 | end-start  27.59  +3.12 z  +1.8 | same end %   6.46  -0.07 z  -0.4 | copy %   5.59  -0.23 z  -1.4 | misfit end-end  +0.27 z  +0.3 | misfit end-start  +0.24 z  +0.2
+  vs order d=3 | end-end  67.60  -2.06 z  -0.6 | end-start  24.75  -2.15 z  -1.0 | same end %   6.57  +0.01 z  +0.1 | copy %   6.29  +0.45 z  +2.3 | misfit end-end  +0.53 z  +0.4 | misfit end-start  -0.05 z  -0.0
+  vs order d=4 | end-end  76.50  +3.93 z  +1.0 | end-start  29.87  -0.49 z  -0.2 | same end %   6.69  +0.15 z  +0.7 | copy %   6.23  +0.34 z  +1.5 | misfit end-end  +1.29 z  +0.8 | misfit end-start  -1.98 z  -1.2
+  vs chain d=1 | end-end  67.47  -4.86 z  -1.6 | end-start  23.80  -4.78 z  -2.4 | same end %   6.55  +0.09 z  +0.5 | copy %   5.68  -0.04 z  -0.3 | misfit end-end  -5.34 z  -6.7 | misfit end-start  -5.64 z  -6.7
+  vs chain d=2 | end-end  71.46  +3.78 z  +1.2 | end-start  27.59  +2.57 z  +1.5 | same end %   6.46  -0.12 z  -0.7 | copy %   5.59  -0.30 z  -1.7 | misfit end-end  +0.10 z  +0.1 | misfit end-start  +0.06 z  +0.1
+  vs chain d=3 | end-end  67.60  -2.76 z  -0.8 | end-start  24.75  -2.83 z  -1.3 | same end %   6.57  -0.01 z  -0.0 | copy %   6.29  +0.41 z  +2.1 | misfit end-end  -0.64 z  -0.5 | misfit end-start  -0.45 z  -0.3
+  vs chain d=4 | end-end  76.50  +3.09 z  +0.8 | end-start  29.87  -0.92 z  -0.4 | same end %   6.69  +0.10 z  +0.5 | copy %   6.23  +0.31 z  +1.4 | misfit end-end  +0.47 z  +0.3 | misfit end-start  -2.36 z  -1.3
+  strongest at d=2 (seen/chain null): -eey..-hey 60/45 (z 2.6), -iin..-hdy 21/13 (z 2.4), -dar..-iin 29/20 (z 2.4), -qol..-ody 14/9 (z 2.0), -or..-ain 23/16 (z 2.0), -tey..-ody 16/10 (z 1.9)
+
+self-citation nonsense 2: 2322 lines, 22544 words
+  vs order d=1 | end-end  51.51  +3.85 z  +1.7 | end-start  16.65  -0.41 z  -0.3 | same end %   7.31  +0.18 z  +1.2 | copy %   6.61  +0.00 z  +0.0 | misfit end-end  +0.10 z  +0.1 | misfit end-start  -0.26 z  -0.3
+  vs order d=2 | end-end  45.45  -3.93 z  -1.5 | end-start  16.51  -2.48 z  -1.5 | same end %   6.77  -0.35 z  -1.9 | copy %   6.43  -0.17 z  -0.9 | misfit end-end  -1.49 z  -1.4 | misfit end-start  -0.79 z  -0.8
+  vs order d=3 | end-end  47.09  -4.64 z  -1.6 | end-start  23.10  +1.58 z  +0.9 | same end %   6.99  -0.11 z  -0.5 | copy %   6.51  -0.09 z  -0.5 | misfit end-end  -0.97 z  -0.8 | misfit end-start  +0.91 z  +0.7
+  vs order d=4 | end-end  51.06  -4.15 z  -1.3 | end-start  22.96  -2.29 z  -1.0 | same end %   7.02  -0.04 z  -0.2 | copy %   6.34  -0.24 z  -1.1 | misfit end-end  -1.09 z  -0.6 | misfit end-start  -0.92 z  -0.6
+  vs chain d=1 | end-end  51.51  -6.60 z  -2.5 | end-start  16.65  -6.68 z  -4.0 | same end %   7.31  +0.06 z  +0.4 | copy %   6.61  -0.04 z  -0.3 | misfit end-end  -5.89 z  -7.0 | misfit end-start  -5.79 z  -6.6
+  vs chain d=2 | end-end  45.45  -2.99 z  -1.2 | end-start  16.51  -3.00 z  -1.8 | same end %   6.77  -0.30 z  -1.6 | copy %   6.43  -0.16 z  -0.9 | misfit end-end  -1.92 z  -1.9 | misfit end-start  -1.27 z  -1.3
+  vs chain d=3 | end-end  47.09  -3.22 z  -1.0 | end-start  23.10  +1.06 z  +0.5 | same end %   6.99  -0.09 z  -0.4 | copy %   6.51  -0.07 z  -0.3 | misfit end-end  -0.88 z  -0.7 | misfit end-start  +0.86 z  +0.6
+  vs chain d=4 | end-end  51.06  -3.34 z  -1.0 | end-start  22.96  -2.59 z  -1.1 | same end %   7.02  -0.03 z  -0.1 | copy %   6.34  -0.23 z  -1.0 | misfit end-end  -1.29 z  -0.8 | misfit end-start  -1.32 z  -0.8
+  strongest at d=2 (seen/chain null): -hdy..-qol 10/4 (z 3.1), -ody..-ol 11/5 (z 2.8), -eol..-key 15/8 (z 2.7), -dar..-tey 9/5 (z 2.2), -eey..-iin 41/30 (z 2.2), -qol..-ain 16/10 (z 1.9)
+
+generator, no junction habit: 1999 lines, 19606 words
+  vs order d=1 | end-end  14.86  +0.75 z  +0.6 | end-start  11.36  -1.05 z  -0.9 | same end %   4.48  +0.23 z  +1.6 | copy %   3.20  +0.16 z  +1.2 | misfit end-end  +0.99 z  +0.9 | misfit end-start  -0.98 z  -1.0
+  vs order d=2 | end-end  16.01  -0.00 z  -0.0 | end-start  15.49  +1.02 z  +0.7 | same end %   4.30  +0.05 z  +0.3 | copy %   3.19  +0.14 z  +1.0 | misfit end-end  +0.30 z  +0.3 | misfit end-start  -0.23 z  -0.2
+  vs order d=3 | end-end  18.26  -0.65 z  -0.4 | end-start  18.89  +1.70 z  +1.0 | same end %   4.19  -0.10 z  -0.6 | copy %   2.93  -0.11 z  -0.7 | misfit end-end  -0.56 z  -0.4 | misfit end-start  +1.98 z  +1.3
+  vs order d=4 | end-end  22.00  -1.11 z  -0.5 | end-start  20.42  -0.75 z  -0.4 | same end %   4.34  +0.09 z  +0.4 | copy %   3.09  +0.06 z  +0.3 | misfit end-end  -1.90 z  -1.0 | misfit end-start  -0.69 z  -0.4
+  vs chain d=1 | end-end  14.86  -7.35 z  -4.3 | end-start  11.36  -7.48 z  -4.8 | same end %   4.48  +0.12 z  +0.9 | copy %   3.20  +0.06 z  +0.5 | misfit end-end  -6.81 z  -7.1 | misfit end-start  -7.33 z  -7.2
+  vs chain d=2 | end-end  16.01  -0.69 z  -0.5 | end-start  15.49  +0.94 z  +0.6 | same end %   4.30  +0.06 z  +0.4 | copy %   3.19  +0.17 z  +1.3 | misfit end-end  -0.83 z  -0.7 | misfit end-start  -0.32 z  -0.3
+  vs chain d=3 | end-end  18.26  -1.17 z  -0.7 | end-start  18.89  +1.64 z  +1.0 | same end %   4.19  -0.04 z  -0.2 | copy %   2.93  -0.08 z  -0.5 | misfit end-end  -0.50 z  -0.4 | misfit end-start  +1.41 z  +1.0
+  vs chain d=4 | end-end  22.00  -1.56 z  -0.7 | end-start  20.42  -1.17 z  -0.6 | same end %   4.34  +0.12 z  +0.6 | copy %   3.09  +0.08 z  +0.5 | misfit end-end  -2.57 z  -1.4 | misfit end-start  -1.54 z  -0.8
+  strongest at d=2 (seen/chain null): -key..-chy 20/10 (z 3.6), -hey..-ain 42/31 (z 2.3), -hdy..-edy 62/49 (z 2.2), -tey..-chy 5/2 (z 2.0), -qol..-ody 11/6 (z 2.0), -eol..-ol 6/3 (z 1.9)
+
+generator, junction habit: 2032 lines, 19597 words
+  vs order d=1 | end-end  19.93  +3.69 z  +2.5 | end-start  57.51 +41.78 z +29.0 | same end %   4.57  -0.08 z  -0.5 | copy %   2.47  -0.26 z  -2.2 | misfit end-end  +2.90 z  +2.9 | misfit end-start +26.05 z +27.5
+  vs order d=2 | end-end  14.67  -3.65 z  -2.2 | end-start  15.36  -2.15 z  -1.3 | same end %   4.49  -0.17 z  -1.0 | copy %   2.85  +0.14 z  +1.0 | misfit end-end  -0.83 z  -0.7 | misfit end-start  -0.05 z  -0.0
+  vs order d=3 | end-end  22.32  +1.01 z  +0.5 | end-start  17.72  -2.52 z  -1.3 | same end %   4.73  +0.10 z  +0.5 | copy %   2.63  -0.09 z  -0.6 | misfit end-end  +2.17 z  +1.4 | misfit end-start  +0.02 z  +0.0
+  vs order d=4 | end-end  24.73  -0.75 z  -0.3 | end-start  23.28  -1.27 z  -0.6 | same end %   4.94  +0.30 z  +1.6 | copy %   2.77  +0.06 z  +0.3 | misfit end-end  -1.63 z  -0.8 | misfit end-start  -1.36 z  -0.7
+  vs chain d=1 | end-end  19.93  -8.36 z  -4.6 | end-start  57.51  -6.09 z  -2.0 | same end %   4.57  +0.03 z  +0.2 | copy %   2.47  -0.01 z  -0.1 | misfit end-end  -7.08 z  -7.3 | misfit end-start  -6.84 z  -7.2
+  vs chain d=2 | end-end  14.67  -3.54 z  -2.1 | end-start  15.36  -1.10 z  -0.7 | same end %   4.49  -0.25 z  -1.6 | copy %   2.85  +0.03 z  +0.2 | misfit end-end  -1.82 z  -1.5 | misfit end-start  -1.88 z  -1.8
+  vs chain d=3 | end-end  22.32  +1.15 z  +0.6 | end-start  17.72  -1.37 z  -0.8 | same end %   4.73  +0.06 z  +0.3 | copy %   2.63  -0.14 z  -0.9 | misfit end-end  +1.00 z  +0.6 | misfit end-start  -1.08 z  -0.8
+  vs chain d=4 | end-end  24.73  -0.60 z  -0.2 | end-start  23.28  -0.15 z  -0.1 | same end %   4.94  +0.28 z  +1.2 | copy %   2.77  -0.02 z  -0.1 | misfit end-end  -1.83 z  -0.9 | misfit end-start  -1.40 z  -0.8
+  strongest at d=2 (seen/chain null): -iin..-kar 18/9 (z 3.3), -qol..-key 14/8 (z 2.4), -kar..-ody 15/9 (z 2.2), -tey..-eey 19/12 (z 2.1), -ain..-oky 17/11 (z 1.9), -iin..-chy 13/8 (z 1.9)
+
+generator, hashed word classes: 2037 lines, 19542 words
+  vs order d=1 | end-end  19.13  +3.16 z  +2.3 | end-start 104.79 +87.84 z +60.7 | same end %   4.57  -0.12 z  -0.8 | copy %   3.36  -0.42 z  -3.1 | misfit end-end  +2.82 z  +2.9 | misfit end-start +58.50 z +62.6
+  vs order d=2 | end-end  20.21  +2.13 z  +1.2 | end-start  17.55  -1.54 z  -0.9 | same end %   4.57  -0.12 z  -0.7 | copy %   3.86  +0.09 z  +0.5 | misfit end-end  +1.53 z  +1.1 | misfit end-start  +4.12 z  +3.3
+  vs order d=3 | end-end  19.21  -1.78 z  -0.9 | end-start  19.98  -1.71 z  -0.8 | same end %   5.06  +0.33 z  +1.8 | copy %   3.94  +0.15 z  +0.9 | misfit end-end  -0.64 z  -0.4 | misfit end-start  +0.89 z  +0.6
+  vs order d=4 | end-end  26.51  +0.85 z  +0.4 | end-start  25.33  -0.93 z  -0.4 | same end %   5.10  +0.37 z  +1.6 | copy %   4.07  +0.31 z  +1.6 | misfit end-end  +1.25 z  +0.6 | misfit end-start  +4.06 z  +2.0
+  vs chain d=1 | end-end  19.13  -7.34 z  -3.9 | end-start 104.79  -4.80 z  -1.2 | same end %   4.57  -0.05 z  -0.4 | copy %   3.36  +0.09 z  +0.7 | misfit end-end  -6.12 z  -7.0 | misfit end-start  -5.84 z  -6.7
+  vs chain d=2 | end-end  20.21  +1.44 z  +0.9 | end-start  17.55  +1.46 z  +1.0 | same end %   4.57  -0.14 z  -0.9 | copy %   3.86  -0.10 z  -0.7 | misfit end-end  +0.19 z  +0.2 | misfit end-start  +0.87 z  +0.8
+  vs chain d=3 | end-end  19.21  -2.71 z  -1.4 | end-start  19.98  +0.60 z  +0.3 | same end %   5.06  +0.32 z  +1.8 | copy %   3.94  +0.01 z  +0.1 | misfit end-end  -2.52 z  -1.7 | misfit end-start  -0.11 z  -0.1
+  vs chain d=4 | end-end  26.51  +0.10 z  +0.0 | end-start  25.33  +1.61 z  +0.7 | same end %   5.10  +0.35 z  +1.6 | copy %   4.07  +0.15 z  +0.7 | misfit end-end  +0.77 z  +0.4 | misfit end-start  +3.12 z  +1.6
+  strongest at d=2 (seen/chain null): -key..-iin 36/24 (z 3.2), -iin..-oky 16/8 (z 3.0), -oky..-ain 14/8 (z 2.3), -ain..-chy 16/10 (z 2.0), -hdy..-key 18/12 (z 2.0), -kal..-dy 3/1 (z 2.0)
+
+generator, spelling classes: 2016 lines, 19598 words
+  vs order d=1 | end-end  45.13 +27.69 z +18.8 | end-start  93.70 +76.91 z +51.9 | same end %   3.76  -0.84 z  -5.8 | copy %   3.06  -0.77 z  -5.8 | misfit end-end +21.18 z +19.5 | misfit end-start +53.22 z +56.0
+  vs order d=2 | end-end  22.41  +3.07 z  +1.8 | end-start  17.38  -1.29 z  -0.7 | same end %   5.10  +0.48 z  +3.1 | copy %   4.29  +0.45 z  +3.0 | misfit end-end  +5.50 z  +5.0 | misfit end-start  +4.68 z  +4.0
+  vs order d=3 | end-end  20.73  -1.13 z  -0.6 | end-start  17.76  -3.44 z  -1.7 | same end %   4.90  +0.27 z  +1.6 | copy %   4.01  +0.17 z  +1.0 | misfit end-end  +2.90 z  +2.0 | misfit end-start  +0.38 z  +0.2
+  vs order d=4 | end-end  23.44  -2.95 z  -1.3 | end-start  22.96  -2.68 z  -1.1 | same end %   4.96  +0.29 z  +1.4 | copy %   4.18  +0.39 z  +2.0 | misfit end-end  -2.57 z  -1.5 | misfit end-start  +2.47 z  +1.4
+  vs chain d=1 | end-end  45.13  -5.75 z  -2.3 | end-start  93.70  -4.95 z  -1.3 | same end %   3.76  -0.11 z  -0.8 | copy %   3.06  +0.02 z  +0.2 | misfit end-end  -6.70 z  -6.8 | misfit end-start  -6.18 z  -6.2
+  vs chain d=2 | end-end  22.41  +2.19 z  +1.2 | end-start  17.38  +1.39 z  +0.9 | same end %   5.10  +0.03 z  +0.2 | copy %   4.29  +0.08 z  +0.5 | misfit end-end  -0.45 z  -0.4 | misfit end-start  +1.53 z  +1.2
+  vs chain d=3 | end-end  20.73  -1.05 z  -0.5 | end-start  17.76  -1.85 z  -1.0 | same end %   4.90  +0.12 z  +0.6 | copy %   4.01  -0.04 z  -0.2 | misfit end-end  +1.69 z  +1.1 | misfit end-start  -1.23 z  -0.8
+  vs chain d=4 | end-end  23.44  -2.51 z  -1.0 | end-start  22.96  -0.76 z  -0.3 | same end %   4.96  +0.12 z  +0.6 | copy %   4.18  +0.15 z  +0.8 | misfit end-end  -3.92 z  -1.8 | misfit end-start  +0.47 z  +0.2
+  strongest at d=2 (seen/chain null): -iin..-ain 58/44 (z 2.5), -key..-ody 21/14 (z 1.9), -kar..-ain 17/11 (z 1.9), -chy..-qol 7/4 (z 1.8), -hey..-ody 30/22 (z 1.8), -oky..-tey 9/5 (z 1.8)
+
+two-letter cipher of Latin: 2328 lines, 22591 words
+  vs order d=1 | end-end 115.36 +92.54 z +64.0 | end-start 162.43 +147.04 z +103.0 | same end %   3.47  +0.02 z  +0.2 | copy %   3.31  -0.62 z  -4.6 | misfit end-end +75.79 z +96.3 | misfit end-start +118.41 z +137.1
+  vs order d=2 | end-end  39.17 +14.82 z  +9.0 | end-start  30.71 +13.65 z  +8.4 | same end %   3.38  -0.08 z  -0.6 | copy %   3.46  -0.46 z  -2.9 | misfit end-end +17.65 z +17.0 | misfit end-start +18.46 z +15.4
+  vs order d=3 | end-end  30.27  +3.58 z  +1.8 | end-start  22.13  +2.91 z  +1.6 | same end %   3.09  -0.37 z  -2.4 | copy %   4.24  +0.28 z  +1.7 | misfit end-end  +7.09 z  +5.2 | misfit end-start +10.51 z  +8.0
+  vs order d=4 | end-end  30.12  +0.40 z  +0.2 | end-start  19.37  -3.36 z  -1.5 | same end %   3.34  -0.12 z  -0.7 | copy %   4.47  +0.50 z  +2.6 | misfit end-end  +3.44 z  +2.1 | misfit end-start  +2.20 z  +1.2
+  vs chain d=1 | end-end 115.36  -2.97 z  -0.9 | end-start 162.43  -4.11 z  -0.9 | same end %   3.47  -0.04 z  -0.3 | copy %   3.31  -0.06 z  -0.5 | misfit end-end  -5.16 z  -7.2 | misfit end-start  -5.50 z  -6.7
+  vs chain d=2 | end-end  39.17 +13.92 z  +8.6 | end-start  30.71 +13.32 z  +8.6 | same end %   3.38  -0.05 z  -0.4 | copy %   3.46  -0.60 z  -4.3 | misfit end-end +10.76 z +11.3 | misfit end-start +11.09 z +10.5
+  vs chain d=3 | end-end  30.27  +5.56 z  +3.3 | end-start  22.13  +4.80 z  +2.8 | same end %   3.09  -0.36 z  -2.4 | copy %   4.24  +0.16 z  +1.0 | misfit end-end  +3.24 z  +2.4 | misfit end-start  +5.40 z  +4.5
+  vs chain d=4 | end-end  30.12  +2.28 z  +1.1 | end-start  19.37  -1.07 z  -0.5 | same end %   3.34  -0.13 z  -0.7 | copy %   4.47  +0.34 z  +1.7 | misfit end-end  +2.83 z  +1.8 | misfit end-start  +2.11 z  +1.2
+  strongest at d=2 (seen/chain null): -ain..-iin 106/71 (z 4.8), -chy..-har 19/7 (z 4.5), -hdy..-ain 52/31 (z 4.5), -rar..-kol 8/3 (z 3.4), -eey..-tdy 35/22 (z 3.3), -eey..-har 30/18 (z 3.2)
+
+two-letter cipher of Italian: 2328 lines, 22591 words
+  vs order d=1 | end-end  84.33 +62.59 z +45.6 | end-start 137.67 +123.45 z +98.7 | same end %   3.20  -0.42 z  -3.6 | copy %   3.28  -0.35 z  -2.8 | misfit end-end +49.95 z +55.8 | misfit end-start +102.68 z +123.8
+  vs order d=2 | end-end  28.58  +5.01 z  +3.1 | end-start  27.36 +11.46 z  +8.3 | same end %   3.66  +0.04 z  +0.3 | copy %   3.44  -0.21 z  -1.5 | misfit end-end  +8.97 z  +8.5 | misfit end-start +13.49 z +13.6
+  vs order d=3 | end-end  23.92  -2.07 z  -1.1 | end-start  20.15  +2.08 z  +1.2 | same end %   3.71  +0.10 z  +0.7 | copy %   3.96  +0.31 z  +1.7 | misfit end-end  +2.25 z  +1.6 | misfit end-start  +9.16 z  +6.7
+  vs order d=4 | end-end  27.63  -1.58 z  -0.7 | end-start  22.65  +0.99 z  +0.5 | same end %   3.79  +0.19 z  +1.1 | copy %   4.12  +0.41 z  +2.0 | misfit end-end  +2.73 z  +1.7 | misfit end-start  +2.48 z  +1.3
+  vs chain d=1 | end-end  84.33  -3.08 z  -1.0 | end-start 137.67  -5.73 z  -1.6 | same end %   3.20  -0.18 z  -1.5 | copy %   3.28  +0.02 z  +0.1 | misfit end-end  -5.09 z  -6.9 | misfit end-start  -5.20 z  -6.3
+  vs chain d=2 | end-end  28.58  +6.33 z  +4.0 | end-start  27.36  +9.79 z  +6.1 | same end %   3.66  -0.06 z  -0.4 | copy %   3.44  -0.33 z  -2.3 | misfit end-end  +3.49 z  +3.5 | misfit end-start  +4.52 z  +4.0
+  vs chain d=3 | end-end  23.92  +0.18 z  +0.1 | end-start  20.15  +3.10 z  +1.9 | same end %   3.71  +0.04 z  +0.2 | copy %   3.96  +0.17 z  +1.1 | misfit end-end  +0.70 z  +0.6 | misfit end-start  +3.61 z  +2.8
+  vs chain d=4 | end-end  27.63  +0.42 z  +0.2 | end-start  22.65  +2.34 z  +1.3 | same end %   3.79  +0.11 z  +0.6 | copy %   4.12  +0.32 z  +1.7 | misfit end-end  +1.25 z  +0.8 | misfit end-start  +1.28 z  +0.8
+  strongest at d=2 (seen/chain null): -chy..-hol 23/12 (z 3.4), -ody..-edy 111/89 (z 2.7), -ain..-iin 122/98 (z 2.7), -hol..-tdy 15/9 (z 2.3), -edy..-kar 53/40 (z 2.3), -edy..-ool 74/59 (z 2.2)
+

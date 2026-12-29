@@ -34,10 +34,11 @@ What the columns mean:
 
 More results:
 - **h2 is not an artefact of the transcription.** Merging EVA's multi-stroke glyphs (ch, sh, cth, ckh, iin, ee …) into single symbols only raises h2 from 2.12 to 2.38. That is still far below every language tested.
-- **Line effect without paragraph openings** (3,770 lines that do not start a paragraph): V = 0.275 for first letters and 0.246 for last letters. When the words are shuffled among the lines of the same page, V is at most 0.040 in 20 runs.
-  - 16.0% of line-final words end in *m*, against 1.0% mid-line.
-  - 7.4% of line-initial words start with *p*, against 0.4% mid-line.
-  - 75% of paragraph-first lines open with a gallows glyph, against 18% of other lines.
+- **Line effect without paragraph openings** (3,304 lines that do not start a paragraph; corrected in Round 53): V = 0.245 for first letters and 0.243 for last letters. When the words are shuffled among the lines of the same page, V is at most 0.038 in 20 runs.
+  - 15.3% of line-final words end in *m*, against 1.0% mid-line.
+  - Line-initial words favour *y* (17.5% against 3.7% mid-line), *d* (18.4% against 7.6%) and *t* (6.7% against 1.9%).
+  - *p* marks paragraphs, not lines: it opens only 1.3% of these lines (0.2% mid-line), while *p* or *f* opens 48% of paragraph-first lines.
+  - 82% of paragraph-first lines open with a gallows glyph, against 9% of other lines.
 - **Word grammar:** one 10-slot regular expression accounts for 83% of all word tokens.
 - **Sections:** vocabulary splits first by Currier language A/B, and only second by subject. Herbal-B is closer to balneo-B (JSD 0.50) and to text-B (0.44) than to herbal-A (0.64). Within one scribe and one dialect (hand 1, Currier A), herbal and pharma differ (0.55) more than early and late herbal pages do (0.45).
 - **Labels:** 431 of the 837 label words occur nowhere else in the manuscript.
@@ -252,10 +253,11 @@ Decoded samples from the test pages:
 
 ## Round 8: line-position rules (`analysis/python_legacy/linepos.py`, `analysis/results/linepos_runs.txt`)
 
-The hypothesis: the key depends on where a word sits in its line, as a cipher with edge rules or edge padding would need. That fits the strong line effects measured in Round 1: line-final *-m*, line-initial *p*, paragraph-initial gallows.
+The hypothesis: the key depends on where a word sits in its line, as a cipher with edge rules or edge padding would need. That fits the strong line effects measured in Round 1: line-final *-m*, line-initial *y*, *d* and *t*, paragraph-initial gallows.
 - **Four position classes:** first word of a paragraph, first word of any other line, last word of a line, and everything else. They are taken from the transcription's line and paragraph marks.
 - **Every unit in an edge word is tagged with its class**, so the solver can give it its own letter. This is the Round 4b solver unchanged.
-- **Edge words are frequent:** Voynich B is 10.3% line-first, 10.7% line-last and 0.5% paragraph-first; A is 12.7%, 13.8% and 1.2%.
+- **Edge words are frequent:** Voynich B is 8.6% line-first, 10.7% line-last and 2.1% paragraph-first; A is 11.8%, 13.8% and 2.1%.
+- **Rerun in Round 53.** The first version missed two thirds of the paragraph starts. The shares above and the table below are from the corrected Rust run; the result is the same.
 - **Known-answer ciphers** are laid out in Voynich B's own lines, with the standard table for middle words and a random table for each edge class.
 
 **A trap, found and fixed.** The first run scored word order the usual way, by shuffling words freely within the page. With tags that is unfair: the tags travel with the words, which breaks the layout of classes (a line-last word normally precedes a line-first word). A key can exploit that layout without any meaning. Two signs showed it:
@@ -266,21 +268,21 @@ The fair null shuffles words only among slots of the same class. That keeps the 
 
 | text | unit rule | free shuffle | **class-preserving shuffle** |
 |---|---|---|---|
-| known Latin glyph cipher with edge tables | glyph, tagged | +1.22 (untagged solve: +0.72) | **+1.22**, readable Caesar |
-| known Italian two-letter cipher with edge tables | start+ending, tagged | +1.64 (untagged solve: +0.07, failed) | **+1.64**, readable Dante |
-| nonsense, self-citation (own lines) | glyph / start+ending | +0.04 / +0.09 | **+0.000 / +0.007** |
-| **Voynich B** Latin / Italian / German | start+ending, tagged | +0.44 / +0.15 / +0.41 | **−0.013 / +0.036 / +0.011** |
-| **Voynich A** Latin / Italian | start+ending, tagged | +0.25 / +0.14 | **+0.025 / +0.035** |
-| **Voynich B** Latin / Italian / German | glyph, tagged | +0.04 / +0.16 / +0.14 | **+0.004 / +0.109 / +0.098** |
-| **Voynich A** Latin / Italian | glyph, tagged | +0.11 / +0.13 | **+0.071 / +0.076** |
+| known Latin glyph cipher with edge tables | glyph, tagged | +1.22 (untagged solve: +0.65) | **+1.24**, readable Caesar |
+| known Italian two-letter cipher with edge tables | start+ending, tagged | +1.65 (untagged solve: +0.06, failed) | **+1.65**, readable Dante |
+| nonsense, self-citation (own lines) | glyph / start+ending | +0.03 / +0.16 | **+0.003 / +0.011** |
+| **Voynich B** Latin / Italian / German | start+ending, tagged | +0.40 / +0.11 / +0.42 | **−0.005 / +0.022 / +0.006** |
+| **Voynich A** Latin / Italian | start+ending, tagged | +0.42 / +0.11 | **+0.017 / +0.008** |
+| **Voynich B** Latin / Italian / German | glyph, tagged | +0.11 / +0.15 / +0.07 | **+0.058 / +0.114 / +0.030** |
+| **Voynich A** Latin / Italian | glyph, tagged | +0.11 / +0.11 | **+0.072 / +0.052** |
 
 **Result: no line-position decipherment.**
 - The known position ciphers break, and they keep their full signal under the fair null.
 - The jump in Voynich's word-order signal under tags came from layout and disappears under the fair null, as it does for nonsense.
-- What is left, +0.004 to +0.11 under the glyph rule, is the same as Voynich's untagged glyph runs in Round 4b (+0.03 to +0.11). This is its familiar weak word-order consistency, 10 to 15 times below a broken cipher.
+- What is left, +0.03 to +0.11 under the glyph rule, is the same as Voynich's untagged glyph runs in Round 4b (+0.03 to +0.11). This is its familiar weak word-order consistency, 10 to 15 times below a broken cipher.
 - All decodes are syllable soup, for example *"gnecelsiulititituscoviteteteritetum…"* (B, Latin).
 
-The layout signal itself is large for Voynich: +0.44 against +0.09 for nonsense under the free shuffle. Its line edges are far more regular than the generator's. That is the Round 1 line effect again, a property of the writing system, not of a message.
+The layout signal itself is large for Voynich: up to +0.42 against +0.16 for nonsense under the free shuffle (+0.44 against +0.09 in the first version). Its line edges are far more regular than the generator's. That is the Round 1 line effect again, a property of the writing system, not of a message.
 
 ## Round 9: nulls at line edges (`analysis/python_legacy/nulls.py`, `analysis/results/nulls_runs.txt`)
 
@@ -306,6 +308,8 @@ The known-answer ciphers are laid out in Voynich B's lines:
 | **Voynich A, Latin** | N1 / N2 | glyph | +0.049 / +0.053 (no rule: +0.055) |
 | **Voynich A, Latin** | N1 / N2 | start+ending | +0.044 / +0.044 (no rule: +0.006) |
 
+(Rerun in Round 53 with the corrected paragraph marks: identical scores, because both rules treat line starts and paragraph starts alike.)
+
 **Result: no decipherment.** Removing edge padding leaves Voynich where it was: +0.001 to +0.106 against +1.2 to +1.65 for the padded known ciphers. The highest, B Latin N2 at +0.106, is within the single-run spread seen in Round 6 (+0.02 to +0.10 for the same text). Dictionary hits stay at nonsense level, and the decodes are syllable soup, for example *"mimaentutenenuceseresemiseretaadimite…"*.
 
 ## Round 10: solver-chosen nulls (`analysis/python_legacy/nullsolve.py`, `analysis/results/nullsolve_runs.txt`)
@@ -318,18 +322,20 @@ The key may map any unit type in an edge word (line-first, paragraph-first, line
 
 | text | unit rule | nulls chosen (share of edge tokens) | word-order gain, no nulls → with nulls |
 |---|---|---|---|
-| known Latin glyph cipher with null gallows and *m* | glyph, tagged | 17%; finds *m@line-end*, *p f t k@line-start* (8 of 9 true null types) and 4 false ones | **+1.04 → +1.17**, readable Caesar |
-| known Italian two-letter cipher with filler edge words | start+ending, tagged | 7% | **+1.13 → +1.16**, readable Dante (tags alone already isolate the fillers) |
-| nonsense, self-citation | glyph / start+ending | 6% / 2% | −0.001 → +0.003 / +0.004 → −0.006 |
-| **Voynich B, Latin** | glyph / start+ending | **21%** / 4% | +0.003 → +0.085 / −0.006 → +0.043 |
-| **Voynich B, Italian** | glyph / start+ending | **17%** / 2% | +0.108 → +0.072 / +0.020 → +0.025 |
-| **Voynich A, Latin** | glyph / start+ending | 10% / 7% | +0.069 → +0.058 / +0.028 → +0.006 |
+| known Latin glyph cipher with null gallows and *m* | glyph, tagged | 18%; finds all nine true null types (*m@line-end*, *p f t k* at line and paragraph starts) and no false ones | **+1.05 → +1.19**, readable Caesar |
+| known Italian two-letter cipher with filler edge words | start+ending, tagged | 10% | **+1.14 → +1.17**, readable Dante (tags alone already isolate the fillers) |
+| nonsense, self-citation | glyph / start+ending | 33% / 2% | −0.005 → +0.001 / +0.014 → +0.007 |
+| **Voynich B, Latin** | glyph / start+ending | 12% / 4% | +0.054 → +0.048 / +0.003 → +0.007 |
+| **Voynich B, Italian** | glyph / start+ending | 19% / 2% | +0.117 → +0.127 / +0.027 → +0.029 |
+| **Voynich A, Latin** | glyph / start+ending | 16% / 3% | +0.077 → +0.049 / +0.011 → +0.003 |
+
+The table is from the Round 53 rerun, with the paragraph starts read properly.
 
 **Result: no decipherment.**
 - **The machine works.** On the padded Latin cipher the null rule finds the real padding glyphs and the decode improves.
-- **Voynich stays put.** With its chosen nulls it stays at +0.006 to +0.085, 14 to 200 times below the known ciphers, and its decodes are syllable soup.
+- **Voynich stays put.** With its chosen nulls it stays at +0.003 to +0.127, at least 9 times below the known ciphers, and its decodes are syllable soup.
 
-**One structural finding.** Under the glyph rule the key nulls 17–21% of Voynich B's edge tokens, against 6% for nonsense, almost all in line-last words (*ch, ckh, cth, d, e, ee…@line-end*). Line-last words fit any letter key worse than other words do. Dropping them reveals no text. That points to a writing-system convention at the line end, such as abbreviation or truncation, rather than nulls hiding a message.
+**One finding withdrawn (Round 53).** The first version said the key nulls far more of Voynich B's edge tokens than of the nonsense's (17–21% against 6%), and read that as a writing convention at the line end. In the Rust runs the nonsense loses 33%, more than Voynich's 12–19%. So the share of nulls says nothing about Voynich. The line-end convention itself stands on Rounds 1, 11 and 49.
 
 ## Round 11: are line-last words abbreviated? (`analysis/python_legacy/abbrev.py`, `analysis/results/abbrev_out.txt`)
 
@@ -369,7 +375,7 @@ So **line-final *-am* is a line-end form of the *a-* endings**: same stems, a di
 
 **What it means for the question:**
 - **It does not decide meaning.** A line-end variant is a property of the writing system.
-- **It matters for any decipherment.** If *-ar*, *-aiin* and *-al* carry different values, line-final *-am* merges them, and a key cannot read it back. That explains why every key in Rounds 8–10 fitted line-last words worst.
+- **It matters for any decipherment.** If *-ar*, *-aiin* and *-al* carry different values, line-final *-am* merges them, and a key cannot read it back. (An earlier version added that every key in Rounds 8–10 fitted line-last words worst; the Round 53 rerun does not support that.)
 
 ## Round 12: decipher with line-final -am read as an a-ending (`analysis/python_legacy/amfix.py`, `analysis/results/amfix_runs.txt`)
 
@@ -400,18 +406,18 @@ This round only counts. The measure is excess mutual information over a shuffled
 
 | text | last glyph → first glyph: inside / across | last 2 → first 2 | whole word → word |
 |---|---|---|---|
-| **Voynich B** | **0.238 / 0.023** | **0.280 / 0.032** | 0.058 / 0.012 |
-| **Voynich A** | **0.152 / −0.003** | **0.112 / 0.016** | 0.014 / −0.000 |
-| Voynich B, line-edge forms undone (no edge gallows; *-am/-om* restored) | 0.229 / 0.014 | 0.301 / 0.007 | 0.049 / 0.016 |
+| **Voynich B** (corrected, Round 53) | **0.238 / 0.005** | **0.255 / 0.007** | 0.057 / 0.010 |
+| **Voynich A** (corrected) | **0.089 / −0.001** | **0.134 / 0.015** | 0.036 / −0.002 |
+| Voynich B, line-edge forms undone (no edge gallows; *-am/-om* restored; corrected) | 0.309 / 0.006 | 0.280 / 0.000 | 0.047 / 0.014 |
 | Caesar wrapped at 56 characters (prose, breaks fall anywhere) | 0.045 / 0.021 | 0.135 / 0.152 | 0.053 / 0.065 |
 | Dante wrapped at 56 characters | 0.147 / 0.129 | 0.349 / 0.295 | 0.214 / 0.195 |
 | **Dante by his own verse lines** | **0.151 / 0.022** | **0.396 / 0.031** | 0.310 / 0.024 |
 | nonsense, self-citation (own lines) | 0.014 / 0.002 | 0.034 / 0.043 | 0.026 / 0.018 |
 
 **Result: a Voynich line is a unit of composition.**
-- **The break cuts the link.** Inside a line, the end of a word strongly predicts the start of the next (the known word-junction rule). Across a line break that link drops to a tenth or less.
+- **The break cuts the link.** Inside a line, the end of a word strongly predicts the start of the next (the known word-junction rule). Across a line break it all but vanishes (0.005 of 0.238 bits in B). The first version of this table said "a tenth", because it counted most paragraph starts as ordinary line breaks (Round 53).
 - **Prose wrapped at random keeps it.** Its across-break link is 0.8 to 1.2 times its inside link.
-- **Text written line by line loses it.** Dante set out in his own verse lines drops to a seventh, exactly like Voynich.
+- **Text written line by line loses it.** Dante set out in his own verse lines drops to a seventh; Voynich drops further.
 - **The edge forms do not cause this.** Undoing the line-edge forms (edge gallows, *-am*, *-om*) leaves the drop in place.
 
 This matches Currier's old observation that the line behaves as a functional unit. The text was composed or generated line by line, as verse, list entries, table rows, or a procedure that restarts each line. It was not written as running prose that wraps where the page ends.
@@ -421,7 +427,7 @@ This does not decide meaning: verse and lists carry meaning, and a line-wise gen
 - **A nonsense generator** must reproduce a strong word-junction rule inside lines (Voynich 0.24 bits) that resets at each break. The self-citation generator from Round 3 reaches only 0.014.
 
 **Line starts, mirroring the line-end *-am*:**
-- **Line-first *p-* and *t-* are overused:** B 12.3% and 10.0% of line-first words against 0.6% and 1.7% mid-line; A 5.3% and 9.1%.
+- **Line-first *p-* and *t-* are overused:** B 12.3% and 10.0% of line-first words against 0.6% and 1.7% mid-line; A 5.3% and 9.1%. These counts include paragraph starts, and Round 53 shows that *p-* belongs there: on lines that do not start a paragraph it is rare. *t-* is overused on ordinary lines too.
 - **But they substitute no single onset.** What follows them matches no one mid-line onset clearly (cosine 0.29–0.68), unlike *-am*'s 0.94. Line-initial gallows are an added or variant onset, not a positional form of one other onset.
 - **Line-final *-om*** in B (41 words) shares its stems with mid-line *-or / -oiin / -ol* (0.84 / 0.82 / 0.75). It is the *o-* counterpart of *-am*. In A (49 words) the match is unclear.
 
@@ -436,13 +442,13 @@ The 12 zodiac pages carry 296 nymph labels, about 30 per month: 15 on each half-
 
 ## Round 15: the line conventions belong to every scribe (`analysis/python_legacy/hands.py`, `analysis/results/hands_out.txt`)
 
-Scribes are taken from the transcription's hands (Davis), using paragraph text only. Hand 4 writes mostly labels and circles and has too little paragraph text.
+Scribes are taken from the transcription's hands (Davis), using paragraph text only. Hand 4 writes mostly labels and circles and has too little paragraph text. The junction column was corrected in Round 53. The *p-* column includes paragraph starts, where most of the *p-* sits.
 
 | hand | Currier | words | junction link inside line / across break | line-first *p-* / mid-line | line-last *-am* / mid-line |
 |---|---|---|---|---|---|
-| 1 | A | 10,481 | 0.141 / −0.001 | 5.4% / 0.4% | 6.5% / 0.9% |
-| 2 | B | 10,800 | 0.287 / 0.012 | 10.2% / 0.4% | 11.6% / 0.5% |
-| 3 | B | 10,908 | 0.221 / 0.038 | 14.8% / 0.7% | 19.6% / 0.5% |
+| 1 | A | 10,481 | 0.166 / −0.005 | 5.4% / 0.4% | 6.5% / 0.9% |
+| 2 | B | 10,800 | 0.296 / 0.007 | 10.2% / 0.4% | 11.6% / 0.5% |
+| 3 | B | 10,908 | 0.217 / −0.009 | 14.8% / 0.7% | 19.6% / 0.5% |
 | 5 | B | 873 | (too few lines to measure) | 12.1% / 0.3% | 16.5% / 0.9% |
 
 **Result: the line-unit effect and both line-edge forms appear in every scribe's hand, A and B alike.** Only their strength varies; hand 3 uses *-am* most. They are rules of the writing system, shared across scribes, not one copyist's habit. A meaningful script or a shared generating procedure would both produce that, so it does not decide meaning. It does rule out explaining the line effects as one scribe's quirk.
@@ -678,28 +684,32 @@ This round only counts; there is no solver.
 - **The null** shuffles each page's words among its lines and keeps each line's word count.
 - **Controls:** Caesar and Dante wrapped at 56 characters; Caesar cut into Voynich B's word counts with no regard to width; and the self-citation nonsense in its own lines.
 
-**1. Lines are fitted to the space, and the fitting is done at the end of the line.**
+*The Voynich figures in this round were corrected in Round 53. The first version counted most paragraph-last lines, which end early, as full lines, and most paragraph-first lines as ordinary ones.*
+
+**1. Lines are fitted to the space, most of all at the end of the line.**
 
 | text | line-width variance, real / null | words per line vs mean word length | first word, narrowest → widest third | last word, narrowest → widest third |
 |---|---|---|---|---|
-| Voynich B | 0.72 | −0.42 (null 0.00) | 5.55 → 5.31 | **5.30 → 4.01** |
-| Voynich A | 0.64 | −0.49 | 5.55 → 4.99 | **5.19 → 4.16** |
+| Voynich B | 0.48 | −0.59 (null 0.01) | 6.01 → 5.15 | **5.17 → 3.86** |
+| Voynich B, without paragraph-first lines | – | – | 5.65 → 4.94 | **5.05 → 3.77** |
+| Voynich A | 0.56 | −0.53 | 5.67 → 5.00 | **5.17 → 4.09** |
+| Voynich A, without paragraph-first lines | – | – | 5.51 → 4.67 | **5.19 → 4.12** |
 | Caesar, wrapped | 0.06 | −0.91 | 8.89 → 5.38 | 7.94 → 4.07 |
 | Dante, wrapped | 0.05 | −0.93 | 6.33 → 3.43 | 5.17 → 2.53 |
 | Caesar in B's word counts | 0.98 | +0.07 | 6.06 → 5.79 | 6.01 → 6.00 |
 | nonsense, own lines | 1.00 | +0.01 | 5.16 → 5.29 | 5.30 → 5.21 |
 
 The last two columns sort lines into thirds by how wide the words between the first and last word are, relative to the page.
-- **Lines adapt to the space, but loosely.** Voynich lines with more words have shorter words, and line widths vary less than chance (0.64–0.72 of the null). Wrapped prose is much tighter (0.05–0.06); text cut with no regard to width shows nothing.
-- **Only the last word adapts.** In wrapped prose the first and last words both shrink when the middle is wide: the whole line shares one width. In Voynich the first word hardly changes (−0.24 glyphs in B), while the last word shrinks by 1.0–1.3 glyphs.
-- **So the scribe fits the end of each line to the room left.**
+- **Lines adapt to the space, but loosely.** Voynich lines with more words have shorter words, and line widths vary less than chance (0.48–0.56 of the null). Wrapped prose is much tighter (0.05–0.06); text cut with no regard to width shows nothing.
+- **The last word adapts most, but not alone.** In wrapped prose the first and last words both shrink when the middle is wide: the whole line shares one width. In Voynich B the last word shrinks by 1.3 glyphs and the first by 0.7–0.9; in A by 1.1 and 0.7–0.8. The first version said the first word hardly changes; that was an artefact of the paragraph-mark error.
+- **So the scribe fits the line to the room left, above all its last word.**
 
 **2. The paragraph's first line is its own class, and not only because of p and f.**
 - **The test:** the distance (JSD) between the word forms of first lines (words 2 onwards) and of all other lines, against random line sets of the same size from the same pages.
-- **As written:** z = +16.1 in B and +13.1 in A.
-- **Reading p as k and f as t barely helps:** z = +13.4 and +7.9.
-- **Gallows at a glance:** 24.5% of first-line words (2 onwards) contain *p* or *f*, against 4.0% elsewhere in B (A: 22.9% against 2.4%). Their *k*/*t* share drops (35.8% against 49.0%), but the share with any gallows rises (58.6% against 52.7%).
-- **Why the mapping doesn't help:** the read-as-k forms that stand out are *okchedy*, *qokchedy*, *okchdy*, *ykchdy* and *otchedy*. These forms are rare elsewhere, because *p* and *f* sit before *ch*, where *k* and *t* seldom do.
+- **As written:** z = +26.3 in B and +16.6 in A.
+- **Reading p as k and f as t barely helps:** z = +22.1 and +9.6.
+- **Gallows at a glance:** 18.2% of first-line words (2 onwards) contain *p* or *f*, against 1.2% elsewhere in B (A: 19.5% against 1.3%). Their *k*/*t* share drops (45.6% against 49.3%; A: 30.5% against 43.1%), but the share with any gallows rises (62.7% against 50.4%).
+- **Why the mapping doesn't help:** the read-as-k forms that stand out are *okchedy* (48 times, 8 times its share elsewhere), *qokchedy*, *okchdy*, *ykchdy* and *qotchedy*. These forms are rare elsewhere, because *p* and *f* sit before *ch*, where *k* and *t* seldom do.
 - **So *p* and *f* are not ornamental *k* and *t* in the same words.** The top line uses a different stock of word forms.
 - **Possible readings:** a heading or register in a real text, or a line-start rule in a generator.
 
@@ -711,16 +721,16 @@ The last two columns sort lines into thirds by how wide the words between the fi
   - Words whose stem takes *-edy/-ey* mid-line fall only to 0.70× at line end, while *-edy/-ey* words themselves fall to 0.44×.
   - In B, *ch-* and *sh-* keep their *-edy* at line end (*ch-*: 36% → 36%; *sh-*: 42% → 48%).
   - The *q/o*-gallows stems swap endings: *qok-* goes from mostly *-eedy/-edy/-ain/-eey* mid-line to mostly *-y* (23%) and *-am* (17%) at line end. *ok-*, *ot-* and *qot-* move to *-am* and *-y* the same way.
-- **Room left drives part of it.** As the line fills up (narrowest → widest middle third):
-  - the last word's *-edy/-ey* share falls from 18.7% to 8.4% in B (A: 5.4% to 1.1%);
-  - *-y* rises from 17.4% to 23.0%, and *-am* from 9.6% to 15.5%;
-  - the first word's *-edy/-ey* share stays at 23–29%.
-- **Part of it is a fixed convention.** Even in the emptiest lines, the last word carries *-am* 24 times more often than a mid-line word (9.6% against 0.4%), and *-edy/-ey* less often.
+- **Room left drives a small part of it.** From the narrowest to the widest middle third:
+  - the last word's *-edy/-ey* share falls from 12.0% to 8.7% in B (A: 3.5% to 1.4%), and its *-y* rises from 18.3% to 25.0% (A: 18.4% to 24.1%);
+  - *-am* does not rise with fullness in B (15.5%, 16.8%, 12.9%), and only slightly in A (5.2% to 7.3%). The first version said it rises from 9.6% to 15.5% in B. That came from paragraph-last lines, which end early and rarely take *-am*, being counted as emptier full lines;
+  - the first word's *-edy/-ey* share stays at 25–28%.
+- **Most of it is a fixed convention.** Even in the emptiest lines, the last word of B carries *-am* in 15.5% of cases against 0.4% mid-line, and *-edy/-ey* less often.
 
 **What it means for the question:**
-- **The scribe adapts the line end in two ways:** a fixed line-end ending convention (*-am*, *-y*), applied more often when space runs short.
+- **Two things happen at the line end:** a fixed ending convention (*-am*, *-y*), and shorter words when space runs short. The *-am* itself does not depend on the space left (Rounds 50 and 53).
 - **This does not decide meaning.** Latin scribes shortened line-final words with abbreviation signs when space ran out (Round 47: one of 21 manuscripts does this, at a quarter of Voynich's strength at most), and a cipher with variant spellings or a generator could do the same.
-- **It is a further constraint on any decipherment.** Line-final endings partly encode the space left on the line rather than the text. A key has to read *-am* and *-y* at line end as variants of longer endings.
+- **It is a further constraint on any decipherment.** Line-final endings partly encode the place on the line rather than the text. A key has to read *-am* and *-y* at line end as variants of longer endings.
 
 ## Round 25: decipher with the paragraph's whole first line as its own class (`rust/solver` `firstline`, `analysis/results/firstline_runs.txt`)
 
@@ -730,15 +740,17 @@ Round 24 found that a paragraph's first line uses its own word forms. This round
 
 | text | glyph | two letters per word |
 |---|---|---|
-| known Latin / Italian cipher, tagged | **+1.154** | **+1.633** |
-| the same, tags ignored | +0.677 | +0.048 |
+| known Latin / Italian cipher, tagged | **+1.207** | **+1.585** |
+| the same, tags ignored | +0.500 | +0.045 |
 | nonsense | +0.006 | −0.001 |
-| Voynich B (Latin / Italian / German) | +0.058 / +0.071 / +0.084 | +0.126 / +0.032 / +0.046 |
-| Voynich A (Latin / Italian) | +0.050 / +0.072 | −0.015 / +0.005 |
+| Voynich B (Latin / Italian / German) | +0.104 / +0.094 / +0.023 | +0.015 / +0.031 / +0.013 |
+| Voynich A (Latin / Italian) | +0.085 / +0.056 | +0.027 / −0.024 |
+
+The table is from the Round 53 rerun. The first version gave most first lines no tag of their own, because it missed two thirds of the paragraph starts, so this round only now tests what it set out to test.
 
 **Result: no decipherment.**
 - **The tags matter for a real cipher.** Without them the known ciphers are mostly not broken.
-- **Voynich stays where it was in Round 8,** at most 8% of the known ciphers' gain, inside the single-run spread of Round 16.
+- **Voynich stays where it was in Round 8,** at most 9% of the known ciphers' gain, inside the single-run spread of Round 16.
 - **The first line's own vocabulary is not a separate cipher table** of Latin, Italian or German under these designs.
 
 ## Round 26: the homophonic two-letter cipher, retried with more search (`rust/solver` `homophonic`, `analysis/results/homophonic_runs.txt`, `homophonic_voynich_runs.txt`)
@@ -1327,25 +1339,25 @@ Rounds 11 and 24 found that Voynich's line ends follow their own rules. Line-fin
 
 | text | line-width variance, real / null | first word, narrowest → widest third | last word, narrowest → widest third | commonest line-end ending, share of last words vs mid-line | last word + next first word = a word of the text, real vs null |
 |---|---|---|---|---|---|
-| Voynich B | 0.49 | 5.80 → 5.23 | **5.32 → 3.97** | ***-am* 16.3% vs 0.5%** | 1.7% vs 1.2% |
-| Voynich A | 0.52 | 5.65 → 4.96 | 5.23 → 4.14 | *-am* 7.3% vs 1.0% | 1.3% vs 1.6% |
-| CREMMA, all 21 manuscripts | 0.16 | 5.00 → 2.88 | 5.27 → 3.25 | *-es* 2.3% vs 1.3% | **8.2% vs 1.2%** |
+| Voynich B (corrected, Round 53) | 0.37 | 6.03 → 5.13 | **5.20 → 3.82** | ***-am* 17.3% vs 0.5%** | 2.0% vs 1.4% |
+| Voynich A (corrected) | 0.50 | 5.71 → 4.97 | 5.20 → 4.11 | *-am* 7.5% vs 1.0% | 1.4% vs 1.4% |
+| CREMMA, all 21 manuscripts | 0.16 | 5.00 → 2.88 | 5.27 → 3.25 | *-es* 2.3% vs 1.3% | **8.2% vs 1.4%** |
 | CREMMA, 15th century (7) | 0.16 | 5.50 → 2.88 | 5.71 → 3.86 | *-̃s* 1.2% vs 0.5% | **5.4% vs 0.7%** |
 | CREMMA, medical (5) | 0.19 | 5.03 → 2.99 | 5.39 → 3.14 | about 1% vs 0.4% for any ending | **8.9% vs 0.4%** |
 
 The thirds sort lines by how wide the words between the first and last word are, relative to the page, as in Round 24. The last column joins each line's last word to the next line's first word and asks whether the result is a word used elsewhere in the same text. The null joins it to the first word of a random line on the same page. This misses most split words, since a split word must also occur whole in the same short text, so the CREMMA rate is a lower bound.
 
 **What the scribes do:**
-- **They fill the width much more tightly** (0.11–0.19 of the null, against 0.49–0.52 for Voynich).
-- **They fit the whole line, not its end.** The first word shrinks with a full line as much as the last word does, by about 2 letters each, as in wrapped modern prose (Round 24). In Voynich the first word barely changes (−0.6 glyphs in B), while the last shrinks by 1.4.
-- **Their main tool is breaking words over the line.** In 12 of 21 manuscripts a line's last word plus the next line's first word forms a known word far more often than chance: 4–13% of line pairs against 0–1%. Most of the others, among them the verse texts (Priapea, Prudentius and Tibullus), show none. In Voynich it is at chance (+0.5 and −0.3 points). Voynich words are never broken at the line end, to the precision of this test.
+- **They fill the width much more tightly** (0.11–0.19 of the null, against 0.37–0.50 for Voynich).
+- **They fit the whole line, not its end.** The first word shrinks with a full line as much as the last word does, by about 2 letters each, as in wrapped modern prose (Round 24). In Voynich the adjustment is smaller and leans to the end: the first word shrinks by 0.9 glyphs in B and 0.7 in A, the last by 1.4 and 1.1.
+- **Their main tool is breaking words over the line.** In 12 of 21 manuscripts a line's last word plus the next line's first word forms a known word far more often than chance: 4–13% of line pairs against 0–1%. Most of the others, among them the verse texts (Priapea, Prudentius and Tibullus), show none. In Voynich it is at chance (+0.7 and +0.1 points). Voynich words are never broken at the line end, to the precision of this test.
 - **Abbreviating at the line end is not the general habit** (of these Latin scribes; vernacular scribes do it twice as often, Round 49). Pooled, last words are abbreviated less often than mid-line words: 52% against 61%, and in the medical manuscripts 59% against 70%. In the 15th-century group they are abbreviated about as often (32.5% against 32.8%), a little more when the line is full (30% → 37%).
-- **But one scribe does it.** In a 15th-century Donatus commentary (Laur. Plut. 53.09), 23% of last words are abbreviated against 2% elsewhere, rising from 20% to 29% as the line fills. Examples are *dic̃*, *obloquẽ*, *insciẽs*. That is a real line-end abbreviation habit, the same kind of thing as Voynich's *-am*. It is weaker, though: its commonest line-end form, *-ẽ*, is 4.9% of last words, against 16.3% for Voynich B's *-am*. No ending in any of the 21 manuscripts is anywhere near as dominant at the line end as *-am*.
+- **But one scribe does it.** In a 15th-century Donatus commentary (Laur. Plut. 53.09), 23% of last words are abbreviated against 2% elsewhere, rising from 20% to 29% as the line fills. Examples are *dic̃*, *obloquẽ*, *insciẽs*. That is a real line-end abbreviation habit, the same kind of thing as Voynich's *-am*. It is weaker, though: its commonest line-end form, *-ẽ*, is 4.9% of last words, against 17.3% for Voynich B's *-am*. No ending in any of the 21 manuscripts is anywhere near as dominant at the line end as *-am*.
 
 **Result.**
-- **Voynich's line ends are not like these scribes' line ends.** Voynich's lines are looser. Its whole adjustment is in the last word, and its words are never broken over a line. Medieval Latin scribes break words all the time, adjust the whole line, and mostly do not abbreviate more at the line end.
+- **Voynich's line ends are not like these scribes' line ends.** Voynich's lines are looser. Its adjustment is smaller and leans to the last word, and its words are never broken over a line. Medieval Latin scribes break words all the time, adjust the whole line, and mostly do not abbreviate more at the line end.
 - **The "scribe abbreviating at the line end" explanation of *-am* is weaker than Round 24 assumed.** The habit exists (one manuscript in 21), but at a quarter of Voynich's strength at most, and alongside word-breaking, which Voynich lacks.
-- **What fits Voynich better** is a writer who treats each word as an unbreakable unit and fits the line by choosing the last word's form. That suits whole-word code groups, generated words, or a script whose words are not split. It does not decide meaning.
+- **What fits Voynich better** is a writer who treats each word as an unbreakable unit and fits the line by choosing shorter words, most of all at its end. That suits whole-word code groups, generated words, or a script whose words are not split. It does not decide meaning.
 - **Limits:** Latin only, 21 manuscripts with about 5 pages each, no herbal, and no vernacular texts.
 
 ## Round 48: null words dropped in token by token, inside the two-letters-per-word cipher (`rust/solver` `wordnulls`; `analysis/results/wordnulls_runs.txt`, `wordnulls_r32_runs.txt`)
@@ -1379,8 +1391,8 @@ Round 47 used 21 Latin manuscripts. This round adds CATMuS Medieval (CC BY 4.0, 
 
 | text (prose unless said) | lines | width variance real / null | first word, narrow → wide | last word, narrow → wide | abbreviated, mid-line / last word | strongest line-end ending: last words vs mid-line |
 |---|---|---|---|---|---|---|
-| **Voynich B** | 2,150 | 0.48 | 5.80 → 5.23 | 5.32 → 3.97 | — | ***-am* 16.3% vs 0.5% (+15.8 points)** |
-| Voynich A | 1,294 | 0.52 | 5.65 → 4.96 | 5.23 → 4.14 | — | *-am* 7.3% vs 1.0% (+6.3) |
+| **Voynich B** (corrected, Round 53) | 1,935 | 0.37 | 6.03 → 5.13 | 5.20 → 3.82 | — | ***-am* 17.3% vs 0.5% (+16.9 points)** |
+| Voynich A (corrected) | 1,246 | 0.50 | 5.71 → 4.97 | 5.20 → 4.11 | — | *-am* 7.5% vs 1.0% (+6.5) |
 | Latin | 26,297 | 0.20 | 5.76 → 3.45 | 6.03 → 3.65 | 43.5% / 41.7% | +0.6 |
 | Castilian | 30,825 | 0.12 | 5.61 → 2.82 | 5.41 → 2.78 | 27.4% / 26.5% | +1.6 |
 | French | 24,005 | 0.13 | 5.22 → 2.83 | 5.81 → 3.39 | **9.8% / 19.2%** | +1.8 |
@@ -1395,9 +1407,9 @@ Round 47 used 21 Latin manuscripts. This round adds CATMuS Medieval (CC BY 4.0, 
 The "strongest line-end ending" is the word ending (last two signs) whose share among line-final words most exceeds its share mid-line, in percentage points.
 
 **What the larger sample adds:**
-- **The width findings of Round 47 hold in every language.** Lines are filled tightly (0.08–0.24 of the null, against 0.48–0.52 for Voynich). The first word shrinks with a full line as much as the last word does, by 2–3 letters each. Voynich's first word barely shrinks.
+- **The width findings of Round 47 hold in every language.** Lines are filled tightly (0.08–0.24 of the null, against 0.37–0.50 for Voynich; the loosest single prose manuscripts reach 0.40, so Voynich B is at the loose end of what scribes do, not outside it). The first word shrinks with a full line as much as the last word does, by 2–3 letters each. Voynich's first word shrinks by 0.7–0.9, its last by 1.1–1.4.
 - **Vernacular scribes do abbreviate at the line end.** In French, Italian, Catalan and Navarrese, the last word is abbreviated about twice as often as a mid-line word, for example 9.8% against 19.2% in French. Latin and Castilian scribes do not do this (41.7% against 43.5%; 26.5% against 27.4%), which matches Round 47's Latin result. This corrects Round 47's "not their general habit", which holds for Latin only.
-- **No prose scribe has a line-end ending as strong as Voynich's *-am*.** Among the 171 manuscripts with 200 or more lines, the strongest prose cases are +10.4 points (a Middle Dutch manuscript breaking words with a hyphen) and +8.7 (a 15th-century Latin incunable, Mazarine Inc. 59, with *-io*). Voynich B's *-am* is +15.8.
+- **No prose scribe has a line-end ending as strong as Voynich's *-am*.** Among the 171 manuscripts with 200 or more lines, the strongest prose cases are +10.4 points (a Middle Dutch manuscript breaking words with a hyphen) and +8.7 (a 15th-century Latin incunable, Mazarine Inc. 59, with *-io*). Voynich B's *-am* is +16.9.
 - **What does reach Voynich's strength:**
   - rhyme and assonance in verse: −*ee* 32.5% (BnF fr. 12563), −*nt* 32.0% (Vatican Reg. lat. 1616), −*ez* 23.0% (Cologne, Bodmer 168);
   - a line-filler sign. In Oxford, Bodleian, MS Digby 94 (Italian, 15th century), 14.6% of lines end in a separate *x* that never occurs mid-line. Its lines read as prose, although the dataset tags it verse.
@@ -1418,17 +1430,20 @@ Paragraph-last lines tell a third thing. They end early and need no fitting, so 
 
 | text | full lines ending in the mark | rest of the line (without the last word), vs page mean | share of full lines / of paragraph-last lines | last word's length, mark / other |
 |---|---|---|---|---|
-| Voynich B, *-am* | about 362 of 2,322 | **+2.58 glyphs** (*-y*: −0.57, others: −0.38) | 15.6% / 8.0% | 4.56 / 4.56 |
-| Voynich A, *-am* | about 96 of 1,339 | **+1.36 glyphs** (*-y*: −0.78, others: +0.28) | 7.2% / 8.1% | 4.33 / 4.66 |
-| Digby 94, lone *x* | 37 of 265 (all lines) | **−1.05 letters** (line ≈ 50 letters) | 14.0% of lines (no paragraph tags) | — |
+| Voynich B, *-am* | about 339 of 1,969 | **−0.15 ± 0.37 glyphs** (*-y*: +0.03, others: +0.03) | **17.2% / 6.8%** | 4.58 / 4.37 |
+| Voynich A, *-am* | about 94 of 1,269 | +0.78 ± 0.69 glyphs (*-y*: −0.32, others: +0.08) | 7.4% / 6.4% | 4.36 / 4.64 |
+| Digby 94, lone *x* | 37 of 265 (all lines) | **−1.05 ± 0.43 letters** (line ≈ 50 letters) | 14.0% of lines (no paragraph tags) | — |
 
-Lines of 4 or more words. For Voynich, full lines are compared within their page.
+Lines of 4 or more words; ± is one standard error. For Voynich, full lines are compared within their page. "Others" in the last column are last words ending in neither *-am* nor *-y*.
 
-**Result: *-am* is not a filler.**
-- **It comes in lines that are already full.** Their other words take 2.6 glyphs more room than usual in B, 1.4 in A. Digby 94's *x* comes in lines that are a little short, as a filler should.
-- **It is also a fixed convention.** Paragraph-last lines, which end early, still end in *-am* 8% of the time in both B and A, against 0.5% (B) and 1.0% (A) of mid-line words (Round 11).
-- **It does not shorten the word much.** In B the *-am* word is as long as other line-final words (4.56 glyphs); in A it is about a third of a glyph shorter. As Round 11 found, it replaces the ending, not the word.
-- **So *-am* is a line-end form of the word.** In both B and A it is far likelier at any line end than mid-line. In B it is also twice as likely when the line is full (15.6% against 8.0%); in A the two rates are the same (7.2% and 8.1%). That is what Round 24 suggested, now set against a real filler. No scribe in CREMMA or CATMuS has a prose ending that does this as strongly (Round 49). That makes it one of Voynich's most distinctive habits, and any reading has to explain it.
+**Corrected in Round 53.** The first version of this round said *-am* comes in lines that are already full (+2.58 glyphs in B, +1.36 in A). That was wrong. Most paragraph-last lines, which end early and rarely take *-am*, had been counted as full lines and pulled the page mean down. With the paragraph marks read properly, lines ending in *-am* are as full as any other line.
+
+**Result: *-am* does not react to the space left, in either direction.**
+- **It is not a space-saver.** Its lines are no fuller than others, and the *-am* word is no shorter in B.
+- **It does not look like a filler either.** A filler goes into short lines, as Digby 94's *x* does. Voynich B's *-am* lines are at the average, about 1.6 standard errors from Digby's −1.05, so this half of the answer is weaker than the first.
+- **It is a fixed convention for line ends.** Even paragraph-last lines, which need no fitting, take it in 6–7% of cases, against 0.5% (B) and 1.0% (A) of mid-line words (Round 11).
+- **In B it prefers lines whose paragraph goes on:** 17.2% against 6.8% on a paragraph's last line. In A the two rates are the same (7.4% and 6.4%). So in B it acts partly like a sign that the text runs on.
+- **So *-am* is a line-end form of the word** (Round 11). No scribe in CREMMA or CATMuS has a prose ending that does this as strongly (Round 49). That makes it one of Voynich's most distinctive habits, and any reading has to explain it.
 
 ## Round 51: a solver that tolerates null words (`rust/solver` `nulltol`; `wordnulls ... mix=0.3`; `analysis/results/nulltol_failed_runs.txt`, `wordnulls_mix_runs.txt`, `wordnulls_truth_runs.txt`, `wordnulls_skip_runs.txt`)
 
@@ -1466,6 +1481,119 @@ At 0% and 10% nulls, found and true agree to within 0.04 wherever the cipher bro
 - **On the Voynich** (mixed model, 8 restarts), the scores are −0.005 to +0.074 for Voynich B in Latin, Italian and German and Voynich A in Latin and Italian. The self-citation nonsense scores −0.004 and −0.001. That covers only what this solver can break: about 10% nulls.
 
 **Verdict:** this changes nothing for Voynich, but the open item is now better defined. A two-letters-per-word cipher with 30% or more null words, copied from its own words, cannot be tested with these letter-model scores, even one allowed to skip nulls; it stays not ruled out and out of reach. At 20% the only remaining lead is a solver on the skip score, and only for Italian-like text.
+
+## Round 52: the Kober test, does word order reach past the next word? (`rust/solver` `kober`; `analysis/results/kober_k1.txt` to `kober_k3.txt`, `kober_strict_k1.txt` to `kober_strict_k3.txt`, `kober_*calib.txt`, `kober_more.txt`)
+
+Alice Kober's way into Linear B was grammar: she found word families that differ only in their endings. This is the version that needs no guess about the language. In a language, words hang together over more than one step (*bonum* ... *vinum*). Rounds 13–21 only looked at neighbouring words, and a meaningless generator can copy that. So: **are two words with one word between them related, more than their neighbours explain?**
+
+**The test:**
+- **Classes:** a word's ending is its last 1, 2 or 3 letters, its start its first 1, 2 or 3 (the 14 commonest, else "other").
+- **Pairs:** words of the same line at distance 1 to 4. The line's first and last word are left out, and so are pairs of the same word or one-letter variants.
+- **The null ("chain"):** the words of each line are put in a new order, drawn from a fitted model. It keeps what each line contains, and it keeps the text's counts of neighbouring endings and starts, of repeats, and of words next to the line's edges. Whatever is left at distance 2 is not one of those habits leaking through.
+- **"Strict" version:** also keeps where in the line each class stands, and leaves out all pairs of words that look alike.
+- **The score, "misfit":** how far the table of pairs lies from the null's table, in millibits, minus the same for null texts. The figure below is the mean of six (ending–ending and ending–start, at 1, 2 and 3 letters).
+
+| text (about 23,000 words unless noted) | distance 2 | strict | distance 3 | repeats at distance 2, points above the null |
+|---|---|---|---|---|
+| Latin (Caesar, 20,000 words) | +3.5 | +3.3 | +2.3 | −0.25 |
+| Italian (Dante, three parts) | +4.7, +3.5, +2.6 | +4.6, +3.4, +2.5 | +1.5, +1.7, +0.4 | −0.62, −0.30, −0.57 |
+| German (Goethe) | +2.5 | +2.3 | −0.2 | −0.25 |
+| medieval manuscripts: French, Castilian, Italian, Dutch | +5.6, +5.5, +4.4, +2.4 | +5.2, +5.1, +4.1, +2.2 | −0.4 to +0.7 | −0.22 to −0.77 |
+| medieval manuscripts: Latin | **+0.3** | +0.0 | −0.7 | −0.10 |
+| two-letters-per-word cipher of Latin, Italian | +8.4, +4.9 | +8.0, +5.0 | +3.9, +2.1 | −0.64, −0.27 |
+| meaningless: self-citation (two), fitted generators of Rounds 18–21 (four) | **−1.0 to +0.4** | −1.7 to +0.1 | −0.8 to +0.4 | −0.28 to +0.17 |
+| **Voynich B** | **+1.3** | **+1.1** | +1.3 (strict −0.3) | **+0.24** |
+| Voynich A (10,000 words) | −1.5 | −1.8 | +0.3 | +0.43 |
+
+**How sure is the +1.3?** 60 texts were drawn from Voynich B's own null and scored from scratch.
+
+| null texts drawn from | null texts, mean ± sd | as high as Voynich B |
+|---|---|---|
+| one model for all of B | −0.50 ± 0.48 | 0 of 60 (strict: 1 of 60) |
+| a separate model for each section and scribe | −0.42 ± 0.45 | 0 of 60 (strict: 0 of 60) |
+
+**Can meaningless text do it?** The table has one text per generator setting, too few to tell. So five settings of the Rounds 18–21 generators wrote 20 fresh texts each, each with its own random word-class table.
+
+| generator setting | mean ± sd | highest | as high as Voynich B (+1.3) |
+|---|---|---|---|
+| junction habit only | −0.3 ± 0.5 | +0.7 | 0 of 20 |
+| classes unrelated to spelling, K = 16, d = 2 | −0.1 ± 0.4 | +0.8 | 0 of 20 |
+| classes from spelling, K = 32, d = 1 (closest to Voynich in Round 21) | −0.2 ± 0.4 | +0.7 | 0 of 20 |
+| classes from spelling, K = 16, d = 2 | +0.1 ± 0.7 | +1.4 | 2 of 20 |
+| classes from spelling, K = 32, d = 2 | +0.5 ± 0.7 | **+2.3** | 2 of 20 |
+
+**Result: Voynich B has a weak link between words two apart. It is unusual for meaningless text, but not out of its reach.**
+- **Meaningless texts get there in 4 of 100 tries,** all with word classes read from the spelling and a strong table of preferred class pairs. Those generators only ever look one word back. Probably their classes are finer than the endings and starts this test sees, so a little leaks through to distance 2.
+- **It is not chance.** The neighbour habits the null keeps don't produce it, and neither does a mix of sections and scribes with different habits. Position in the line explains the distance-3 score but not this one.
+- **It is weak.** Measured from the null's level, it is about 35–60% of what the printed Latin, Italian and German show, and 30–65% of the manuscripts in living languages. In Voynich terms: a planted ending agreement in 5% of the pairs scores +0.4, in 10% it scores +3.3.
+- **It has no clear shape.** No ending pair stands out (the strongest, at three letters: *-hey ... -eol* 19 times against 11 expected). Kober had visible families; this is a faint tilt over many pairs. The parts of B are too small to show it on their own steadily.
+- **One thing is unlike every language here.** Languages avoid repeating a word, or a near-copy, two places later. Voynich does not avoid it.
+
+**What it does not show:**
+- **It is not a sign of grammar.** The Rounds 18–21 kind of nonsense can produce it. Those strong-table settings do overshoot Voynich's word-order gap (Round 21), so no single setting has been shown to match both.
+- **It does not look like the languages' link either.** Every readable language of this size scores +2.4 or more, and only the manuscript Latin falls below Voynich.
+- **The test has a blind spot.** Manuscript Latin, a real language with heavy abbreviation, scores near zero. So a low score does not mean "no language" either.
+- **Voynich A can't be judged.** At its size, Latin scores −0.2, German +0.6 and only Italian +2.6.
+
+**On record: the score was changed on the way.** The first score was the usual one, mutual information. With it Voynich B already stood out (z = 2.4 and 3.0 for ending–ending at 2 and 3 letters). But in the strict version it went *down* when agreement was planted, so it could not be trusted there. The misfit score replaced it, after the first Voynich results were seen. Both are in the result files. The first draft of this round said that no meaningless text has the link; the 100 fresh texts were run to test that sentence, and refuted it. The generator texts were made again, because the originals were lost: the Round 20 and 21 fits came out identical, the Round 18 fit similar.
+
+**Verdict:** no change. Voynich B's word order reaches a little past the next word, at 35–60% of a printed language's strength, and a meaningless procedure can do the same now and then. The ceiling of Round 21 holds: this test cannot tell a rule-driven generator from a language.
+
+## Round 53: the Grotefend test, do Voynich's paragraphs open with a formula? And a paragraph-mark error, corrected (`rust/solver` `openers`; `analysis/results/openers_out.txt`)
+
+Georg Friedrich Grotefend got into Old Persian by guessing that a phrase repeated at the start of inscriptions was a royal formula. Recipe books have formulas too: *Recipe*, *Item*, *Accipe*, *Ad*, *De*. Quire 20 of the Voynich, with its starred paragraphs, is often taken for a recipe collection. So: **do its paragraphs start with a small set of words?**
+
+**The test:**
+- **Openers:** the first word of every paragraph, compared with the first words of all other lines, because Voynich's line starts have habits of their own.
+- **Match:** the chance that two openers are the same word. "×" is that chance divided by the same for the other line starts.
+- **"Bare":** the same after taking a gallows letter off the front (*pchedal* → *chedal*), in case it is an ornament, like a painted initial.
+- **Known texts:** two 14th-century Latin cookery books (Gloning's digital text of Mulon's edition, downloaded again with the user's OK), as printed and enciphered with my two-letters-per-word cipher; and seven medieval and early printed books in CATMuS and CREMMA with 40 or more paragraphs marked by a pilcrow (¶) at the start of a line.
+
+| text | openers | commonest opener | match | × other line starts |
+|---|---|---|---|---|
+| **Voynich, stars section (Quire 20)** | 282 | *tchedy*, 2% | **0.19%** | **0.2** |
+| the same, bare | 282 | *chedy*, 3% | 0.33% | 0.4 |
+| Voynich, biological section / bare | 86 | *pol*, 5% / *ol*, 6% | 0.30% / 0.57% | 0.3 / 0.6 |
+| Voynich, herbal A / bare | 167 | *tchor*, 2% / *chor*, 6% | 0.25% / 0.76% | 0.5 / 1.4 |
+| Voynich, herbal B / bare | 65 | *pchedar*, 5% / *chedar*, 6% | 0.24% / 0.53% | 0.4 / 0.8 |
+| Voynich, pharmaceutical section / bare | 40 | *pcheol*, 5% / *cheol*, 8% | 0.13% / 0.38% | 0.2 / 0.5 |
+| *Liber de coquina* | 171 | *de*, 60% | 37.3% | 23 |
+| *Tractatus de modo preparandi* | 82 | *ad*, 13% | 2.2% | 1.2 |
+| the two, enciphered, one form per letter | 171 / 82 | 13% or more | 37.4% / 3.8% | 45 / 4.7 |
+| the two, enciphered, several forms per letter | 171 / 82 | 6% or more | 12.3% / 1.3% | 62 / 6.4 |
+| seven books with marked paragraphs | 45–119 | 9–86% | 2.1–74% | 1.3–673 |
+
+**Result: no formula. The idea dies cheaply, as the TODO hoped it would if it was wrong.**
+- **Voynich's openers are more varied than its other line starts, not less.** In the stars section 84% of them are different words, and two openers match five times less often than two ordinary line starts do.
+- **Every known text repeats its openers more:** at least 11 times the stars section's rate as written, and at least 6 times when enciphered, even in the weakest case (the *Tractatus* with several forms per letter).
+- **Taking off the gallows doesn't uncover a formula.** The commonest bare opener starts 3% of the stars paragraphs. In herbal A the bare openers match slightly more often than other line starts (×1.4, p = 0.04), the only one of ten comparisons to do so, which chance can produce.
+- **What openers do share is their first letters.** In the stars section the same first two letters turn up twice as often as at other line starts: the paragraph gallows of Round 1.
+- **No formula word deeper in the first line either.** In the cookery books *recipe* or *accipe* stands in about one first line in five, against 1–4% of other lines. In the stars section the words most typical of first lines are *opchedy* (8%, against 0%), *shedy* (15% against 8%) and *qopchedy* (6% against 0%): the *p* spellings of the paragraph's first line (Round 24), not one shared word.
+- **So there is no crib here,** and the crib-constrained solve planned in the TODO has nothing to fix in place.
+- **What this does not rule out:** a recipe book without a set opening, or a cipher in which a repeated word looks different each time, with far more forms per letter than the one tested.
+
+### An error found on the way, and what it changes
+
+The transcription marks a paragraph start with `<%>`. My parser used another sign, `@`, which only marks the first line of a block of text. So 480 of the 740 paragraph starts passed for ordinary lines, more than half of them in the stars section, and the lines before them for full lines. The parser is fixed, and every round that uses paragraph marks was run again. The corrected outputs replace the old ones in `analysis/results` (the `_rust_` files, `linestats_out.txt`, `amfill_out.txt`, `firstline_runs.txt` and the two `scribelines` files); the old ones are in the first public version (commit `aa93dfb`); the Python originals in `analysis/python_legacy` still have the error.
+
+| round | claim | first version | corrected |
+|---|---|---|---|
+| 1 | paragraph-first lines that open with a gallows, against other lines | 75% against 18% | **82% against 9%** |
+| 1, 13 | *p-* at line starts | a line-start habit | **a paragraph habit:** 1.3% of ordinary lines start with *p* |
+| 13, 15 | junction link across a line break, B | 0.023 bits, "a tenth" | **0.005 bits, all but gone** |
+| 24 | first line's own word forms, B / A | z = +16 / +13 | **z = +26 / +17** |
+| 24, 47 | "only the last word adapts to the room left" | first word −0.2 glyphs, last −1.3 (B) | **wrong:** first −0.9, last −1.3 |
+| 24, 50 | "*-am* is used more when the line is full" | +2.58 glyphs (B) | **wrong:** −0.15 ± 0.37 |
+| 47, 49 | line-width variance, B, against chance | 0.49 | **0.37**, at the loose end of what scribes do |
+| 8 | position-dependent cipher tables, best Voynich gain against the weakest broken test cipher | +0.115 against +1.22 | **+0.114 against +1.24** |
+| 10 | "the key nulls more of Voynich's line edges than of the nonsense's" | 17–21% against 6% | **withdrawn:** 12–19% against 33% |
+| 25 | the first line as its own cipher table, the same comparison | +0.126 against +1.15 | **+0.104 against +1.21** |
+
+- **Three claims fall:** that only the last word adapts, that *-am* marks full lines, and that the key nulls Voynich's line edges more than it nulls nonsense. The third had already failed in the saved Rust run from December 16; I only noticed it now.
+- **The rest gets stronger:** the first line as a class of its own, and the line as a closed unit.
+- **Not affected:** Rounds 9 and 11 (rerun, identical) and every round that never looks at paragraphs, Round 52 included. Round 12 was not rerun: its rule only looks at line ends.
+- **A leftover in Rounds 17, 18, 20 and 21:** those generators were fitted to line-first *p-* over all lines, paragraph starts included, so they put *p-* at any line start. A better generator would know where paragraphs begin.
+- **No cipher test changes its answer:** every test cipher still breaks and Voynich still does not. **The verdict stays the same.**
 
 ## What the rounds so far rule out
 
@@ -1519,7 +1647,7 @@ After Rounds 4 to 12, the remaining space is narrower:
 - otherwise it is structured nonsense. A copying generator with a junction habit and a fixed table of preferred word-class pairs comes close on every measured property, including word order (Rounds 20 and 21). But such a procedure is formally the same as a language whose word classes are marked by endings and kept in preferred orders, so statistics cannot separate the two.
 
 Rounds 13 to 16 sharpen both branches:
-- **Lines are units.** The word-junction link inside a line, about 0.24 bits in B, falls to a tenth across a line break. Verse written line by line does this, and prose wrapped at the margin does not. Every scribe's hand shows it (Rounds 13 and 15).
+- **Lines are units.** The word-junction link inside a line, about 0.24 bits in B, all but vanishes across a line break (0.005 bits). Verse written line by line does this, and prose wrapped at the margin does not. Every scribe's hand shows it (Rounds 13 and 15).
 - **The decipherment residue is real but small.** Every decipherment leaves a word-order gain of +0.08 ± 0.04 on Voynich, against +0.004 for nonsense and +1.2 to +2.6 for a broken cipher (Round 16).
 - **Half of that residue comes from the junction habit, not from meaning.** Meaningless text with a Voynich-strength junction habit leaves +0.042 (Round 19). The rest is within reach of the word-order structure measured in Round 18.
 - **The zodiac labels are not a day count** (Round 14).
@@ -1541,4 +1669,4 @@ The cheaper plant-label test has now been run (Round 3). Its result counts again
 
 Sources: [Greshko 2025, Cryptologia](https://tandfonline.com/doi/full/10.1080/01611194.2025.2566408) · [Schneier on the Naibbe cipher](https://www.schneier.com/blog/archives/2025/12/substitution-cipher-based-on-the-voynich-manuscript.html) · [The Art Newspaper, Jan 2026](https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript) · [arXiv 2608.17096](https://arxiv.org/pdf/2608.17096) · 2026 Zenodo claims: [20198001](https://zenodo.org/records/20198001), [20109175](https://zenodo.org/records/20109175), [20253105](https://zenodo.org/records/20253105), [18223681](https://zenodo.org/records/18223681) · [withdrawn-claims report (academia.edu)](https://www.academia.edu/180128705) · [voynich.nu ZL transcription](https://www.voynich.nu/data/ZL3b-n.txt)
 
-Round 22: `junction endings <data dir> <generator text dir>` (in `rust/junction`). Round 24: `linestats <data dir>` (in `rust/solver`). Round 25: `firstline <data dir> k/3`. Round 26: `homophonic <data dir> k/3 latin,occitan,greek,hebrew,arabic 8,32 3` (test ciphers), with `voynich` appended (Voynich B), and `homophonic <data dir> k/3 occitan 32 3 plain` (plain Occitan). Round 27: `codebook_run <data dir> k/3 - <seed>` and `syllabic <data dir> k/3 - 0 <seed>`, seeds 1-4. Round 28: `glyphpairs <data dir> k/3 [layers]` and `syllabic <data dir> k/3 - 0 0 open`. Round 29: `codebook_run <data dir> k/3 - 0 1000`. Round 30: `syllabic <data dir> 0/1 - 0 0 x gen=<generator text>` for each of the three generator texts. Round 31: `nomenclator <data dir> k/3`, then `nomenclator <data dir> 9/10` (the German nonsense baseline). Round 33: `syllabic <data dir> k/3 greek`. Round 34: `nullsolve <data dir> k/3 anywhere`. Round 35: `naibbe <data dir> 0/1 <seed> <restarts> 0,1 [staged|truth|-] [iters=N]` for seeds 1000, 2000, 3000 (32 restarts; 8 staged; 8 with iters=300000; truth). Round 36: `prep_langs <data dir>` writes `medrec_*` and `medlat_*` from `dl_la_liber`, `dl_la_tract` and `dl_la_ahe` (the herbal page saved from the browser); then, for each of medrec and medlat, `decipher`, `codebook_run` and `syllabic <data dir> k/3 <lang>`, and `junction endings <data dir> <generator text dir> latin,italian,german,<lang>`; `homophonic <data dir> k/3 medlat 32 3 [plain|voynich]`; `residue <data dir> <efit_grammar.txt>,<gfit_grammar.txt>,<jfit_junction.txt> k/3 medlat`; and `decipher <data dir> k/3` again for the hit breakdown. Round 38: `nullps <data dir> k/3 32` (and `8`). Round 39: in `rust/junction`, `junction <data dir>/B_lines.txt <out_prefix> 400 3 edgegrammar tight` (and `tight1`), then `syllabic <data dir> k/3 - 0 0 x gen=<out_prefix>_grammar.txt` and the same with `breakdown`. Round 40: the same with `tightq`, and the syllable test for seeds 0-4. Round 41: `pairs <data dir> <out dir> <generator texts>` (in `rust/solver`), then `syllabic <data dir> k/3 - 0 <seed> x gen=<out dir>/B_same.txt` for seeds 0-4, with and without `vpages`, and the same for `B_shufend.txt`, `tqfit_grammar.txt` and `tqfit_grammar_voyend.txt`. Round 42: `tokennull <data dir>`. Round 43: `naibbe <data dir> k/3 <seed> 8 all - tstart=1000` (seeds 1000, 2000, 3000 for the test ciphers), with 32 restarts for the 32-restart table, and `naibbe <data dir> k/3 1000 8 0,1 basin` for the basin test. Round 44: `decipher <data dir> k/3 tstart=1000`, `homophonic <data dir> k/3 latin,occitan,greek,hebrew,arabic 8 3 tstart=1000`, and the same with `voynich` before `tstart=1000` for Voynich B. Round 45: `naibbe <data dir> k/3 <seed> 8 all - tstart=1000 groups=I` (or `groups=H`), seeds 1000 and 2000, and seed 1000 with 32 restarts. Round 46: `pairs <data dir> <out dir>` writes `B_lastglyph.txt`; then `syllabic <data dir> k/3 - 0 <seed> x gen=<out dir>/B_lastglyph.txt`, seeds 0–9. Round 48: `wordnulls <data dir> k/3 8 tstart=50` and `tstart=1000`, and `wordnulls <data dir> k/3 32 tstart=1000`. Round 50: `amfill <data dir> <table.tsv>`. Round 51: `nulltol <data dir> k/3 8 4`; `wordnulls <data dir> k/3 8 tstart=1000 mix=0.3` (and `mix=0.6`), with `voynich` appended for the nonsense and Voynich jobs (that run also prints the true keys' scores). Round 47: `scribelines <data dir> <cremma dir>`, where `<cremma dir>` holds the `data/<manuscript>/*.txt` files of CREMMA-Medieval-LAT, one folder per manuscript. Round 49: fetch `https://datasets-server.huggingface.co/rows?dataset=CATMuS/medieval&config=default&split=<split>&offset=<k*100>&length=100` for every block into `<json dir>/<split>.<offset>.json`, then `catmus_tsv <json dir> <table.tsv>` and `scribelines <data dir> <cremma dir> <table.tsv>`. Round 37: `nomenclator <data dir> k/3 300 pairs`, `nomenclator <data dir> k/3 300 hompairs`, and `nomenclator <data dir> j/10 300 hompairs250 <restarts>` for jobs 0 and 1 (8 restarts) and job 0 (32 restarts). Round 32: `syllabic <data dir> 0/1 - 0 <seed> x breakdown` for seeds 0-4, and with `gen=<generator text>` (reloads the saved keys in `analysis/results/keys`). Round 23 (all Rust): `prep_langs <data dir>` writes the six language files from the downloads (`dl_*` folders); then, from `analysis/`, `decipher <data dir> k/3 czech,catalan,occitan,greek,hebrew,arabic` (the 60 letter jobs), `codebook_run` with the same arguments, `syllabic <data dir> k/3 czech,catalan,occitan`, and `junction endings <data dir> <generator text dir> latin,italian,german,czech,catalan,occitan,greek,hebrew,arabic`. Reproduce: the Python scripts now live in `analysis/python_legacy/` and are run from that folder (data and results paths may need adjusting). Each has a Rust port of the same name in `rust/solver/src/bin`, built to `D:\rust\target\release`, run from `analysis/`, with outputs in `analysis/results/*_rust_runs.txt`. The original commands: `python analysis/python_legacy/<script>.py <data dir>` for vms, lines, meaning, generator, label_match, hints and codebook; `python analysis/python_legacy/naibbe.py <data dir> k/11 [seed]` runs Naibbe-style job k; `python analysis/python_legacy/syllabic.py <data dir> k/17` runs syllabary job k; `python analysis/python_legacy/linepos.py <data dir> k/16` runs line-position job k; `python analysis/python_legacy/nulls.py <data dir> k/18` runs edge-nulls job k; `python analysis/python_legacy/nullsolve.py <data dir> k/10` runs solver-chosen-nulls job k (needs the saved Round 8 keys); `python analysis/python_legacy/abbrev.py <data dir>` runs the line-end counts; `linebreak.py`, `zodiac.py`, `hands.py` and `junction.py` (same usage) run Rounds 13–15 and 17; `python analysis/python_legacy/residue.py <data dir> <text prefix> k/3` runs the Round 19 solver jobs; Round 18 is Rust: `cargo build --release` in `rust/junction`, then `junction <B_lines.txt> <out_prefix> 1200 3` for the fit and `junction shuffle <out_prefix> <lines.txt>...` for the edge-keeping shuffle, `junction pairs <lines.txt>...` for the word pairs (`B_lines.txt` holds the Voynich B paragraph lines, one per row); `python analysis/python_legacy/spread.py <data dir> k/16` runs seed job k of Round 16; `python analysis/python_legacy/amfix.py <data dir> k/12` runs -am job k; `python analysis/python_legacy/decipher.py <data dir> k/10` runs part k of the 20 decipherment jobs. The data directory must hold the transcription and the three Gutenberg files (pg218, pg1012, pg2229).
+Round 22: `junction endings <data dir> <generator text dir>` (in `rust/junction`). Round 24: `linestats <data dir>` (in `rust/solver`). Round 25: `firstline <data dir> k/3`. Round 26: `homophonic <data dir> k/3 latin,occitan,greek,hebrew,arabic 8,32 3` (test ciphers), with `voynich` appended (Voynich B), and `homophonic <data dir> k/3 occitan 32 3 plain` (plain Occitan). Round 27: `codebook_run <data dir> k/3 - <seed>` and `syllabic <data dir> k/3 - 0 <seed>`, seeds 1-4. Round 28: `glyphpairs <data dir> k/3 [layers]` and `syllabic <data dir> k/3 - 0 0 open`. Round 29: `codebook_run <data dir> k/3 - 0 1000`. Round 30: `syllabic <data dir> 0/1 - 0 0 x gen=<generator text>` for each of the three generator texts. Round 31: `nomenclator <data dir> k/3`, then `nomenclator <data dir> 9/10` (the German nonsense baseline). Round 33: `syllabic <data dir> k/3 greek`. Round 34: `nullsolve <data dir> k/3 anywhere`. Round 35: `naibbe <data dir> 0/1 <seed> <restarts> 0,1 [staged|truth|-] [iters=N]` for seeds 1000, 2000, 3000 (32 restarts; 8 staged; 8 with iters=300000; truth). Round 36: `prep_langs <data dir>` writes `medrec_*` and `medlat_*` from `dl_la_liber`, `dl_la_tract` and `dl_la_ahe` (the herbal page saved from the browser); then, for each of medrec and medlat, `decipher`, `codebook_run` and `syllabic <data dir> k/3 <lang>`, and `junction endings <data dir> <generator text dir> latin,italian,german,<lang>`; `homophonic <data dir> k/3 medlat 32 3 [plain|voynich]`; `residue <data dir> <efit_grammar.txt>,<gfit_grammar.txt>,<jfit_junction.txt> k/3 medlat`; and `decipher <data dir> k/3` again for the hit breakdown. Round 38: `nullps <data dir> k/3 32` (and `8`). Round 39: in `rust/junction`, `junction <data dir>/B_lines.txt <out_prefix> 400 3 edgegrammar tight` (and `tight1`), then `syllabic <data dir> k/3 - 0 0 x gen=<out_prefix>_grammar.txt` and the same with `breakdown`. Round 40: the same with `tightq`, and the syllable test for seeds 0-4. Round 41: `pairs <data dir> <out dir> <generator texts>` (in `rust/solver`), then `syllabic <data dir> k/3 - 0 <seed> x gen=<out dir>/B_same.txt` for seeds 0-4, with and without `vpages`, and the same for `B_shufend.txt`, `tqfit_grammar.txt` and `tqfit_grammar_voyend.txt`. Round 42: `tokennull <data dir>`. Round 43: `naibbe <data dir> k/3 <seed> 8 all - tstart=1000` (seeds 1000, 2000, 3000 for the test ciphers), with 32 restarts for the 32-restart table, and `naibbe <data dir> k/3 1000 8 0,1 basin` for the basin test. Round 44: `decipher <data dir> k/3 tstart=1000`, `homophonic <data dir> k/3 latin,occitan,greek,hebrew,arabic 8 3 tstart=1000`, and the same with `voynich` before `tstart=1000` for Voynich B. Round 45: `naibbe <data dir> k/3 <seed> 8 all - tstart=1000 groups=I` (or `groups=H`), seeds 1000 and 2000, and seed 1000 with 32 restarts. Round 46: `pairs <data dir> <out dir>` writes `B_lastglyph.txt`; then `syllabic <data dir> k/3 - 0 <seed> x gen=<out dir>/B_lastglyph.txt`, seeds 0–9. Round 48: `wordnulls <data dir> k/3 8 tstart=50` and `tstart=1000`, and `wordnulls <data dir> k/3 32 tstart=1000`. Round 50: `amfill <data dir> <table.tsv>`. Round 53: `openers <data dir>`, with the two cookery books in `<data dir>/dl_la_liber` and `dl_la_tract` and the manuscripts of Rounds 47 and 49; the reruns use the commands of their own rounds. Round 52: `ab_lines <data dir>`; in `<data dir>/gen`, `junction ../B_lines.txt jfit 1200 3`, the same with `gfit 1200 3 grammar` and `efit 1200 3 edgegrammar`; then `kober <data dir> <1|2|3> 300 [strict]`, `kober <data dir> 2 200 calib=60 [bygroup] [strict]`; `junction more <data dir>/B_lines.txt <folder>/<name> 20 "<setting>"` for the five settings (exact strings in the Round 18 and 21 fit logs), then `kober <data dir> 2 200 texts=<folder>`. Round 51: `nulltol <data dir> k/3 8 4`; `wordnulls <data dir> k/3 8 tstart=1000 mix=0.3` (and `mix=0.6`), with `voynich` appended for the nonsense and Voynich jobs (that run also prints the true keys' scores). Round 47: `scribelines <data dir> <cremma dir>`, where `<cremma dir>` holds the `data/<manuscript>/*.txt` files of CREMMA-Medieval-LAT, one folder per manuscript. Round 49: fetch `https://datasets-server.huggingface.co/rows?dataset=CATMuS/medieval&config=default&split=<split>&offset=<k*100>&length=100` for every block into `<json dir>/<split>.<offset>.json`, then `catmus_tsv <json dir> <table.tsv>` and `scribelines <data dir> <cremma dir> <table.tsv>`. Round 37: `nomenclator <data dir> k/3 300 pairs`, `nomenclator <data dir> k/3 300 hompairs`, and `nomenclator <data dir> j/10 300 hompairs250 <restarts>` for jobs 0 and 1 (8 restarts) and job 0 (32 restarts). Round 32: `syllabic <data dir> 0/1 - 0 <seed> x breakdown` for seeds 0-4, and with `gen=<generator text>` (reloads the saved keys in `analysis/results/keys`). Round 23 (all Rust): `prep_langs <data dir>` writes the six language files from the downloads (`dl_*` folders); then, from `analysis/`, `decipher <data dir> k/3 czech,catalan,occitan,greek,hebrew,arabic` (the 60 letter jobs), `codebook_run` with the same arguments, `syllabic <data dir> k/3 czech,catalan,occitan`, and `junction endings <data dir> <generator text dir> latin,italian,german,czech,catalan,occitan,greek,hebrew,arabic`. Reproduce: the Python scripts now live in `analysis/python_legacy/` and are run from that folder (data and results paths may need adjusting). Each has a Rust port of the same name in `rust/solver/src/bin`, built to `D:\rust\target\release`, run from `analysis/`, with outputs in `analysis/results/*_rust_runs.txt`. The original commands: `python analysis/python_legacy/<script>.py <data dir>` for vms, lines, meaning, generator, label_match, hints and codebook; `python analysis/python_legacy/naibbe.py <data dir> k/11 [seed]` runs Naibbe-style job k; `python analysis/python_legacy/syllabic.py <data dir> k/17` runs syllabary job k; `python analysis/python_legacy/linepos.py <data dir> k/16` runs line-position job k; `python analysis/python_legacy/nulls.py <data dir> k/18` runs edge-nulls job k; `python analysis/python_legacy/nullsolve.py <data dir> k/10` runs solver-chosen-nulls job k (needs the saved Round 8 keys); `python analysis/python_legacy/abbrev.py <data dir>` runs the line-end counts; `linebreak.py`, `zodiac.py`, `hands.py` and `junction.py` (same usage) run Rounds 13–15 and 17; `python analysis/python_legacy/residue.py <data dir> <text prefix> k/3` runs the Round 19 solver jobs; Round 18 is Rust: `cargo build --release` in `rust/junction`, then `junction <B_lines.txt> <out_prefix> 1200 3` for the fit and `junction shuffle <out_prefix> <lines.txt>...` for the edge-keeping shuffle, `junction pairs <lines.txt>...` for the word pairs (`B_lines.txt` holds the Voynich B paragraph lines, one per row); `python analysis/python_legacy/spread.py <data dir> k/16` runs seed job k of Round 16; `python analysis/python_legacy/amfix.py <data dir> k/12` runs -am job k; `python analysis/python_legacy/decipher.py <data dir> k/10` runs part k of the 20 decipherment jobs. The data directory must hold the transcription and the three Gutenberg files (pg218, pg1012, pg2229).

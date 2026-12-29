@@ -1,0 +1,78 @@
+== Voynich
+stars section (Quire 20)                              282 openers,  84% distinct | match  0.19 x0.2  p 1.000 near  1.00 x0.3  pre2 11.05 x2.1  p 0.000 pre3  7.89 x2.3  p 0.000
+                                                     top: tchedy 2%, pol 2%, polaiin 2%, pchedal 1%, pcheor 1%, polchedy 1%, psheody 1%, pair 1%
+stars section (Quire 20) (bare)                       282 openers,  78% distinct | match  0.33 x0.4  p 0.998 near  1.74 x0.5  pre2 17.11 x3.1  p 0.000 pre3  6.21 x1.7  p 0.000
+                                                     top: chedy 3%, ol 2%, olaiin 2%, cheor 2%, shedy 2%, chedal 1%, olchedy 1%, ar 1%
+                                                     formula: opchedy 8% (0%), shedy 15% (8%), qopchedy 6% (0%), qotedy 6% (1%), pchedy 5% (0%), opchey 4% (0%)
+biological section                                     86 openers,  91% distinct | match  0.30 x0.3  p 0.996 near  1.56 x0.4  pre2 12.31 x1.3  p 0.036 pre3  8.34 x1.5  p 0.009
+                                                     top: pol 5%, polshy 2%, pchedar 2%, psheoldy 2%, polchedy 2%, pchedy 2%, kchedykary 1%, pdalshor 1%
+biological section (bare)                              86 openers,  84% distinct | match  0.57 x0.6  p 0.905 near  2.54 x0.6  pre2 15.57 x1.5  p 0.003 pre3  3.15 x0.6  p 0.940
+                                                     top: ol 6%, chedy 3%, olshy 2%, chedar 2%, olkedy 2%, sheoldy 2%, olchedy 2%, or 2%
+                                                     formula: opchedy 12% (0%), dal 14% (6%), dar 13% (6%), qokedy 21% (15%), qoty 8% (3%), okeedy 9% (4%)
+herbal pages, Currier A                               167 openers,  85% distinct | match  0.25 x0.5  p 0.887 near  1.68 x0.7  pre2  6.98 x1.2  p 0.003 pre3  4.52 x1.5  p 0.000
+                                                     top: tchor 2%, pchor 2%, tshol 2%, pchocthy 2%, kooiin 1%, kchor 1%, pcheol 1%, pydaiin 1%
+herbal pages, Currier A (bare)                        167 openers,  74% distinct | match  0.76 x1.4  p 0.044 near  3.95 x1.4  pre2 15.14 x2.4  p 0.000 pre3  7.65 x2.3  p 0.000
+                                                     top: chor 6%, shol 4%, chol 3%, cho 2%, shor 2%, cheol 2%, chocthy 2%, sho 2%
+                                                     formula: shor 13% (3%), shol 14% (6%), shey 8% (2%), shy 9% (4%), opchy 4% (0%), pchor 4% (0%)
+herbal pages, Currier B                                65 openers,  94% distinct | match  0.24 x0.4  p 0.790 near  1.83 x0.6  pre2  9.95 x2.1  p 0.000 pre3  9.52 x4.2  p 0.000
+                                                     top: pchedar 5%, tshdy 3%, pody 3%, psheoky 2%, pcho 2%, keedey 2%, tshokeody 2%, tol 2%
+herbal pages, Currier B (bare)                         65 openers,  88% distinct | match  0.53 x0.8  p 0.430 near  3.65 x1.1  pre2 22.36 x4.5  p 0.000 pre3  9.57 x4.1  p 0.000
+                                                     top: chedar 6%, shdar 3%, shdy 3%, shey 3%, ody 3%, shedy 3%, sheoky 2%, cho 2%
+                                                     formula: ypchedy 9% (0%), shedy 15% (7%), cheol 6% (1%), opchey 5% (0%), qopchdy 5% (0%), ypchdy 5% (0%)
+pharmaceutical section                                 40 openers,  98% distinct | match  0.13 x0.2  p 0.974 near  0.90 x0.2  pre2  6.67 x1.3  p 0.054 pre3  1.54 x0.5  p 0.858
+                                                     top: pcheol 5%, dorsheoy 2%, koaiphhy 2%, poeear 2%, teodal 2%, kosholdy 2%, toairchy 2%, qoar 2%
+pharmaceutical section (bare)                          40 openers,  95% distinct | match  0.38 x0.5  p 0.799 near  1.79 x0.4  pre2  6.28 x1.2  p 0.124 pre3  1.79 x0.5  p 0.862
+                                                     top: cheol 8%, dorsheoy 2%, oaiphhy 2%, oeear 2%, eodal 2%, osholdy 2%, oairchy 2%, qoar 2%
+                                                     formula: shey 18% (5%), qoteol 10% (1%), sheol 15% (6%), sheor 10% (3%), oldaiin 8% (1%), dair 10% (4%)
+
+== Latin cookbooks, 14th century
+Liber de coquina                                      171 openers,  16% distinct | match 37.31 x23.3 p 0.000 near 37.36 x19.9 pre2 37.39 x13.8 p 0.000 pre3 37.31 x20.9 p 0.000
+                                                     top: de 60%, aliter 9%, ad 4%, item 4%, pro 3%, si 2%, in 2%, cicera 2%
+                                                     formula: de 68% (14%), ad 44% (11%), recipe 24% (2%), accipe 20% (4%), pro 13% (2%), aliter 11% (0%)
+Tractatus de modo preparandi                           82 openers,  74% distinct | match  2.20 x1.2  p 0.150 near  2.20 x0.8  pre2  3.82 x1.3  p 0.078 pre3  2.80 x1.3  p 0.068
+                                                     top: ad 13%, vt 5%, dequoque 5%, fabe 4%, confectio 2%, dequoquuntur 2%, salsa 2%, cura 1%
+                                                     formula: modo 29% (3%), hoc 27% (4%), accipe 20% (1%), fit 17% (2%), aqua 21% (8%), uinum 12% (1%)
+both                                                  253 openers,  33% distinct | match 17.82 x11.8 p 0.000 near 17.85 x9.6  pre2 20.71 x7.7  p 0.000 pre3 17.90 x10.3 p 0.000
+                                                     top: de 41%, ad 7%, aliter 6%, item 2%, pro 2%, in 2%, vt 2%, dequoque 2%
+                                                     formula: de 51% (14%), ad 35% (11%), recipe 18% (1%), accipe 19% (3%), modo 11% (1%), pro 9% (1%)
+both, two-letter cipher                               253 openers,  21% distinct | match 20.71 x25.6 p 0.000 near 21.49 x5.4  pre2 23.95 x2.8  p 0.000 pre3 21.77 x9.1  p 0.000
+                                                     top: ledy 44%, cham 7%, chey 6%, okdy 2%, cthaiin 2%, qotal 2%, ool 2%, qoteey 2%
+                                                     formula: ledy 50% (10%), cham 19% (4%), cthdy 19% (10%), chey 17% (8%), ool 15% (8%), kaiin 9% (2%)
+both, two-letter cipher, several symbols per letter   253 openers,  36% distinct | match  7.02 x36.0 p 0.000 near  7.90 x6.6  pre2  9.21 x1.3  p 0.009 pre3  8.65 x3.4  p 0.000
+                                                     top: lin 18%, ls 15%, ledy 11%, tcham 3%, tchey 3%, qotal 2%, ycham 2%, cham 2%
+                                                     formula: lin 21% (3%), ls 17% (3%), ledy 13% (4%), ycham 7% (1%), tchey 9% (3%), tcham 7% (2%)
+Liber, two-letter cipher                              171 openers,  14% distinct | match 37.39 x44.6 p 0.000 near 37.45 x9.4  pre2 38.21 x4.3  p 0.000 pre3 37.57 x15.4 p 0.000
+                                                     top: ledy 60%, oey 9%, oam 4%, okaiin 4%, chol 4%, qoteey 3%, cheedy 2%, ydy 2%
+                                                     formula: ledy 64% (10%), oam 20% (5%), oey 21% (7%), yaiin 23% (10%), chol 15% (8%), kdy 9% (2%)
+Liber, two-letter cipher, several symbols per letter  171 openers,  27% distinct | match 12.25 x61.7 p 0.000 near 12.64 x10.3 pre2 13.93 x2.0  p 0.000 pre3 13.51 x5.4  p 0.000
+                                                     top: ls 22%, ledy 20%, lin 18%, qotchey 4%, oey 3%, qotcham 2%, otchey 2%, ychol 2%
+                                                     formula: ls 25% (4%), ledy 23% (3%), lin 19% (3%), qotchey 9% (2%), qotcham 8% (2%), ypm 6% (1%)
+Tractatus, two-letter cipher                           82 openers,  48% distinct | match  3.82 x4.7  p 0.000 near  6.29 x1.6  pre2  9.27 x1.0  p 0.398 pre3  6.41 x2.6  p 0.000
+                                                     top: sham 13%, ldy 11%, ytol 5%, qotal 5%, yal 4%, cthal 4%, cthar 4%, otar 4%
+                                                     formula: chdy 23% (10%), chkal 12% (1%), sham 15% (4%), kaiin 22% (12%), dody 12% (2%), okaiin 13% (4%)
+Tractatus, two-letter cipher, several symbols per letter   82 openers,  70% distinct | match  1.26 x6.4  p 0.000 near  2.38 x2.1  pre2  6.44 x0.9  p 0.677 pre3  3.97 x1.5  p 0.019
+                                                     top: olkam 6%, lr 6%, qocham 5%, ytol 4%, cthal 4%, sham 2%, dkoly 2%, ll 2%
+                                                     formula: chkal 7% (1%), dody 7% (1%), olkam 7% (1%), yoiin 7% (2%), chdy 6% (1%), lal 7% (2%)
+
+== manuscripts whose scribes marked paragraphs with a pilcrow
+Paris, BnF, Rés. YE-1325 (French, 16th c., Narratives)   45 openers,  71% distinct | match  2.12 x1.3  p 0.180 near  3.33 x0.7  pre2  3.43 x1.1  p 0.333 pre3  2.22 x1.2  p 0.222
+                                                     top: menus 9%, raison 9%, lacteur 7%, sainct 7%, les 4%, le 4%, quant 4%, bratuler 2%
+                                                     formula: menus 11% (0%), propos 11% (0%), la 16% (5%), le 22% (13%), aristote 7% (0%), lacteur 7% (0%)
+Salamanca, Biblioteca Histórica USAL, 2709 (Castilian, 15th c., Treatises)   48 openers,  35% distinct | match 11.88 x32.3 p 0.000 near 20.83 x11.4 pre2 13.83 x8.2  p 0.000 pre3 11.88 x21.9 p 0.000
+                                                     top: e 27%, ca 19%, mas 8%, lo 8%, la 8%, asy 4%, el 4%, ela 2%
+                                                     formula: e 27% (1%), ca 19% (3%), q̃ 27% (12%), la 23% (10%), es 19% (8%), lo 10% (2%)
+Madrid, BNE, Inc. 901 (Castilian, 15th c., Treatises)   48 openers,  23% distinct | match 16.93 x44.5 p 0.000 near 27.04 x10.5 pre2 27.13 x17.6 p 0.000 pre3 27.13 x52.7 p 0.000
+                                                     top: capitulo 31%, la 21%, lo 17%, capło 10%, el 4%, captulo 4%, fenesce 4%, al 2%
+                                                     formula: capitulo 31% (1%), do 25% (4%), muestra 19% (0%), lo 19% (5%), es 21% (7%), la 25% (12%)
+Paris, BnF, lat. 14354 (Latin, 14th c., Narratives)    79 openers,   8% distinct | match 74.26 x673.1 p 0.000 near 74.26 x93.3 pre2 74.59 x80.4 p 0.000 pre3 74.26 x400.9 p 0.000
+                                                     top: de 86%, itm̃ 5%, qualr̃ 4%, quod 3%, disputacõ 1%, it̾m 1%
+                                                     formula: de 92% (7%), et 46% (17%), ⁊ 13% (2%), regno 9% (0%), uictoria 6% (0%), ph̃o 6% (0%)
+Vienna, ÖNB, 13.708 (Middle Dutch, 14th c., Narratives)   53 openers,  60% distinct | match  4.06 x3.2  p 0.004 near  7.26 x2.3  pre2  5.44 x1.9  p 0.011 pre3  4.72 x3.1  p 0.002
+                                                     top: itẽ 13%, die 13%, doe 8%, in 6%, glose 6%, eens 4%, nu 4%, constantiꝰ 2%
+                                                     formula: itẽ 13% (1%), die 25% (14%), dese 9% (2%), spͣc 8% (0%), doe 8% (2%), glose 6% (0%)
+Valladolid, Biblioteca de Santa Cruz, ms. 251 (Castilian, 14th c., Treatises)  119 openers,  24% distinct | match 16.59 x32.6 p 0.000 near 27.52 x12.7 pre2 19.84 x12.4 p 0.000 pre3 17.29 x27.7 p 0.000
+                                                     top: el 38%, pues 8%, et 8%, capło 8%, la 6%, lo 4%, capitulo 3%, por 3%
+                                                     formula: el 50% (12%), es 31% (15%), q̃ 43% (30%), pues 12% (2%), capło 9% (1%), capitulo 6% (0%)
+CREMMA Latin6395 (Latin)                               47 openers,  23% distinct | match 17.30 x74.5 p 0.000 near 23.77 x41.1 pre2 21.83 x16.5 p 0.000 pre3 20.72 x48.4 p 0.000
+                                                     top: medea 34%, iason 21%, creon 11%, chorꝰ 9%, nũtiꝰ 6%, med̾a 4%, lason 4%, nutrix 4%
+                                                     formula: medea 34% (2%), iason 21% (0%), creon 11% (0%), chorꝰ 9% (0%), nũtiꝰ 6% (0%), med̾a 4% (0%)

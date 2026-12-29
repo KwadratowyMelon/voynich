@@ -2,14 +2,14 @@
    subsampled to the number of across-break pairs so both estimates carry the same small-sample bias
 text                     pairs across |   last glyph -> first glyph |       last 2 -> first 2 |    whole word -> word
                                       |        inside        across |      inside      across |     inside     across
-Voynich B                        2373 |         0.244         0.023 |       0.321       0.033 |      0.080      0.014
-Voynich A                        1423 |         0.127        -0.001 |       0.171       0.026 |      0.031     -0.003
-Voynich B, edges undone          2373 |         0.229         0.013 |       0.260       0.011 |      0.066      0.015
-Voynich A, edges undone          1423 |         0.148        -0.003 |       0.141       0.016 |      0.037     -0.004
-nonsense (own lines)             2402 |         0.016         0.010 |       0.022       0.035 |      0.025      0.014
-Dante by verse lines             9124 |         0.161         0.022 |       0.434       0.029 |      0.303      0.022
-Caesar wrapped at 56             2422 |         0.035         0.022 |       0.164       0.150 |      0.076      0.065
-Dante wrapped at 56              8362 |         0.149         0.129 |       0.363       0.297 |      0.240      0.195
+Voynich B                        1996 |         0.238         0.005 |       0.255       0.007 |      0.057      0.010
+Voynich A                        1323 |         0.089        -0.001 |       0.134       0.015 |      0.036     -0.002
+Voynich B, edges undone          1996 |         0.309         0.006 |       0.280       0.000 |      0.047      0.014
+Voynich A, edges undone          1323 |         0.113        -0.005 |       0.179       0.020 |      0.022     -0.003
+nonsense (own lines)             2402 |         0.021         0.009 |      -0.022       0.031 |      0.018      0.015
+Dante by verse lines             9124 |         0.168         0.022 |       0.417       0.028 |      0.314      0.022
+Caesar wrapped at 56             2422 |         0.025         0.022 |       0.158       0.153 |      0.072      0.066
+Dante wrapped at 56              8362 |         0.150         0.129 |       0.358       0.296 |      0.250      0.195
 
 2. Line-first words beginning with a gallows: share of line-first vs mid-line words, and which mid-line onset's
    remainders the line-first remainders match (cosine of remainder counts; '' = the remainder is itself a mid-line word)

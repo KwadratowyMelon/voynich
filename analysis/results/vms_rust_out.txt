@@ -1,4 +1,4 @@
-Voynich paragraph tokens 34857 (A 11231, B 23078), types 7025; lines 4130; Latin 20545, Italian 102005, German 30959; comparing first N=20545
+Voynich paragraph tokens 34857 (A 11231, B 23078), types 7025; lines 4130; Latin 20545, Italian 102005, German 30959; comparing first N=20545 tokens
 text                     alph    h1    h2  wlen wl sd   TTR   zipf  rep% near%  bndMI  wrdMI  topic lineV1 lineV2
 Voynich (all)              26  3.87  2.12  4.86  1.76 0.227  -1.05   8.6  18.4  0.150  0.161  0.281  0.282  0.242
 Voynich A                  25  3.83  2.15  4.79  1.79 0.286  -0.96   7.6  16.9  0.109  0.087  0.138  0.042  0.038
@@ -28,5 +28,5 @@ text-B              0.419       0.645       0.440       0.600       0.466       
 Same scribe & dialect (hand 1, Currier A): herbal vs pharma JSD 0.557 | early vs late herbal 0.435 | herbal vs herbal (random) 0.382
 Labels: 1164 tokens, 837 types; 46% of label types also occur in running text
           431 label types occur exactly once anywhere (unique names?)
-Paragraph-first lines start with a gallows glyph 75% of the time; other lines 18%
-  'p'/'f' as first glyph: paragraph-first lines 39%, other lines 7.7%
+Paragraph-first lines start with a gallows glyph 82% of the time; other lines 9%
+  'p'/'f' as first glyph: paragraph-first lines 48%, other lines 1.4%

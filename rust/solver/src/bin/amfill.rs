@@ -4,11 +4,13 @@
 //! For Voynich B and A, lines of 4+ words: the last word's ending class (-am, -y, other), the line's width without its
 //! last word relative to the page's mean (full lines), the last word's length, and how often each class ends a
 //! paragraph-last line (which ends early and needs no fitting). For Digby 94 the same for lines ending in a lone x.
+//! ± is one standard error.
 //! Usage: amfill <data_dir> <catmus.tsv>
 use solver::{dec::*, setup::*, *};
 
 fn width(l: &[String]) -> f64 { l.iter().map(|w| w.chars().count()).sum::<usize>() as f64 + l.len() as f64 - 1.0 }
 fn mean(x: &[f64]) -> f64 { if x.is_empty() { f64::NAN } else { x.iter().sum::<f64>() / x.len() as f64 } }
+fn se(x: &[f64]) -> f64 { let m = mean(x); (x.iter().map(|v| (v - m).powi(2)).sum::<f64>() / (x.len() as f64 - 1.0) / x.len() as f64).sqrt() }
 fn class(w: &str) -> &'static str { if w.ends_with("am") { "-am" } else if w.ends_with('y') { "-y" } else { "other" } }
 
 fn main() {
@@ -32,8 +34,8 @@ fn main() {
         for c in ["-am", "-y", "other"] {
             let f: Vec<&(&str, bool, f64, f64)> = rows.iter().filter(|r| r.0 == c && r.1).collect();
             let e = rows.iter().filter(|r| r.0 == c && !r.1).count() as f64;
-            println!("  last word {c:6} share of full lines {:5.1}%  of paragraph-last lines {:5.1}% | full lines: rest of line {:+.2} glyphs vs page mean, last word {:.2} glyphs",
-                100.0 * f.len() as f64 / n_full, 100.0 * e / n_end, mean(&f.iter().map(|r| r.2).collect::<Vec<_>>()), mean(&f.iter().map(|r| r.3).collect::<Vec<_>>()));
+            println!("  last word {c:6} share of full lines {:5.1}%  of paragraph-last lines {:5.1}% | full lines: rest of line {:+.2} ± {:.2} glyphs vs page mean, last word {:.2} glyphs",
+                100.0 * f.len() as f64 / n_full, 100.0 * e / n_end, mean(&f.iter().map(|r| r.2).collect::<Vec<_>>()), se(&f.iter().map(|r| r.2).collect::<Vec<_>>()), mean(&f.iter().map(|r| r.3).collect::<Vec<_>>()));
         }
     }
     // Digby 94: lines ending in a lone x
@@ -43,6 +45,6 @@ fn main() {
     let (xs, rest): (Vec<&Vec<String>>, Vec<&Vec<String>>) = ls.iter().partition(|l| l.last().unwrap() == "x");
     let m = mean(&rest.iter().map(|l| width(l)).collect::<Vec<_>>());
     println!("Digby 94: {} lines of 4+ words, {} end in a lone x ({:.1}%)", ls.len(), xs.len(), 100.0 * xs.len() as f64 / ls.len() as f64);
-    println!("  lines with x: width without the x {:+.2} letters vs the other lines' mean ({m:.1}); lines without x: {:+.2}",
-        mean(&xs.iter().map(|l| width(&l[..l.len() - 1]) - m).collect::<Vec<_>>()), 0.0);
+    println!("  lines with x: width without the x {:+.2} ± {:.2} letters vs the other lines' mean ({m:.1}); lines without x: {:+.2}",
+        mean(&xs.iter().map(|l| width(&l[..l.len() - 1]) - m).collect::<Vec<_>>()), se(&xs.iter().map(|l| width(&l[..l.len() - 1])).collect::<Vec<_>>()), 0.0);
 }

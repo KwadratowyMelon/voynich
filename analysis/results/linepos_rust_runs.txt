@@ -1,53 +1,69 @@
-Voynich B    words  23078  m:78.6%  ^:10.3%  $:10.7%  F:0.5%
-Voynich A    words  11231  m:72.3%  ^:12.7%  $:13.8%  F:1.2%
-known Latin  words  17816  m:78.1%  ^:10.5%  $:10.9%  F:0.5%
+Voynich B    words  23078  m:78.6%  ^:8.6%  $:10.7%  F:2.1%
+Voynich A    words  11231  m:72.3%  ^:11.8%  $:13.8%  F:2.1%
+known Latin  words  17816  m:78.1%  ^:9.0%  $:10.9%  F:2.0%
 nonsense     words  23082  m:78.6%  ^:10.4%  $:10.6%  F:0.4%
-known Italian verbose: 197 words not split back by the unit rule; known Latin glyph pages 73
-CONTROL Latin edge-glyph    Lat-1st glyph@line        81 | train H 2.78 | TEST H 2.79  gain(word order) +1.238  gain(all order) +2.641  dict hits/1000ch  50.9 (x240.71 vs shuffled)
-                            test sample: settisrebuscumiteragminisnostriimpedireturnonomittendumsibiconsiliumnerviiexistimaveruntlocinaturaerathaecquemlocumnostricastrisdelegerantcollisabsummoaequalite
-                            class-preserving word-order gain +1.221
+known Italian verbose: 199 words not split back by the unit rule; known Latin glyph pages 73
+CONTROL Latin edge-glyph    Lat-1st glyph@line        84 | train H 2.78 | TEST H 2.78  gain(word order) +1.222  gain(all order) +2.666  dict hits/1000ch  51.0 (x281.50 vs shuffled)
+                            test sample: sethisrebuscumiteragminisnostriimpedireturnonomittendumsibiconsiliumnerviiexistimaveruntlocinaturaerathaecquemlocumnostricastrisdelegerantcollisabsummoaequalite
+                            dict hits from: erant 3%, caesar 3%, atque 3%
+                            class-preserving word-order gain +1.236
+CONTROL Latin edge-glyph    Lat-1st glyph,no tags     26 | train H 3.54 | TEST H 3.56  gain(word order) +0.646  gain(all order) +1.626  dict hits/1000ch  24.8 (x102.50 vs shuffled)
+                            test sample: qoiaisretuscumiteragminisnostriieetutoeturnonomittendumsiticonsiliumneeetttsistimaeeruntlocinaturaeratiaecquoemsisaerstricastrisdelegerantcollitritsaargequalite
+                            dict hits from: erant 5%, atque 3%, caesar 3%
+                            class-preserving word-order gain +0.654
+CONTROL Italian edge-verboseIta-70% pre+suf@line     168 | train H 2.96 | TEST H 2.96  gain(word order) +1.647  gain(all order) +2.457  dict hits/1000ch  49.0 (x95.75 vs shuffled)
+                            test sample: sibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseioveggiobencometitiraunoehltrodisiosichetuacurasestessalegasichefuornonspi
+                            dict hits from: quest 3%, quell 2%, mente 2%
+                            class-preserving word-order gain +1.645
+CONTROL Italian edge-verboseIta-70% pre+suf,no tag    78 | train H 3.35 | TEST H 3.36  gain(word order) +0.063  gain(all order) +1.622  dict hits/1000ch   0.8 (x2.22 vs shuffled)
+                            test sample: dedanoretaconesalacerinocadotononeninelavacolacinolalavanonolametedicevacososelasomiradiditimadaconosomomelicofuloralerenimolalonodosusilarinesinimolanicicacipe
+                            dict hits from: parola 31%, venir 15%, cotal 15%
+                            class-preserving word-order gain +0.049
 NONSENSE self-citation      Latin   glyph@line        93 | train H 3.43 | TEST H 3.45  gain(word order) +0.025  gain(all order) +1.324  dict hits/1000ch   1.7 (x13.83 vs shuffled)
                             test sample: vivelviltentetasteritaesesarinteseriessrumimlonoconritaerumerierstitusestsetatesemoneseriersesteriaesviacitusersurererumeritaererumteriadesubilonteneristitustun
+                            dict hits from: rerum 26%, tertia 25%, acies 13%
                             class-preserving word-order gain +0.003
-VOYNICH B                   Italian glyph@line       101 | train H 3.43 | TEST H 3.42  gain(word order) +0.141  gain(all order) +1.413  dict hits/1000ch   1.5 (x3.26 vs shuffled)
-                            test sample: quiquelanesenergiomepessioneegioneeginelageciodicissciotonelatoneamonepeseomonelatoneasesioelepchiodadicagesnesioalavineamoneanesioneemoneatineeebridelatonenoep
-                            class-preserving word-order gain +0.115
-VOYNICH A                   Latin   glyph@line       107 | train H 3.31 | TEST H 3.34  gain(word order) +0.101  gain(all order) +1.438  dict hits/1000ch   2.2 (x15.67 vs shuffled)
-                            test sample: viiitatinesesrtiatinginumaccatinenetattesretaeretindusecotatetatatrtiatarertetasumconterietiontissetiadumusesocoatestionteistintiaretaereintutecocatestesteseris
-                            class-preserving word-order gain +0.062
-CONTROL Latin edge-glyph    Lat-1st glyph,no tags     26 | train H 3.53 | TEST H 3.55  gain(word order) +0.654  gain(all order) +1.645  dict hits/1000ch  24.9 (x103.12 vs shuffled)
-                            test sample: qoiaisretuscumiteragminisnostriieetutoeturnonomittendumsiticonsiliumneeetttsistimaeeruntlocinaturaeratnaecquoemsisaerstricastrisdelegerantcollitrntsaargequalite
-                            class-preserving word-order gain +0.659
 NONSENSE self-citation      Latin   pre+suf@line     825 | train H 3.12 | TEST H 3.36  gain(word order) +0.156  gain(all order) +1.399  dict hits/1000ch   1.1 (x6.25 vs shuffled)
                             test sample: tirisetuudisicoaseticitatuaticonaitusedemamitemiseconssitamaniturasimosnisetutietuioneiemametusiseinitaticoaseitaiditieniseuisesesetisiconetatubiiseitimiseetila
+                            dict hits from: remis 29%, misit 29%, satis 16%
                             class-preserving word-order gain +0.011
-VOYNICH B                   Italian pre+suf@line     696 | train H 3.22 | TEST H 3.34  gain(word order) +0.134  gain(all order) +1.610  dict hits/1000ch   0.8 (x2.57 vs shuffled)
-                            test sample: rrsidiealatonononepeasoromodinorolaaveradidicacomodiconocoarodeodilaladisomertceserososonosecaqunasetodiconelavedicoseveladicedidedimetoperaaaicesealaareperanet
-                            class-preserving word-order gain +0.032
-VOYNICH A                   Latin   pre+suf@line     504 | train H 3.15 | TEST H 3.37  gain(word order) +0.310  gain(all order) +1.366  dict hits/1000ch   2.5 (x6.25 vs shuffled)
-                            test sample: uetusctiradantioratutideaantseeseiseantiorereruintosereeraridaretporesecseteireterentiatuiriresitereteteretosebiresereserarentioterereserasedesterantoireradaent
-                            class-preserving word-order gain +0.040
-CONTROL Italian edge-verboseIta-70% pre+suf@line     150 | train H 2.96 | TEST H 2.96  gain(word order) +1.636  gain(all order) +2.431  dict hits/1000ch  49.4 (x128.67 vs shuffled)
-                            test sample: obeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseioveggiobencometitiraunoehltrodisiosichetuacurasestessalegasichefuornonspir
-                            class-preserving word-order gain +1.643
-VOYNICH B                   Latin   glyph@line       101 | train H 3.33 | TEST H 3.35  gain(word order) +0.034  gain(all order) +1.491  dict hits/1000ch  12.2 (x33.33 vs shuffled)
-                            test sample: fugnibpenestnesdiartdessuanttdianttdintpedticocosonnsiarantperanterantdestarantperanteseseaettdiscollcosedesnesiaeterinterantenesianttranterintmibiiciperantnatd
-                            class-preserving word-order gain -0.006
-VOYNICH B                   German  glyph@line       101 | train H 3.24 | TEST H 3.23  gain(word order) +0.109  gain(all order) +1.524  dict hits/1000ch  12.6 (x9.32 vs shuffled)
-                            test sample: vollalrederederisniehehrstdeeistdeeisdereielgefalalllstitdereitdeeitdeheretitdereitdeerehntenehmagescmaleierdersneneisdeeitdeederstdeeitdeeisdenihhamireitdedneh
-                            class-preserving word-order gain +0.081
-VOYNICH A                   Italian glyph@line       107 | train H 3.43 | TEST H 3.44  gain(word order) +0.125  gain(all order) +1.503  dict hits/1000ch   3.3 (x7.67 vs shuffled)
-                            test sample: gguitaconererstiatontonelamiatonenetacterlecaeleconeadimopapepasaclsiapalestecadelmonteliecoinconnetiaeavadicomoasercoinfeorcontiasecaeseontatiiomaterperserelor
+VOYNICH B                   Latin   glyph@line       106 | train H 3.31 | TEST H 3.30  gain(word order) +0.106  gain(all order) +1.462  dict hits/1000ch   8.9 (x39.73 vs shuffled)
+                            test sample: pullinterinarinsterationteraasteraastratesadconumummmteserateseraereratinaererateseraeniogeisatdicoqlcumesinrinteesestraereraerinteraareraestraoiliuciteserareat
+                            dict hits from: inter 77%, locum 13%, erant 2%
+                            class-preserving word-order gain +0.058
+VOYNICH B                   Latin   pre+suf@line     711 | train H 3.12 | TEST H 3.27  gain(word order) +0.395  gain(all order) +1.497  dict hits/1000ch   2.8 (x8.57 vs shuffled)
+                            test sample: nsitismiineraratimcapurererisdrerisdcotusisaduteresareretterirtemisudisetconsaterebererarutadcoteterisaremisumisatumcoptisamitumesiletcontddseretiindemcontumebm
+                            dict hits from: rerum 22%, monte 13%, satis 11%
+                            class-preserving word-order gain -0.005
+VOYNICH B                   Italian glyph@line       106 | train H 3.38 | TEST H 3.37  gain(word order) +0.150  gain(all order) +1.534  dict hits/1000ch   7.2 (x12.68 vs shuffled)
+                            test sample: piudescorenarenntimavegntiraantiraantraconaddelarabbrtisiracosiraomiravenaimiracosiraonegiienavdidefalaronenrentionostraomiraorentiraamiraostraeeplalecosirariav
+                            dict hits from: senti 71%, costa 4%, segno 3%
+                            class-preserving word-order gain +0.114
+VOYNICH B                   Italian pre+suf@line     711 | train H 3.24 | TEST H 3.36  gain(word order) +0.105  gain(all order) +1.577  dict hits/1000ch   0.5 (x4.00 vs shuffled)
+                            test sample: fupeseinnorararapidiudataraseratacoodiopeselararanelaralautasaapecononenadichlaletalalaladilosiomaraselapicosiseladidifoselisesinesivadicoooelamannootisicovirai
+                            dict hits from: color 18%, anima 18%, vanno 9%
+                            class-preserving word-order gain +0.022
+VOYNICH B                   German  glyph@line       106 | train H 3.32 | TEST H 3.31  gain(word order) +0.068  gain(all order) +1.461  dict hits/1000ch   7.3 (x6.85 vs shuffled)
+                            test sample: sollchresertsebdenitdenrensttdensttdestredtagemalallleninstreinsteinstdertninstreinsterensnehtdaugepamalederserenehebesteinsteserensttinsteiestnfruamfreinstsntd
+                            dict hits from: tiere 23%, eines 15%, sehen 9%
+                            class-preserving word-order gain +0.030
+VOYNICH B                   German  pre+suf@line     711 | train H 3.18 | TEST H 3.32  gain(word order) +0.417  gain(all order) +1.500  dict hits/1000ch  20.9 (x21.38 vs shuffled)
+                            test sample: useieniistenonohcifagenenenendnenstimalenenegehenenenenehleneshensteierenwallenereienenenoheifalenenenenerstdieneieifalteneienereneheifaltiiresenistiermalldieii
+                            dict hits from: allen 22%, aller 15%, erste 12%
+                            class-preserving word-order gain +0.006
+VOYNICH A                   Latin   glyph@line       107 | train H 3.27 | TEST H 3.31  gain(word order) +0.108  gain(all order) +1.402  dict hits/1000ch   2.5 (x8.83 vs shuffled)
+                            test sample: viiitesinesesrtaetinfinumaclatinenetestesreseeresiniuticorereretesrtaeterertesetumconteraesiinsinsetaeiumutiiiviitessiinteissintaereseereintuticocatestesteseris
+                            dict hits from: inter 38%, tenere 21%, esset 17%
+                            class-preserving word-order gain +0.072
+VOYNICH A                   Latin   pre+suf@line     511 | train H 3.16 | TEST H 3.44  gain(word order) +0.417  gain(all order) +1.403  dict hits/1000ch   2.3 (x5.75 vs shuffled)
+                            test sample: ssinibutesasfindesisitermscoettetmetmconteministcoserinsisetamusaudererberastireretcantinretireturirururiroturaterutereremercontarerirutisereriurispottisemumrco
+                            dict hits from: inter 31%, erant 13%, tanta 9%
+                            class-preserving word-order gain +0.017
+VOYNICH A                   Italian glyph@line       107 | train H 3.43 | TEST H 3.44  gain(word order) +0.109  gain(all order) +1.509  dict hits/1000ch   1.7 (x2.69 vs shuffled)
+                            test sample: liiatoconererstiotontonelamiatonenetoctersecoeseconiadaladodedopocspuodosestecodellaltesiecoinconnetioiavadalalaapercoinfeorcontiosecoeseondadaiamaterderperesor
+                            dict hits from: corte 23%, tosto 20%, puote 14%
                             class-preserving word-order gain +0.052
-CONTROL Italian edge-verboseIta-70% pre+suf,no tag    77 | train H 3.33 | TEST H 3.34  gain(word order) +0.093  gain(all order) +1.598  dict hits/1000ch   0.5 (x1.08 vs shuffled)
-                            test sample: tevilecedicolanivosesolosovodolelalalanirosenirolominorilaleditanebecamiseraraniretasipepanetivisolaretetadarogineciveselatomidolobeniradisalarelatomilarosisase
-                            class-preserving word-order gain +0.044
-VOYNICH B                   Latin   pre+suf@line     696 | train H 3.10 | TEST H 3.23  gain(word order) +0.436  gain(all order) +1.583  dict hits/1000ch   2.7 (x11.80 vs shuffled)
-                            test sample: gneremtiulisisisetcelesesesatisesumtcondatetirisesetisesissesetsatumaterebponfisesenesesisaritcontesisetisutumatetinetcontetitaratemarencontttritesiumtetconditi
-                            class-preserving word-order gain +0.011
-VOYNICH B                   German  pre+suf@line     696 | train H 3.24 | TEST H 3.38  gain(word order) +0.332  gain(all order) +1.422  dict hits/1000ch   5.7 (x4.92 vs shuffled)
-                            test sample: llelenitenenenescilasenenenertnenabtmangtreresesenerenenesdeneisehabotenehzandehereienenenthetwundehenerenehabdierereimundereieseheneserlandttneiehtentehtundmie
-                            class-preserving word-order gain +0.015
-VOYNICH A                   Italian pre+suf@line     504 | train H 3.23 | TEST H 3.40  gain(word order) +0.150  gain(all order) +1.515  dict hits/1000ch   1.4 (x4.67 vs shuffled)
-                            test sample: natonodisaracovesatutadiiacodeereadeicomepalaleicoerilaalasitipaonesidiorisairisisecometoasilidirilitirilioetidasitesidisisicomesisilitelaridindilacoeilasidiico
-                            class-preserving word-order gain +0.027
+VOYNICH A                   Italian pre+suf@line     511 | train H 3.21 | TEST H 3.41  gain(word order) +0.114  gain(all order) +1.539  dict hits/1000ch   0.5 (x2.00 vs shuffled)
+                            test sample: natanodidavaconedatutasiiacoseeseireicomerilalaiconsilaaladilifaonediriosirairiridecometaadiliririliririlioetivaditedirididicomeridilitelasisendilacoeiladidiico
+                            dict hits from: mente 40%, tanto 20%, tanta 20%
+                            class-preserving word-order gain +0.008

@@ -603,8 +603,24 @@ fn endings_main(a: &[String]) {
     }
 }
 
+/// Round 52: junction more <B_lines.txt> <out_prefix> <n> "<setting as printed by a fit>": n fresh texts from one setting, each with
+/// its own seed (and so its own word-class table), written to <out_prefix>_<seed>.txt
+fn more_main(a: &[String]) {
+    let mut p = P { beta: 0.0, gamma: 0.0, back: 0, p_mut: 0.0, p_run: 0.0, p_fresh: 0.0, c: 0, p_am: 0.0, ncls: 0, delta: 0.0, ecls: false, tight: false, p_new: 0.0 };
+    for w in a[5].split_whitespace() {
+        let i = w.find(|c: char| c.is_ascii_digit()).expect("number in setting");
+        if w.starts_with('d') { p.ecls = w.ends_with('e'); }
+        let v: f64 = w[i..].trim_end_matches('e').parse().expect("setting value");
+        match &w[..i] { "b" => p.beta = v, "g" => p.gamma = v, "back" => p.back = v as usize, "mut" => p.p_mut = v, "run" => p.p_run = v, "fr" => p.p_fresh = v, "C" => p.c = v as usize,
+            "am" => p.p_am = v, "K" => p.ncls = v as usize, "d" => p.delta = v, x => panic!("unknown setting {x}") }
+    }
+    assert_eq!(label(&p), a[5], "setting read back wrongly");
+    let m = Model::new(&read_lines(&a[2]), 2);
+    for s in 1..=a[4].parse::<u64>().unwrap() { write_lines(&format!("{}_{s}.txt", a[3]), &generate(&m, &p, &mut Rng(9000 + s))); }
+}
 fn main() {
     let a: Vec<String> = env::args().collect();
+    if a[1] == "more" { return more_main(&a); }
     if a[1] == "endings" { return endings_main(&a); }
     if a[1] == "shuffle" { return shuffle_main(&a); }
     if a[1] == "pairs" { return pairs_main(&a); }

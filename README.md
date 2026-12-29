@@ -30,7 +30,7 @@ To count as solved, a reading also needs all of these:
 
 ## Where we are
 
-51 rounds of tests so far (December 2026).
+53 rounds of tests so far (December 2026).
 
 - **It isn't random.** The words follow strict rules, and how a word looks depends on where it sits in the line.
 - **It isn't Latin, Italian or German with the letters swapped.** The text is far too predictable for that.

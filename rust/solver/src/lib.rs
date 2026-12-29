@@ -35,7 +35,7 @@ impl Rng {
 }
 
 // ---------------------------------------------------------------- parsing
-/// one transcription line: locus position (@ = paragraph start), type (P text, L label), words (None = unreadable)
+/// one transcription line: locus position ('@' = paragraph start), type (P text, L label), words (None = unreadable)
 pub struct Line { pub pos: char, pub kind: char, pub words: Vec<Option<String>> }
 pub struct Page { pub folio: String, pub v: HashMap<char, char>, pub lines: Vec<Line> }
 
@@ -123,6 +123,9 @@ pub fn parse_zl(path: &str) -> Vec<Page> {
             while k < cs.len() && is_word(cs[k]) { k += 1; }
             if k >= cs.len() || cs[k] != '>' { continue; }
             let words: String = cs[k + 1..].iter().collect();
+            // Round 53 fix: <%> marks every paragraph start. '@' only marks the first line of a text block, so a paragraph
+            // that starts lower down in a block (most of the stars section) used to pass for an ordinary line.
+            let pos = if words.contains("<%>") { '@' } else { pos };
             if let Some(p) = pages.last_mut() { p.lines.push(Line { pos, kind, words: clean_eva(words.trim_start()) }); }
         }
     }
@@ -399,6 +402,15 @@ pub fn label_pages(d: &str) -> Vec<(String, Option<char>, Vec<String>)> {
 
 #[cfg(test)]
 mod tests {
+    /// a paragraph that starts lower down in a text block counts as a paragraph start (Round 53)
+    #[test]
+    fn paragraph_starts() {
+        let p = std::env::temp_dir().join("zl_paragraph_test.txt");
+        std::fs::write(&p, "<f1r>  <! $I=S $L=B>\n<f1r.1,@P0>  <%>pol.dar\n<f1r.2,+P0>  dy<$>\n<f1r.3,+P0>  <%>tol.ar\n<f1r.4,+P0>  chol\n").unwrap();
+        let pg = super::parse_zl(p.to_str().unwrap());
+        assert_eq!(pg[0].lines.iter().map(|l| l.pos == '@').collect::<Vec<_>>(), [true, false, true, false]);
+        assert_eq!(pg[0].lines[2].words, [Some("tol".to_string()), Some("ar".to_string())]);
+    }
     use super::*;
     #[test]
     fn eva_and_slots() {

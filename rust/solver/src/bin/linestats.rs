@@ -199,6 +199,10 @@ fn main() {
         println!("  {name:28}{v:10.1}{vn:10.1}{:8.2}{:>22}{:>22}{:>24}", v / vn, format!("{cf:+.3} (null {cfn:+.3})"), format!("{cl:+.3} (null {cln:+.3})"), format!("{cw:+.3} (null {cwn:+.3})"));
     }
     for (name, pages) in &texts { fullness_test(name, pages, false); }
+    // Round 53 check: paragraph-first lines have longer first words, so the first word's shrinkage is also measured without them
+    let no_first = |l: &[Pg]| -> Vec<Pg> { l.iter().map(|pg| (0..pg.len()).filter(|&i| !pg[i].0 && i + 1 < pg.len() && !pg[i + 1].0).map(|i| pg[i].clone()).chain([(false, vec![])]).collect()).collect() };
+    fullness_test("Voynich B, no paragraph-first lines", &no_first(&lb), true);
+    fullness_test("Voynich A, no paragraph-first lines", &no_first(&la), true);
     println!("\n2. Is the paragraph's first line its own class beyond its first word?");
     first_line_test("Voynich B", &lb, &mut rng);
     first_line_test("Voynich A", &la, &mut rng);

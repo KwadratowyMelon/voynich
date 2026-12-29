@@ -1,30 +1,30 @@
-CONTROL Latin glyph + edge null glyphsLat-1st glyph@line    nulls: 7 of 63 edge types = 18% of edge tokens, 4.4% of all | no nulls: TEST H 2.93 gain +1.044 dict 42.3 | with nulls: TEST H 2.81 gain +1.190 dict 49.4/1000
-                                    null units: f@F f@^ k@^ m@$ p@F p@^ t@^
+CONTROL Latin glyph + edge null glyphsLat-1st glyph@line    nulls: 9 of 64 edge types = 18% of edge tokens, 4.5% of all | no nulls: TEST H 2.93 gain +1.053 dict 42.2 | with nulls: TEST H 2.80 gain +1.188 dict 49.5/1000
+                                    null units: f@F f@^ k@F k@^ m@$ p@F p@^ t@F t@^
                                     test sample: onintrarisedneperspiciquidempossethisrebuscumiteragminisnostriimpedireturnonomittendumsibiconsiliumnerviiexistimaveruntlocinaturaerathaecquemlocumnost
-VOYNICH B                           Latin   glyph@line    nulls: 28 of 70 edge types = 22% of edge tokens, 5.0% of all | no nulls: TEST H 3.35 gain +0.002 dict 12.2 | with nulls: TEST H 3.31 gain +0.054 dict 15.7/1000
-                                    null units: c@$ cfh@$ ch@F ch@^ ckh@$ ckh@^ cth@$ cth@^ d@$ e@F ee@F f@$ f@F f@^ g@$ h@^ k@F l@F p@$ p@F p@^ s@$ sh@F sh@^ t@$ t@F t@^ y@$
-                                    test sample: vibuenestnexriartsessianttrianttrintuertilopopppiarantueranterantsestarantueranteseseaettsissoperesnesiaeterinterantenesianttranterintsiossuerantnatse
-VOYNICH A                           Latin   glyph@line    nulls: 17 of 76 edge types = 11% of edge tokens, 3.3% of all | no nulls: TEST H 3.34 gain +0.064 dict 2.2 | with nulls: TEST H 3.38 gain +0.073 dict 1.2/1000
-                                    null units: cfh@$ ch@$ ckh@$ cth@$ e@$ e@^ ee@$ ee@^ f@^ g@$ h@F i@$ i@^ in@F p@^ q@$ q@F
-                                    test sample: sssutatumenenrtiatusgusisacatusesetattenretaeretusidicorareratatrtiatarertetadisconterietumstumsetiaibidiocoatentumsteuntustiaretaereumvivicocatentent
-CONTROL Italian 2-letter + filler edgesIta-70% pre+suf@line  nulls: 48 of 310 edge types = 10% of edge tokens, 1.9% of all | no nulls: TEST H 3.27 gain +1.128 dict 28.4 | with nulls: TEST H 3.25 gain +1.175 dict 29.4/1000
-                                    null units: -chy@^ -edy@F -eey@F -eol@F -ir@$ -m@$ -oiin@^ -oly@^ ai-@$ al-@^ arag@^ che-@$ checkh-@$ cheok-@$ chk-@$ cholk-@$ cth-@$ d-@$ l@$ lk-@$ lo-@$ o@^ od-@$ ol-@$ opch-@$ ot-@$ otch-@$ pchallar-@$ psh-@$ qokeeo-@$
-                                    test sample: nellopiucaldoassairadicheperparlardistintoiaefesibeatricequalfeondidaniellonabuccodalionosorlevandodirondachelaveafattoingiusialetamentefelloedisravis
-VOYNICH B                           Latin   pre+suf@line  nulls: 30 of 288 edge types = 5% of edge tokens, 1.0% of all | no nulls: TEST H 3.23 gain +0.008 dict 2.7 | with nulls: TEST H 3.20 gain +0.013 dict 5.0/1000
-                                    null units: -air@^ -chy@^ -dy@F -dy@^ -eeol@^ -l@^ -ody@^ -oiin@^ alch-@$ chedy-@$ dal-@$ dcho-@^ dy-@$ kair-@$ kol-@$ o-@$ och-@^ oke-@^ otch-@$ pch-@$ pch-@F psheol-@^ qoky-@$ sair-@^ shed-@^ solk-@^ te-@^ teed-@$ tocth-@^ ykee-@^
-                                    test sample: gnerertiumisisisetcalesesesarisesumtpondereririseserisesistesessatumaterenionitesebesesisaritmantetiserisutumeterinetcunteritaraterarencontttrisetiumt
-VOYNICH A                           Latin   pre+suf@line  nulls: 34 of 224 edge types = 7% of edge tokens, 1.6% of all | no nulls: TEST H 3.37 gain +0.038 dict 2.5 | with nulls: TEST H 3.45 gain +0.037 dict 1.9/1000
-                                    null units: -air@^ -eeol@$ -y@F ch-@^ chok-@^ chold-@$ dai-@^ dche-@^ dod-@$ kch-@$ kod-@F l@^ ld-@$ od-@$ odch-@^ okch-@^ oksh-@^ osh-@^ oyk-@^ p-@F pch-@F pyd-@^ qok-@^ r-@$ shod-@^ shot-@^ t-@F to-@$ tod-@^ ych-@^
-                                    test sample: etuarresamantcusatiteraeantsiitiesientionarereentutereerasereletusesarteseeraresintcotuisuresenerebaneratorereserisesesesentcosesererirateriararantoer
+CONTROL Italian 2-letter + filler edgesIta-70% pre+suf@line  nulls: 50 of 335 edge types = 10% of edge tokens, 1.9% of all | no nulls: TEST H 3.28 gain +1.140 dict 28.8 | with nulls: TEST H 3.25 gain +1.171 dict 29.0/1000
+                                    null units: -aly@$ -am@F -dy@F -eedy@F -eey@F -eol@F -in@F -ir@^ -ody@F -oiin@^ ai-@$ ar-@$ arag@^ ch-@$ chckh-@$ chcth-@$ che-@$ cheok-@$ chk-@$ cholk-@$ cth-@$ d-@$ dai-@^ l@^ lk-@$ lke-@$ lo-@$ ol-@$ olch-@$ olk-@F
+                                    test sample: enellopiucaldoassairadicheperparlardistintoaifesibeatricequalfeondidaniellonabuccodadionosorlevandodirondachelaveafattoingiusioditamentefelloedisnamis
 NONSENSE self-citation              Latin   glyph@line    nulls: 25 of 67 edge types = 33% of edge tokens, 7.1% of all | no nulls: TEST H 3.45 gain -0.005 dict 1.7 | with nulls: TEST H 3.41 gain +0.001 dict 2.5/1000
                                     null units: a@F ch@^ ckh@$ ckh@^ cth@^ d@$ e@$ ee@$ f@^ h@$ h@^ i@$ i@^ in@F l@$ m@$ o@^ p@^ q@F q@^ r@$ s@$ s@^ sh@F sh@^
                                     test sample: quqllquhtentetasteritaesesarinteseriessrumesposritaerumerierstitusestsetateseseseriersesteriaesliacitusersurererumeritaererumteriaderesteneristitustun
-VOYNICH B                           Italian glyph@line    nulls: 10 of 70 edge types = 1% of edge tokens, 0.3% of all | no nulls: TEST H 3.42 gain +0.106 dict 1.5 | with nulls: TEST H 3.41 gain +0.125 dict 4.2/1000
-                                    null units: c@$ cfh@$ ckh@$ ckh@^ h@$ h@^ i@$ iiin@^ l@F o@F
-                                    test sample: gghionmecarocanntisolaprdicoonticoontcomenoidelalaeeltisicomesicoesicolaroisicomesicoerapiianoliedeltralenarcartienentcoesicoecarticoosicoestcogauaram
 NONSENSE self-citation              Latin   pre+suf@line  nulls: 17 of 297 edge types = 2% of edge tokens, 0.5% of all | no nulls: TEST H 3.36 gain +0.014 dict 1.1 | with nulls: TEST H 3.39 gain +0.007 dict 2.0/1000
                                     null units: -aiiin@^ -am@^ -eo@^ -iin@^ -in@^ -s@$ chcth-@$ ched-@^ dy-@$ l-@$ s@$ sh-@F shckh-@^ shd-@^ shk-@^ y-@^ ypch-@^
                                     test sample: remetanoodesemiiraseserenoereminienotusurepesapetumilirerererenoteceiiretenoreinoeinieuderinotetaereseremiireereemereinetaoeteturarecemilirenoreetaere
-VOYNICH B                           Italian pre+suf@line  nulls: 18 of 288 edge types = 2% of edge tokens, 0.4% of all | no nulls: TEST H 3.34 gain +0.020 dict 0.8 | with nulls: TEST H 3.35 gain +0.033 dict 1.0/1000
-                                    null units: -aiin@F -am@^ -chy@^ -dy@F -edy@F -eeol@^ -es@^ dai-@^ dcho-@^ o@^ otal-@$ pched-@F pcheo-@^ poch-@^ s@$ tod-@^ ykai-@^ yshe-@^
-                                    test sample: nruraennonepeperediumeletemanelecoidinorarasavetetasereneoleraevicodimalogicsiralererepelasisinotineraserucoterasemegicorasemetutaletedicoiianatinnoil
+VOYNICH B                           Latin   glyph@line    nulls: 18 of 75 edge types = 12% of edge tokens, 2.6% of all | no nulls: TEST H 3.30 gain +0.054 dict 8.9 | with nulls: TEST H 3.30 gain +0.048 dict 13.4/1000
+                                    null units: c@$ cfh@$ ch@$ ch@^ ckh@$ cph@F cth@^ e@$ ee@$ ee@F g@$ h@F i@$ i@F i@^ p@^ sh@$ sh@^
+                                    test sample: viilibuenestnexriartsessianttrianttrintuertcicopopiarantueranterantsestarantueranteseseaettscinoperesnesiaeterinterantenesianttranterintscoonsuerantna
+VOYNICH B                           Latin   pre+suf@line  nulls: 32 of 303 edge types = 4% of edge tokens, 0.7% of all | no nulls: TEST H 3.27 gain +0.003 dict 2.8 | with nulls: TEST H 3.23 gain +0.007 dict 2.2/1000
+                                    null units: -chy@F -dy@^ -eedy@F -eey@F -eo@F -eol@F -l@F -or@F -r@^ -y@^ alch-@$ alo-@$ chl-@$ dai-@^ dal-@$ dche-@^ dched-@^ dcheo-@^ dcho-@^ dyt-@^ kair-@$ kedy-@$ kol-@$ lche-@$ lsh-@$ otch-@$ pcholk-@F poch-@F qo-@$ qoky-@$
+                                    test sample: llimibtiumerararetcaverererisirerumtcodasisebererisererarseritrinumitisitconfeseseserereritetcotiseriseretumatiseretcontisetinitibidarcontttsatisiumte
+VOYNICH B                           Italian glyph@line    nulls: 21 of 75 edge types = 19% of edge tokens, 4.3% of all | no nulls: TEST H 3.37 gain +0.117 dict 7.2 | with nulls: TEST H 3.44 gain +0.127 dict 3.9/1000
+                                    null units: c@$ cfh@$ ch@$ ckh@$ ckh@^ cth@$ cth@^ d@$ e@$ ee@$ ee@^ f@$ g@$ h@$ h@F i@^ l@$ p@^ s@$ sh@$ x@^
+                                    test sample: fuilarmecarocarntiloraprdicoonticoontcomenoeralaltisicomesicoelicoraroilicomesicoerapiianoretralenarcartienestcoelicoecarticoolicoestcoauaramesicocior
+VOYNICH B                           Italian pre+suf@line  nulls: 13 of 303 edge types = 2% of edge tokens, 0.3% of all | no nulls: TEST H 3.36 gain +0.027 dict 0.5 | with nulls: TEST H 3.36 gain +0.029 dict 0.5/1000
+                                    null units: -s@F aiin-@$ ched-@$ cth-@^ dched-@^ lot-@$ m@$ olshe-@^ pcheo-@F pcheod-@F tocth-@^ tshd-@F y@^
+                                    test sample: cuvosieinorararapediomatanaseratacoodiopeselaranavelalalautasaapiconomeridichlidetadadalapilosiomiraselalicomeselamediloselesosiviniladicoooelamiinoot
+VOYNICH A                           Latin   glyph@line    nulls: 23 of 76 edge types = 16% of edge tokens, 4.8% of all | no nulls: TEST H 3.31 gain +0.077 dict 2.5 | with nulls: TEST H 3.38 gain +0.049 dict 1.6/1000
+                                    null units: c@^ cfh@$ ch@^ ckh@^ cph@$ cph@F cth@F e@$ e@^ ee@$ ee@^ g@$ h@$ h@F h@^ i@$ i@^ k@F p@$ q@$ q@F s@^ y@^
+                                    test sample: lsitatumesesrtiatusdusonstusesetattesretaeretuscocisirareratatrtiadarertetaconsinterietumstumsetiacococilifiitestumsdeustustiaretaereumloliistesdestes
+VOYNICH A                           Latin   pre+suf@line  nulls: 16 of 231 edge types = 3% of edge tokens, 0.8% of all | no nulls: TEST H 3.44 gain +0.011 dict 2.3 | with nulls: TEST H 3.46 gain +0.003 dict 4.5/1000
+                                    null units: -m@^ a-@$ chcth-@$ chek-@$ cho-@$ daii-@$ daiin-@$ ko-@$ o-@$ oksh-@^ or-@$ ot-@$ otar-@$ tch-@$ to-@F tosh-@^
+                                    test sample: ssatiieresisantesabamertscoettetmettcontiritisrcosesitsiserutdsaateseriesesriresetpantatremiserusisarusirotusamesutesesetescontesesisutiseserierispotr
