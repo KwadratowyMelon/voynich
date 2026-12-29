@@ -1,0 +1,297 @@
+== joint: 800 random settings
+Voynich B: gap 0.246  pairs 20.1  edge 0.171
+highest edge part of any of the 800 texts: 0.225
+best 10 settings, mean of 10 fresh runs: joint misfit, fit distance, gap, pairs, edge
+b1.5 g1.00 back8 mut0.9 run0.00 fr0.20 C8 am0.20 K16 d2.0e           2.754 ± 0.488 |   1.901 ± 0.270 |   0.268 ± 0.055 |  43.042 ± 14.417 |   0.080 ± 0.014
+b2.0 g1.00 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.475 ± 0.241 |   1.569 ± 0.183 |   0.239 ± 0.034 |  25.658 ± 8.484 |   0.126 ± 0.022
+b4.0 g1.00 back30 mut0.9 run0.30 fr0.20 C4 am0.50 K32 d1.6e          1.895 ± 0.364 |   2.138 ± 0.205 |   0.186 ± 0.026 |  16.326 ± 8.090 |   0.117 ± 0.018
+b3.0 g1.00 back5 mut0.9 run0.00 fr0.03 C4 am0.35 K64 d1.4e           1.704 ± 0.373 |   1.938 ± 0.243 |   0.201 ± 0.030 |  16.363 ± 6.571 |   0.121 ± 0.024
+b3.0 g0.50 back5 mut0.7 run0.10 fr0.20 C4 am0.20 K16 d1.4e           2.192 ± 0.479 |   2.366 ± 0.093 |   0.178 ± 0.048 |  16.507 ± 4.411 |   0.104 ± 0.020
+b3.0 g0.25 back3 mut0.9 run0.00 fr0.10 C4 am0.20 K64 d1.2e           1.841 ± 0.368 |   2.347 ± 0.105 |   0.189 ± 0.023 |  15.802 ± 6.841 |   0.125 ± 0.023
+b2.0 g0.50 back30 mut0.9 run0.30 fr0.03 C8 am0.50 K8 d1.2e           2.271 ± 0.733 |   2.268 ± 0.419 |   0.195 ± 0.059 |  24.985 ± 19.957 |   0.117 ± 0.033
+b2.0 g0.50 back2 mut0.7 run0.30 fr0.40 C8 am0.20 K128 d1.2e          1.618 ± 0.213 |   2.408 ± 0.141 |   0.224 ± 0.032 |  30.166 ± 6.147 |   0.149 ± 0.021
+b4.0 g0.25 back30 mut0.9 run0.00 fr0.03 C4 am0.35 K16 d1.4e          2.009 ± 0.524 |   2.603 ± 0.234 |   0.182 ± 0.042 |  11.162 ± 8.079 |   0.138 ± 0.028
+b1.5 g0.25 back5 mut0.7 run0.20 fr0.40 C8 am0.50 K128 d1.4e          1.887 ± 0.402 |   1.713 ± 0.163 |   0.239 ± 0.019 |  30.723 ± 10.575 |   0.102 ± 0.020
+
+== joint: 60 variants of each of three settings
+Voynich B: gap 0.246  pairs 20.1  edge 0.171
+highest edge part of any of the 180 texts: 0.166
+best 10 settings, mean of 10 fresh runs: joint misfit, fit distance, gap, pairs, edge
+b2.0 g1.00 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.486 ± 0.285 |   1.641 ± 0.285 |   0.217 ± 0.033 |  26.462 ± 4.460 |   0.125 ± 0.017
+b2.0 g1.00 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K64 d1.2e           1.427 ± 0.288 |   1.487 ± 0.137 |   0.233 ± 0.031 |  25.911 ± 8.081 |   0.124 ± 0.013
+b2.0 g1.00 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.308 ± 0.395 |   1.624 ± 0.178 |   0.231 ± 0.029 |  18.877 ± 8.080 |   0.136 ± 0.025
+b2.0 g0.75 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.634 ± 0.288 |   1.893 ± 0.131 |   0.218 ± 0.053 |  24.571 ± 7.296 |   0.129 ± 0.017
+b2.0 g0.25 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.757 ± 0.229 |   2.363 ± 0.117 |   0.231 ± 0.048 |  23.183 ± 10.495 |   0.134 ± 0.025
+b3.0 g0.75 back5 mut0.9 run0.00 fr0.03 C4 am0.35 K64 d1.4e           1.707 ± 0.284 |   2.118 ± 0.341 |   0.202 ± 0.030 |  17.872 ± 6.005 |   0.129 ± 0.032
+b2.0 g0.25 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.454 ± 0.212 |   2.253 ± 0.146 |   0.236 ± 0.029 |  25.752 ± 5.847 |   0.142 ± 0.018
+b3.0 g1.00 back5 mut0.9 run0.00 fr0.03 C4 am0.35 K64 d2.0e           1.823 ± 0.467 |   1.842 ± 0.334 |   0.235 ± 0.035 |  23.845 ± 10.398 |   0.105 ± 0.023
+b2.0 g0.75 back2 mut0.9 run0.30 fr0.20 C8 am0.35 K8 d1.2e            1.430 ± 0.315 |   1.906 ± 0.242 |   0.227 ± 0.035 |  22.716 ± 4.831 |   0.134 ± 0.026
+b2.0 g1.00 back2 mut0.9 run0.00 fr0.20 C16 am0.35 K8 d1.2e           1.612 ± 0.504 |   2.042 ± 0.248 |   0.280 ± 0.050 |  26.794 ± 9.889 |   0.143 ± 0.022
+
+== measure: the 100 texts of Round 52
+B_lines.txt                  dist  0.00  gap 0.246  pairs  20.1  edge 0.171
+1_junction_1.txt             dist  1.21  gap 0.041  pairs  -2.1  edge 0.100
+1_junction_10.txt            dist  1.43  gap 0.077  pairs   2.9  edge 0.076
+1_junction_11.txt            dist  1.64  gap 0.080  pairs  -1.2  edge 0.026
+1_junction_12.txt            dist  1.11  gap 0.075  pairs  -6.0  edge 0.069
+1_junction_13.txt            dist  1.55  gap 0.086  pairs  -1.9  edge 0.042
+1_junction_14.txt            dist  1.39  gap 0.066  pairs  -5.5  edge 0.030
+1_junction_15.txt            dist  1.45  gap 0.081  pairs   7.6  edge 0.062
+1_junction_16.txt            dist  1.23  gap 0.040  pairs  -2.5  edge 0.057
+1_junction_17.txt            dist  1.54  gap 0.036  pairs   6.3  edge 0.055
+1_junction_18.txt            dist  1.67  gap 0.030  pairs  -0.3  edge 0.052
+1_junction_19.txt            dist  1.74  gap 0.028  pairs  -3.0  edge 0.072
+1_junction_2.txt             dist  1.39  gap 0.025  pairs   1.7  edge 0.060
+1_junction_20.txt            dist  1.37  gap 0.063  pairs  -0.7  edge 0.037
+1_junction_3.txt             dist  1.31  gap 0.013  pairs  -2.0  edge 0.038
+1_junction_4.txt             dist  1.41  gap 0.055  pairs   2.0  edge 0.047
+1_junction_5.txt             dist  1.58  gap 0.041  pairs   1.4  edge 0.061
+1_junction_6.txt             dist  1.51  gap 0.067  pairs   4.0  edge 0.047
+1_junction_7.txt             dist  1.46  gap 0.052  pairs  -5.0  edge 0.058
+1_junction_8.txt             dist  1.63  gap 0.022  pairs   3.8  edge 0.038
+1_junction_9.txt             dist  1.21  gap 0.085  pairs  -5.9  edge 0.029
+2_hashed_K16_1.txt           dist  1.27  gap 0.234  pairs  25.4  edge 0.083
+2_hashed_K16_10.txt          dist  1.20  gap 0.266  pairs  40.6  edge 0.059
+2_hashed_K16_11.txt          dist  1.25  gap 0.283  pairs  63.4  edge 0.041
+2_hashed_K16_12.txt          dist  1.25  gap 0.346  pairs  53.7  edge 0.127
+2_hashed_K16_13.txt          dist  1.26  gap 0.208  pairs  46.6  edge 0.089
+2_hashed_K16_14.txt          dist  1.11  gap 0.313  pairs  55.0  edge 0.130
+2_hashed_K16_15.txt          dist  1.21  gap 0.245  pairs  29.7  edge 0.103
+2_hashed_K16_16.txt          dist  1.02  gap 0.244  pairs  41.0  edge 0.087
+2_hashed_K16_17.txt          dist  1.20  gap 0.274  pairs  49.6  edge 0.115
+2_hashed_K16_18.txt          dist  1.28  gap 0.318  pairs  61.0  edge 0.101
+2_hashed_K16_19.txt          dist  1.29  gap 0.335  pairs  60.7  edge 0.083
+2_hashed_K16_2.txt           dist  1.97  gap 0.306  pairs  58.2  edge 0.171
+2_hashed_K16_20.txt          dist  1.37  gap 0.216  pairs  40.7  edge 0.107
+2_hashed_K16_3.txt           dist  0.98  gap 0.272  pairs  58.3  edge 0.114
+2_hashed_K16_4.txt           dist  1.38  gap 0.267  pairs  38.0  edge 0.104
+2_hashed_K16_5.txt           dist  1.17  gap 0.320  pairs  71.5  edge 0.126
+2_hashed_K16_6.txt           dist  1.02  gap 0.324  pairs  53.8  edge 0.103
+2_hashed_K16_7.txt           dist  1.27  gap 0.266  pairs  29.4  edge 0.107
+2_hashed_K16_8.txt           dist  1.26  gap 0.252  pairs  37.3  edge 0.097
+2_hashed_K16_9.txt           dist  1.39  gap 0.260  pairs  39.6  edge 0.099
+3_spelling_K16_1.txt         dist  1.40  gap 0.236  pairs  32.0  edge 0.118
+3_spelling_K16_10.txt        dist  1.50  gap 0.329  pairs  30.1  edge 0.105
+3_spelling_K16_11.txt        dist  0.97  gap 0.274  pairs  42.0  edge 0.115
+3_spelling_K16_12.txt        dist  1.54  gap 0.306  pairs  49.0  edge 0.179
+3_spelling_K16_13.txt        dist  1.22  gap 0.284  pairs  43.1  edge 0.118
+3_spelling_K16_14.txt        dist  1.35  gap 0.276  pairs  52.2  edge 0.081
+3_spelling_K16_15.txt        dist  1.13  gap 0.240  pairs  46.5  edge 0.077
+3_spelling_K16_16.txt        dist  1.24  gap 0.247  pairs  48.3  edge 0.092
+3_spelling_K16_17.txt        dist  1.14  gap 0.336  pairs  55.8  edge 0.101
+3_spelling_K16_18.txt        dist  1.20  gap 0.293  pairs  42.8  edge 0.099
+3_spelling_K16_19.txt        dist  1.38  gap 0.322  pairs  36.9  edge 0.134
+3_spelling_K16_2.txt         dist  1.22  gap 0.266  pairs  35.7  edge 0.113
+3_spelling_K16_20.txt        dist  1.29  gap 0.317  pairs  29.9  edge 0.124
+3_spelling_K16_3.txt         dist  1.47  gap 0.272  pairs  57.4  edge 0.112
+3_spelling_K16_4.txt         dist  1.16  gap 0.329  pairs  46.2  edge 0.152
+3_spelling_K16_5.txt         dist  1.34  gap 0.317  pairs  60.1  edge 0.123
+3_spelling_K16_6.txt         dist  1.21  gap 0.329  pairs  40.0  edge 0.181
+3_spelling_K16_7.txt         dist  1.09  gap 0.294  pairs  42.7  edge 0.081
+3_spelling_K16_8.txt         dist  1.56  gap 0.337  pairs  53.5  edge 0.124
+3_spelling_K16_9.txt         dist  1.25  gap 0.271  pairs  33.9  edge 0.118
+4_spelling_K32_1.txt         dist  1.86  gap 0.158  pairs  18.6  edge 0.101
+4_spelling_K32_10.txt        dist  1.68  gap 0.209  pairs  17.3  edge 0.123
+4_spelling_K32_11.txt        dist  1.58  gap 0.140  pairs   9.0  edge 0.087
+4_spelling_K32_12.txt        dist  1.31  gap 0.186  pairs  20.1  edge 0.127
+4_spelling_K32_13.txt        dist  1.80  gap 0.151  pairs  12.2  edge 0.086
+4_spelling_K32_14.txt        dist  1.97  gap 0.168  pairs  17.4  edge 0.063
+4_spelling_K32_15.txt        dist  1.49  gap 0.099  pairs  17.6  edge 0.060
+4_spelling_K32_16.txt        dist  1.75  gap 0.149  pairs  19.6  edge 0.109
+4_spelling_K32_17.txt        dist  1.63  gap 0.131  pairs   2.9  edge 0.091
+4_spelling_K32_18.txt        dist  1.94  gap 0.129  pairs  14.9  edge 0.062
+4_spelling_K32_19.txt        dist  1.48  gap 0.212  pairs  17.7  edge 0.112
+4_spelling_K32_2.txt         dist  1.56  gap 0.148  pairs  21.3  edge 0.078
+4_spelling_K32_20.txt        dist  1.77  gap 0.172  pairs  20.2  edge 0.071
+4_spelling_K32_3.txt         dist  1.49  gap 0.107  pairs   9.0  edge 0.074
+4_spelling_K32_4.txt         dist  1.69  gap 0.185  pairs  20.4  edge 0.094
+4_spelling_K32_5.txt         dist  1.63  gap 0.138  pairs  16.4  edge 0.107
+4_spelling_K32_6.txt         dist  1.41  gap 0.171  pairs  21.1  edge 0.092
+4_spelling_K32_7.txt         dist  1.93  gap 0.192  pairs   4.1  edge 0.111
+4_spelling_K32_8.txt         dist  1.49  gap 0.154  pairs   7.1  edge 0.138
+4_spelling_K32_9.txt         dist  1.68  gap 0.097  pairs  11.9  edge 0.072
+5_spelling_K32_strong_1.txt  dist  1.75  gap 0.362  pairs  47.1  edge 0.142
+5_spelling_K32_strong_10.txt dist  1.89  gap 0.349  pairs  63.1  edge 0.162
+5_spelling_K32_strong_11.txt dist  1.57  gap 0.371  pairs  56.0  edge 0.109
+5_spelling_K32_strong_12.txt dist  1.51  gap 0.452  pairs  77.7  edge 0.163
+5_spelling_K32_strong_13.txt dist  1.74  gap 0.411  pairs  54.4  edge 0.120
+5_spelling_K32_strong_14.txt dist  2.59  gap 0.376  pairs  84.3  edge 0.102
+5_spelling_K32_strong_15.txt dist  1.32  gap 0.393  pairs  43.3  edge 0.142
+5_spelling_K32_strong_16.txt dist  2.18  gap 0.362  pairs  70.9  edge 0.082
+5_spelling_K32_strong_17.txt dist  1.85  gap 0.331  pairs  46.9  edge 0.155
+5_spelling_K32_strong_18.txt dist  1.80  gap 0.420  pairs  77.8  edge 0.109
+5_spelling_K32_strong_19.txt dist  1.92  gap 0.427  pairs  67.4  edge 0.147
+5_spelling_K32_strong_2.txt  dist  1.99  gap 0.407  pairs  78.0  edge 0.123
+5_spelling_K32_strong_20.txt dist  1.72  gap 0.371  pairs  49.6  edge 0.185
+5_spelling_K32_strong_3.txt  dist  1.86  gap 0.388  pairs  64.9  edge 0.162
+5_spelling_K32_strong_4.txt  dist  1.66  gap 0.429  pairs  93.3  edge 0.150
+5_spelling_K32_strong_5.txt  dist  1.69  gap 0.424  pairs  65.0  edge 0.127
+5_spelling_K32_strong_6.txt  dist  1.74  gap 0.400  pairs  53.5  edge 0.127
+5_spelling_K32_strong_7.txt  dist  1.85  gap 0.346  pairs  63.4  edge 0.116
+5_spelling_K32_strong_8.txt  dist  1.91  gap 0.373  pairs  46.7  edge 0.168
+5_spelling_K32_strong_9.txt  dist  1.83  gap 0.439  pairs  63.9  edge 0.153
+
+== measure: 40 fresh texts each of the two best settings (A_K8, B_K64)
+B_lines.txt                  dist  0.00  gap 0.246  pairs  20.1  edge 0.171
+A_K8_1.txt                   dist  1.89  gap 0.178  pairs  23.2  edge 0.115
+A_K8_10.txt                  dist  1.52  gap 0.258  pairs   6.3  edge 0.137
+A_K8_11.txt                  dist  1.61  gap 0.263  pairs  11.2  edge 0.141
+A_K8_12.txt                  dist  1.35  gap 0.292  pairs  27.5  edge 0.133
+A_K8_13.txt                  dist  1.60  gap 0.259  pairs  23.8  edge 0.103
+A_K8_14.txt                  dist  2.04  gap 0.281  pairs  32.1  edge 0.144
+A_K8_15.txt                  dist  1.47  gap 0.191  pairs  28.9  edge 0.120
+A_K8_16.txt                  dist  1.69  gap 0.205  pairs  13.8  edge 0.114
+A_K8_17.txt                  dist  1.64  gap 0.178  pairs  22.2  edge 0.100
+A_K8_18.txt                  dist  1.56  gap 0.242  pairs  26.3  edge 0.159
+A_K8_19.txt                  dist  1.61  gap 0.283  pairs  24.9  edge 0.137
+A_K8_2.txt                   dist  1.59  gap 0.216  pairs  16.1  edge 0.129
+A_K8_20.txt                  dist  1.94  gap 0.225  pairs  16.3  edge 0.178
+A_K8_21.txt                  dist  1.79  gap 0.184  pairs  18.1  edge 0.115
+A_K8_22.txt                  dist  1.64  gap 0.255  pairs  21.2  edge 0.125
+A_K8_23.txt                  dist  1.74  gap 0.210  pairs  17.4  edge 0.143
+A_K8_24.txt                  dist  1.68  gap 0.278  pairs  32.5  edge 0.124
+A_K8_25.txt                  dist  1.92  gap 0.243  pairs  14.4  edge 0.118
+A_K8_26.txt                  dist  1.54  gap 0.258  pairs  24.1  edge 0.141
+A_K8_27.txt                  dist  1.39  gap 0.182  pairs  21.3  edge 0.102
+A_K8_28.txt                  dist  1.62  gap 0.231  pairs  29.9  edge 0.161
+A_K8_29.txt                  dist  1.46  gap 0.244  pairs  27.2  edge 0.095
+A_K8_3.txt                   dist  1.39  gap 0.200  pairs  36.2  edge 0.120
+A_K8_30.txt                  dist  1.29  gap 0.257  pairs  26.2  edge 0.137
+A_K8_31.txt                  dist  1.78  gap 0.200  pairs  18.0  edge 0.103
+A_K8_32.txt                  dist  1.75  gap 0.181  pairs  20.9  edge 0.145
+A_K8_33.txt                  dist  1.58  gap 0.217  pairs  30.9  edge 0.117
+A_K8_34.txt                  dist  1.59  gap 0.284  pairs  34.9  edge 0.148
+A_K8_35.txt                  dist  1.79  gap 0.293  pairs   9.7  edge 0.134
+A_K8_36.txt                  dist  1.87  gap 0.234  pairs  19.8  edge 0.175
+A_K8_37.txt                  dist  1.47  gap 0.270  pairs  32.5  edge 0.127
+A_K8_38.txt                  dist  1.60  gap 0.178  pairs  26.9  edge 0.093
+A_K8_39.txt                  dist  1.51  gap 0.290  pairs  17.0  edge 0.186
+A_K8_4.txt                   dist  1.50  gap 0.180  pairs  22.9  edge 0.111
+A_K8_40.txt                  dist  1.89  gap 0.224  pairs  19.3  edge 0.138
+A_K8_5.txt                   dist  1.50  gap 0.226  pairs  17.6  edge 0.135
+A_K8_6.txt                   dist  1.81  gap 0.241  pairs  27.6  edge 0.141
+A_K8_7.txt                   dist  1.34  gap 0.218  pairs  28.8  edge 0.134
+A_K8_8.txt                   dist  1.89  gap 0.240  pairs  19.1  edge 0.147
+A_K8_9.txt                   dist  1.92  gap 0.174  pairs  13.6  edge 0.106
+B_K64_1.txt                  dist  1.88  gap 0.164  pairs  26.5  edge 0.132
+B_K64_10.txt                 dist  1.65  gap 0.247  pairs  21.5  edge 0.117
+B_K64_11.txt                 dist  1.40  gap 0.235  pairs  38.7  edge 0.136
+B_K64_12.txt                 dist  1.27  gap 0.188  pairs  24.0  edge 0.121
+B_K64_13.txt                 dist  1.50  gap 0.254  pairs  31.9  edge 0.131
+B_K64_14.txt                 dist  1.60  gap 0.275  pairs  31.5  edge 0.136
+B_K64_15.txt                 dist  1.68  gap 0.266  pairs  23.3  edge 0.115
+B_K64_16.txt                 dist  1.44  gap 0.222  pairs  19.7  edge 0.100
+B_K64_17.txt                 dist  1.30  gap 0.225  pairs  46.8  edge 0.111
+B_K64_18.txt                 dist  1.90  gap 0.224  pairs  21.6  edge 0.110
+B_K64_19.txt                 dist  1.49  gap 0.216  pairs  16.6  edge 0.104
+B_K64_2.txt                  dist  1.62  gap 0.272  pairs  33.0  edge 0.159
+B_K64_20.txt                 dist  1.71  gap 0.211  pairs  18.6  edge 0.163
+B_K64_21.txt                 dist  1.23  gap 0.273  pairs  22.7  edge 0.134
+B_K64_22.txt                 dist  1.55  gap 0.229  pairs  24.4  edge 0.129
+B_K64_23.txt                 dist  1.32  gap 0.229  pairs  21.6  edge 0.104
+B_K64_24.txt                 dist  1.56  gap 0.233  pairs  36.8  edge 0.077
+B_K64_25.txt                 dist  1.53  gap 0.231  pairs  31.8  edge 0.129
+B_K64_26.txt                 dist  1.36  gap 0.228  pairs  20.0  edge 0.095
+B_K64_27.txt                 dist  1.98  gap 0.259  pairs  36.0  edge 0.158
+B_K64_28.txt                 dist  1.25  gap 0.264  pairs  14.7  edge 0.124
+B_K64_29.txt                 dist  1.62  gap 0.261  pairs  33.8  edge 0.113
+B_K64_3.txt                  dist  1.45  gap 0.238  pairs  20.6  edge 0.106
+B_K64_30.txt                 dist  1.42  gap 0.276  pairs  22.4  edge 0.115
+B_K64_31.txt                 dist  1.47  gap 0.226  pairs  29.7  edge 0.130
+B_K64_32.txt                 dist  1.69  gap 0.239  pairs  31.2  edge 0.144
+B_K64_33.txt                 dist  1.60  gap 0.247  pairs  35.1  edge 0.170
+B_K64_34.txt                 dist  1.46  gap 0.291  pairs  31.2  edge 0.138
+B_K64_35.txt                 dist  1.46  gap 0.218  pairs  15.6  edge 0.131
+B_K64_36.txt                 dist  1.76  gap 0.245  pairs  33.5  edge 0.131
+B_K64_37.txt                 dist  1.80  gap 0.236  pairs  28.2  edge 0.158
+B_K64_38.txt                 dist  1.52  gap 0.219  pairs  17.4  edge 0.100
+B_K64_39.txt                 dist  1.52  gap 0.304  pairs  25.1  edge 0.117
+B_K64_4.txt                  dist  1.34  gap 0.211  pairs  27.3  edge 0.122
+B_K64_40.txt                 dist  1.47  gap 0.269  pairs  15.3  edge 0.131
+B_K64_5.txt                  dist  1.43  gap 0.262  pairs  44.1  edge 0.124
+B_K64_6.txt                  dist  1.56  gap 0.243  pairs  35.7  edge 0.107
+B_K64_7.txt                  dist  1.84  gap 0.238  pairs  28.2  edge 0.139
+B_K64_8.txt                  dist  1.38  gap 0.235  pairs  34.7  edge 0.140
+B_K64_9.txt                  dist  1.80  gap 0.260  pairs  18.8  edge 0.134
+
+== kober texts=: the same 80 texts, link between words two apart
+A_K8_1.txt               mean -0.34   -0.2 -0.8 +0.8 -0.2 -1.0 -0.6
+A_K8_10.txt              mean -0.34   -0.7 +0.2 -2.2 +0.8 +1.6 -1.7
+A_K8_11.txt              mean -0.51   -0.3 -1.4 +0.1 +0.8 -1.2 -1.1
+A_K8_12.txt              mean -0.32   -0.7 +0.1 +0.5 +0.6 -0.5 -1.9
+A_K8_13.txt              mean -0.64   -0.9 -0.6 +0.2 -0.3 -1.7 -0.5
+A_K8_14.txt              mean +1.04   +0.4 +0.6 +1.7 +0.6 +1.6 +1.4
+A_K8_15.txt              mean +0.42   -0.4 +2.1 +1.5 -1.1 -0.5 +0.9
+A_K8_16.txt              mean -0.30   +0.2 -0.9 +0.5 +0.3 -0.2 -1.6
+A_K8_17.txt              mean +0.04   -1.0 +0.7 +2.1 -1.3 +0.8 -1.1
+A_K8_18.txt              mean +0.41   +1.3 -0.1 +0.7 -2.1 +1.7 +0.9
+A_K8_19.txt              mean -0.70   -0.6 -1.9 -0.9 -1.0 +0.0 +0.2
+A_K8_2.txt               mean -0.42   +1.1 +0.1 -2.4 -1.5 +0.4 -0.2
+A_K8_20.txt              mean -0.39   +0.3 -1.2 -0.6 +0.4 +0.4 -1.6
+A_K8_21.txt              mean -0.78   -1.2 +0.2 -1.3 -1.2 -0.9 -0.2
+A_K8_22.txt              mean +0.00   +0.4 -0.8 -0.2 -0.3 +2.1 -1.2
+A_K8_23.txt              mean -0.18   +0.3 -0.9 +0.3 +0.1 -0.8 -0.2
+A_K8_24.txt              mean +0.11   -0.2 +0.1 +0.4 +0.6 -1.3 +1.1
+A_K8_25.txt              mean +0.33   +0.1 -0.0 +1.0 +0.4 -1.8 +2.3
+A_K8_26.txt              mean +0.30   +0.1 -0.6 +1.2 -0.7 +0.9 +0.8
+A_K8_27.txt              mean -0.54   -1.2 -1.4 -1.3 -0.3 +1.3 -0.4
+A_K8_28.txt              mean -0.06   +0.2 -0.4 +0.4 -1.5 +2.1 -1.1
+A_K8_29.txt              mean -0.18   +0.6 -0.6 +0.3 -0.6 +0.9 -1.6
+A_K8_3.txt               mean -0.35   -1.2 -1.3 -0.3 +0.0 +0.1 +0.7
+A_K8_30.txt              mean -0.77   -0.1 -0.8 -0.6 -1.4 -0.3 -1.5
+A_K8_31.txt              mean +0.87   +1.6 -0.1 +1.8 -0.1 +2.1 -0.1
+A_K8_32.txt              mean -0.99   -0.7 -0.3 -2.3 -0.6 -0.5 -1.5
+A_K8_33.txt              mean +0.19   -1.0 +0.8 -0.6 -0.4 +2.0 +0.2
+A_K8_34.txt              mean -0.12   +1.4 -0.4 -1.8 -0.4 +0.1 +0.2
+A_K8_35.txt              mean -0.97   -0.8 -0.8 -1.7 -1.0 -1.8 +0.2
+A_K8_36.txt              mean -0.23   +0.6 -0.6 -1.5 -0.3 -0.3 +0.7
+A_K8_37.txt              mean -0.17   -0.6 -2.1 +1.1 -0.4 +0.8 +0.2
+A_K8_38.txt              mean -0.26   +0.7 -1.0 -0.6 -0.5 +1.0 -1.2
+A_K8_39.txt              mean -1.74   -1.9 -1.1 -3.5 -1.3 -1.3 -1.4
+A_K8_4.txt               mean -0.05   +0.2 +1.0 -0.6 +0.2 -0.4 -0.6
+A_K8_40.txt              mean -1.07   -1.0 -1.0 -2.4 -1.7 +0.4 -0.8
+A_K8_5.txt               mean -0.95   -0.1 -1.7 -0.3 -1.6 +0.5 -2.5
+A_K8_6.txt               mean -0.29   -1.4 -0.9 -1.1 +0.8 +0.4 +0.5
+A_K8_7.txt               mean -0.37   -1.6 -1.3 -1.0 +0.8 +0.9 -0.0
+A_K8_8.txt               mean -0.25   +1.8 -1.3 +0.3 -1.2 -0.7 -0.5
+A_K8_9.txt               mean -0.39   +1.0 -0.9 -0.3 -0.8 -0.3 -1.0
+B_K64_1.txt              mean -0.59   -0.3 -1.5 -1.4 -0.7 +0.9 -0.4
+B_K64_10.txt             mean -1.10   -0.2 -1.5 -1.7 -1.4 -1.6 -0.2
+B_K64_11.txt             mean -0.26   -1.1 +0.4 -1.7 +0.2 +0.2 +0.5
+B_K64_12.txt             mean -0.64   -0.8 -1.3 +1.3 -1.9 -0.3 -0.7
+B_K64_13.txt             mean -0.34   +1.6 -0.7 -1.3 -1.4 -0.3 +0.1
+B_K64_14.txt             mean +0.21   -0.1 -1.3 -0.0 -1.0 +1.9 +1.7
+B_K64_15.txt             mean -0.08   -1.3 -1.3 +0.5 -1.0 +1.6 +1.0
+B_K64_16.txt             mean -0.37   +0.1 -1.2 -1.6 -0.1 +0.2 +0.2
+B_K64_17.txt             mean +0.18   +1.1 -1.0 +0.9 -0.2 -0.2 +0.5
+B_K64_18.txt             mean +0.51   -0.2 +1.2 +0.7 +0.7 +0.3 +0.6
+B_K64_19.txt             mean -0.03   -0.1 -0.9 -0.6 +1.9 -1.0 +0.5
+B_K64_2.txt              mean -0.34   +0.6 -2.5 +0.9 -1.0 -0.7 +0.8
+B_K64_20.txt             mean -0.27   -0.3 +0.5 -1.4 -0.3 +1.5 -1.6
+B_K64_21.txt             mean +0.76   +0.4 +0.3 +0.4 +0.8 +1.4 +1.3
+B_K64_22.txt             mean -0.99   -0.7 +0.0 -1.1 -0.7 -2.1 -1.3
+B_K64_23.txt             mean -0.53   -1.2 +0.2 -0.2 +1.7 -1.9 -1.8
+B_K64_24.txt             mean -1.09   -0.4 -1.3 -2.1 -0.5 -1.0 -1.3
+B_K64_25.txt             mean +0.13   -0.2 -0.7 +2.5 -1.8 +2.6 -1.6
+B_K64_26.txt             mean -0.69   -0.2 -0.3 -1.7 +0.3 -0.7 -1.5
+B_K64_27.txt             mean -0.83   -0.4 -0.6 -0.4 -2.0 +0.6 -2.2
+B_K64_28.txt             mean -1.21   +1.3 +0.2 -1.1 -2.0 -2.6 -2.9
+B_K64_29.txt             mean -0.21   -1.0 -0.1 -1.3 +1.4 +0.8 -1.1
+B_K64_3.txt              mean -0.08   +0.9 +0.5 +0.3 -1.2 +0.0 -0.9
+B_K64_30.txt             mean -0.29   -0.2 +0.1 -0.4 +0.3 -1.4 -0.2
+B_K64_31.txt             mean -0.65   -1.1 -0.8 -0.2 -1.0 +1.1 -1.9
+B_K64_32.txt             mean -0.33   +0.5 +0.6 -1.8 +0.1 -0.6 -0.9
+B_K64_33.txt             mean +0.17   +0.6 +1.0 -0.6 +0.8 -1.9 +1.1
+B_K64_34.txt             mean -1.03   -2.2 +0.5 -1.2 -1.1 -1.1 -1.1
+B_K64_35.txt             mean -0.67   +0.0 -0.1 +0.8 -0.6 -0.6 -3.6
+B_K64_36.txt             mean -0.51   +0.6 -0.9 -1.0 -0.6 -0.7 -0.5
+B_K64_37.txt             mean -0.71   -0.5 -0.9 +0.4 -1.0 -1.2 -1.0
+B_K64_38.txt             mean -0.36   -0.8 -0.0 +0.2 -1.8 +0.1 +0.2
+B_K64_39.txt             mean -1.01   +0.3 -0.9 -1.1 -1.6 -2.0 -0.9
+B_K64_4.txt              mean -1.10   -1.3 -1.5 -1.0 -0.5 -0.4 -1.9
+B_K64_40.txt             mean -0.04   -0.6 -1.5 -1.9 -1.8 +3.2 +2.3
+B_K64_5.txt              mean -0.90   -0.1 -0.8 -1.9 +0.9 -0.4 -3.0
+B_K64_6.txt              mean -0.68   -1.1 -0.1 -0.7 +0.0 -1.3 -0.9
+B_K64_7.txt              mean -0.08   +1.6 -0.4 +0.1 -0.5 -0.3 -1.0
+B_K64_8.txt              mean +0.03   -0.5 -1.1 +2.5 -0.1 -0.3 -0.2
+B_K64_9.txt              mean -0.22   -0.1 -0.0 -1.1 +0.0 -0.6 +0.5

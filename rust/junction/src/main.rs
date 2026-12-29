@@ -603,23 +603,84 @@ fn endings_main(a: &[String]) {
     }
 }
 
-/// Round 52: junction more <B_lines.txt> <out_prefix> <n> "<setting as printed by a fit>": n fresh texts from one setting, each with
-/// its own seed (and so its own word-class table), written to <out_prefix>_<seed>.txt
-fn more_main(a: &[String]) {
+/// a setting as printed by `label`, read back
+fn parse(s: &str) -> P {
     let mut p = P { beta: 0.0, gamma: 0.0, back: 0, p_mut: 0.0, p_run: 0.0, p_fresh: 0.0, c: 0, p_am: 0.0, ncls: 0, delta: 0.0, ecls: false, tight: false, p_new: 0.0 };
-    for w in a[5].split_whitespace() {
+    for w in s.split_whitespace() {
         let i = w.find(|c: char| c.is_ascii_digit()).expect("number in setting");
         if w.starts_with('d') { p.ecls = w.ends_with('e'); }
         let v: f64 = w[i..].trim_end_matches('e').parse().expect("setting value");
         match &w[..i] { "b" => p.beta = v, "g" => p.gamma = v, "back" => p.back = v as usize, "mut" => p.p_mut = v, "run" => p.p_run = v, "fr" => p.p_fresh = v, "C" => p.c = v as usize,
             "am" => p.p_am = v, "K" => p.ncls = v as usize, "d" => p.delta = v, x => panic!("unknown setting {x}") }
     }
-    assert_eq!(label(&p), a[5], "setting read back wrongly");
+    assert_eq!(label(&p), s, "setting read back wrongly");
+    p
+}
+/// Round 52: junction more <B_lines.txt> <out_prefix> <n> "<setting as printed by a fit>": n fresh texts from one setting, each with
+/// its own seed (and so its own word-class table), written to <out_prefix>_<seed>.txt
+fn more_main(a: &[String]) {
+    let p = parse(&a[5]);
     let m = Model::new(&read_lines(&a[2]), 2);
     for s in 1..=a[4].parse::<u64>().unwrap() { write_lines(&format!("{}_{s}.txt", a[3]), &generate(&m, &p, &mut Rng(9000 + s))); }
 }
+/// Round 55: junction measure <B_lines.txt> <folder>: for Voynich B and every .txt text of a folder, the numbers of Rounds 18-21
+/// on one row: fit distance, word-order gap, word-pair preferences beyond the edges, and the gap kept by first/last glyphs
+fn measure_main(a: &[String]) {
+    let b = read_lines(&a[2]); let target = stats(&b, &mut Rng(1));
+    let mut fs: Vec<String> = fs::read_dir(&a[3]).unwrap().flatten().map(|e| e.path().to_string_lossy().into_owned()).filter(|p| p.ends_with(".txt")).collect();
+    fs.sort(); fs.insert(0, a[2].clone());
+    let (next, out) = (AtomicUsize::new(0), Mutex::new(vec![String::new(); fs.len()]));
+    thread::scope(|sc| for _ in 0..3 { sc.spawn(|| loop {
+        let i = next.fetch_add(1, Ordering::Relaxed); if i >= fs.len() { break; }
+        let l = read_lines(&fs[i]); let s = stats(&l, &mut Rng(1)); let (wp, we) = word_level(&l);
+        out.lock().unwrap()[i] = format!("{:28} dist {:5.2}  gap {:.3}  pairs {wp:5.1}  edge {we:.3}", std::path::Path::new(&fs[i]).file_name().unwrap().to_string_lossy(), dist(&s, &target), s[12]);
+    }); });
+    for l in out.into_inner().unwrap() { println!("{l}"); }
+}
+/// Round 55: junction joint <B_lines.txt> <n>: search n settings of the spelling-class generator for one that fits the 12 properties of
+/// Round 18 AND the three word-order numbers of Rounds 18-21 at once. The Round 52 link (words two apart) stays out: it is the test.
+/// With settings after <n> (as printed): n variants of each instead, one or two knobs changed, two runs each.
+fn joint_main(a: &[String]) {
+    let b = read_lines(&a[2]); let m = Model::new(&b, 2);
+    let target = stats(&b, &mut Rng(1)); let (tp, te) = word_level(&b);
+    let n: usize = a[3].parse().unwrap();
+    fn pick<T: Copy>(g: &mut Rng, v: &[T]) -> T { v[g.below(v.len())] }
+    let mut g = Rng(55);
+    let ps: Vec<P> = (0..n).map(|_| P { beta: pick(&mut g, &[1.0, 1.5, 2.0, 3.0, 4.0]), gamma: pick(&mut g, &[0.25, 0.5, 0.75, 1.0]), back: pick(&mut g, &[2, 3, 5, 8, 15, 30, 300]),
+        p_mut: pick(&mut g, &[0.3, 0.5, 0.7, 0.9]), p_run: pick(&mut g, &[0.0, 0.1, 0.2, 0.3, 0.45]), p_fresh: pick(&mut g, &[0.0, 0.03, 0.1, 0.2, 0.4]), c: pick(&mut g, &[4, 8, 16, 32]),
+        p_am: pick(&mut g, &[0.2, 0.35, 0.5]), ncls: pick(&mut g, &[8, 16, 32, 64, 128]), delta: pick(&mut g, &[0.5, 0.7, 1.0, 1.2, 1.4, 1.6, 2.0]), ecls: true, tight: false, p_new: 0.0 }).collect();
+    let near: Vec<P> = a[4..].iter().flat_map(|s| { let p0 = parse(s); std::iter::once(p0).chain((1..n).map(|_| { let mut p = p0; for _ in 0..1 + g.below(2) { let q = ps[g.below(ps.len())]; match g.below(9) {
+        0 => p.beta = q.beta, 1 => p.gamma = q.gamma, 2 => p.back = q.back, 3 => p.p_mut = q.p_mut, 4 => p.p_run = q.p_run, 5 => p.p_fresh = q.p_fresh, 6 => p.c = q.c, 7 => p.ncls = q.ncls, _ => p.delta = q.delta } } p })).collect::<Vec<_>>() }).collect();
+    let two = !near.is_empty(); let ps = if two { near } else { ps }; let n = ps.len();
+    let run = |jobs: &[(P, u64)]| -> Vec<[f64; 5]> {
+        let (next, out) = (AtomicUsize::new(0), Mutex::new(vec![[f64::INFINITY; 5]; jobs.len()]));
+        thread::scope(|sc| for _ in 0..3 { sc.spawn(|| loop {
+            let i = next.fetch_add(1, Ordering::Relaxed); if i >= jobs.len() { break; }
+            let l = generate(&m, &jobs[i].0, &mut Rng(jobs[i].1)); let s = stats(&l, &mut Rng(1)); let d = dist(&s, &target);
+            if d > 3.0 { continue; } // hopeless on the basic properties: skip the slow part
+            let (wp, we) = word_level(&l);
+            // scales: about the run-to-run spread of one setting
+            let j = ((d * d + ((s[12] - target[12]) / 0.033).powi(2) + ((wp - tp) / 8.0).powi(2) + ((we - te) / 0.025).powi(2)) / 4.0).sqrt();
+            out.lock().unwrap()[i] = [if j.is_nan() { f64::INFINITY } else { j }, d, s[12], wp, we];
+        }); });
+        out.into_inner().unwrap()
+    };
+    let r1 = run(&ps.iter().enumerate().map(|(i, p)| (*p, 7000 + i as u64)).collect::<Vec<_>>());
+    let r1: Vec<[f64; 5]> = if two { let r = run(&ps.iter().enumerate().map(|(i, p)| (*p, 9000 + i as u64)).collect::<Vec<_>>()); r1.iter().zip(r).map(|(a, b)| std::array::from_fn(|q| (a[q] + b[q]) / 2.0)).collect() } else { r1 };
+    let mut ix: Vec<usize> = (0..n).collect(); ix.sort_by(|&x, &y| r1[x][0].partial_cmp(&r1[y][0]).unwrap());
+    println!("Voynich B: gap {:.3}  pairs {tp:.1}  edge {te:.3}\nhighest edge part of any of the {n} texts: {:.3}\nbest 10 settings, mean of 10 fresh runs: joint misfit, fit distance, gap, pairs, edge", target[12], r1.iter().map(|x| x[4]).filter(|x| x.is_finite()).fold(0.0, f64::max));
+    ix.truncate(10);
+    let r2 = run(&ix.iter().flat_map(|&i| { let p = ps[i]; (0..10).map(move |s| (p, 20000 + 50 * i as u64 + s)) }).collect::<Vec<_>>());
+    for (t, &i) in ix.iter().enumerate() {
+        let x: Vec<&[f64; 5]> = r2[10 * t..10 * t + 10].iter().filter(|x| x[0].is_finite()).collect(); let k = x.len() as f64;
+        let c = |q: usize| { let mu = x.iter().map(|v| v[q]).sum::<f64>() / k; format!("{mu:7.3} ± {:.3}", (x.iter().map(|v| (v[q] - mu).powi(2)).sum::<f64>() / (k - 1.0)).sqrt()) };
+        println!("{:66} {} | {} | {} | {} | {}", label(&ps[i]), c(0), c(1), c(2), c(3), c(4));
+    }
+}
 fn main() {
     let a: Vec<String> = env::args().collect();
+    if a[1] == "joint" { return joint_main(&a); }
+    if a[1] == "measure" { return measure_main(&a); }
     if a[1] == "more" { return more_main(&a); }
     if a[1] == "endings" { return endings_main(&a); }
     if a[1] == "shuffle" { return shuffle_main(&a); }
