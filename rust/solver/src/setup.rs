@@ -47,6 +47,41 @@ pub fn with_nulls(words: &[String], share: f64, n: usize, rng: &mut Rng) -> Vec<
     assert!((nulls as f64 / out.len() as f64 - share).abs() < 0.02, "{nulls} nulls in {} words, wanted {share}", out.len());
     out
 }
+/// Naibbe-style cipher (Rounds 6, 35, 43, 45, 58): the plaintext cut at random into 1- and 2-letter pieces, the share
+/// `one` of them one letter (0.4 in every round but Round 58's check of other shares); a 1-letter piece is a whole word (homophones), a 2-letter piece a start (letter 1) + ending (letter 2).
+/// the cipher of the letters from `start` on, until n words. With `shuffled` (Round 45) the start, ending and whole-word
+/// lists are shuffled first, so that each call makes a new table set. With `ambiguous` (Round 58) the whole-word letters
+/// may also be a start + ending of the tables, so that their form doesn't tell them apart. Also returns the index of
+/// the next unused letter. Moved here from naibbe.rs in Round 58.
+pub fn naibbe_from(lt: &[char], start: usize, n: usize, vb: &Pages, shuffled: bool, ambiguous: bool, one: f64, rng: &mut Rng) -> (Vec<String>, HashMap<String, usize>, usize) {
+    let freq = freq_order(&lt.iter().collect::<String>());
+    let (mut pre, mut sufs) = (owned(&PRE), owned(&SUFS));
+    if shuffled { rng.shuffle(&mut pre); rng.shuffle(&mut sufs); }
+    let (p, s) = (homophone_table(&freq, &pre, true), homophone_table(&freq, &sufs, true));
+    let combos: std::collections::HashSet<String> = p.values().flatten().flat_map(|a| s.values().flatten().map(move |b| format!("{a}{b}"))).collect();
+    let mut pool: Vec<String> = most_common(&vb.concat()).into_iter().map(|x| x.0).filter(|w| ambiguous || !combos.contains(w)).take(60).collect();
+    if shuffled { rng.shuffle(&mut pool); }
+    let u = homophone_table(&freq, &pool, true);
+    let li = |c: &char| (*c as u8 - b'a') as usize;
+    let mut truth: HashMap<String, usize> = HashMap::new();
+    for (c, v) in &u { for w in v { truth.insert(format!("={w}"), li(c)); } }
+    for (c, v) in &p { for w in v { truth.insert(format!("{w}-"), li(c)); } }
+    for (c, v) in &s { for w in v { truth.insert(format!("-{w}"), li(c)); } }
+    let suf = suffixes();
+    let (mut out, mut i) = (Vec::new(), start);
+    while out.len() < n && i + 1 < lt.len() {
+        if rng.unit() < one { let v = &u[&lt[i]]; out.push(v[rng.below(v.len())].clone()); i += 1; }
+        else {
+            let (a, b) = (lt[i], lt[i + 1]);
+            let ok: Vec<(&String, &String)> = p[&a].iter().flat_map(|x| s[&b].iter().map(move |y| (x, y)))
+                .filter(|(x, y)| ps_units(&format!("{x}{y}"), &suf) == vec![format!("{x}-"), format!("-{y}")]).collect();
+            let (x, y) = if ok.is_empty() { (&p[&a][0], &s[&b][0]) } else { ok[rng.below(ok.len())] };
+            out.push(format!("{x}{y}")); i += 2;
+        }
+    }
+    (out, truth, i)
+}
+
 /// every cipher word = 1 plaintext letter, homophonic (3/2/1 Voynich words per letter)
 pub fn word_cipher(plain: &[String], n: usize, voy: &[String], rng: &mut Rng) -> Vec<String> {
     let lt: String = letters(plain).chars().take(n).collect();

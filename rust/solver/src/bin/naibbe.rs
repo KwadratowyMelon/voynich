@@ -16,40 +16,9 @@ use std::collections::{HashMap, HashSet};
 /// "x-" (start), "-y" (ending)
 fn naibbe_cipher(plain: &[String], n: usize, vb: &Pages, rng: &mut Rng) -> (Vec<String>, HashMap<String, usize>) {
     let lt: Vec<char> = letters(plain).chars().collect();
-    let (out, truth, _) = naibbe_from(&lt, 0, n, vb, false, rng);
+    let (out, truth, _) = naibbe_from(&lt, 0, n, vb, false, false, 0.4, rng);
     (out, truth)
 }
-/// the cipher of the letters from `start` on, until n words. With `shuffled` (Round 45) the start, ending and whole-word
-/// lists are shuffled first, so that each call makes a new table set. Also returns the index of the next unused letter.
-fn naibbe_from(lt: &[char], start: usize, n: usize, vb: &Pages, shuffled: bool, rng: &mut Rng) -> (Vec<String>, HashMap<String, usize>, usize) {
-    let freq = freq_order(&lt.iter().collect::<String>());
-    let (mut pre, mut sufs) = (owned(&PRE), owned(&SUFS));
-    if shuffled { rng.shuffle(&mut pre); rng.shuffle(&mut sufs); }
-    let (p, s) = (homophone_table(&freq, &pre, true), homophone_table(&freq, &sufs, true));
-    let combos: HashSet<String> = p.values().flatten().flat_map(|a| s.values().flatten().map(move |b| format!("{a}{b}"))).collect();
-    let mut pool: Vec<String> = most_common(&vb.concat()).into_iter().map(|x| x.0).filter(|w| !combos.contains(w)).take(60).collect();
-    if shuffled { rng.shuffle(&mut pool); }
-    let u = homophone_table(&freq, &pool, true);
-    let li = |c: &char| (*c as u8 - b'a') as usize;
-    let mut truth: HashMap<String, usize> = HashMap::new();
-    for (c, v) in &u { for w in v { truth.insert(format!("={w}"), li(c)); } }
-    for (c, v) in &p { for w in v { truth.insert(format!("{w}-"), li(c)); } }
-    for (c, v) in &s { for w in v { truth.insert(format!("-{w}"), li(c)); } }
-    let suf = suffixes();
-    let (mut out, mut i) = (Vec::new(), start);
-    while out.len() < n && i + 1 < lt.len() {
-        if rng.unit() < 0.4 { let v = &u[&lt[i]]; out.push(v[rng.below(v.len())].clone()); i += 1; }
-        else {
-            let (a, b) = (lt[i], lt[i + 1]);
-            let ok: Vec<(&String, &String)> = p[&a].iter().flat_map(|x| s[&b].iter().map(move |y| (x, y)))
-                .filter(|(x, y)| ps_units(&format!("{x}{y}"), &suf) == vec![format!("{x}-"), format!("-{y}")]).collect();
-            let (x, y) = if ok.is_empty() { (&p[&a][0], &s[&b][0]) } else { ok[rng.below(ok.len())] };
-            out.push(format!("{x}{y}")); i += 2;
-        }
-    }
-    (out, truth, i)
-}
-
 /// coordinate ascent: each movable unit type in turn takes the letter that maximises the solver's objective (4-gram
 /// log-likelihood of the stream minus the letter-frequency penalty, as in letters::solve), until no unit changes.
 /// Without the penalty the 4-gram model alone prefers degenerate keys ("ererer..."; first staged run).
@@ -135,7 +104,7 @@ fn grouped(dt: &Data, gv: char, part: usize, nparts: usize, seed0: u64, restarts
     let cipher = |plain: &[String], rng: &mut Rng| -> Vec<Pages> {
         let lt: Vec<char> = letters(plain).chars().collect();
         let mut i = 0;
-        groups.iter().map(|(_, g)| { let (w, _, next) = naibbe_from(&lt, i, size(g), &dt.vb, true, rng); i = next; cut(&w, g) }).collect()
+        groups.iter().map(|(_, g)| { let (w, _, next) = naibbe_from(&lt, i, size(g), &dt.vb, true, false, 0.4, rng); i = next; cut(&w, g) }).collect()
     };
     let mut rng = Rng(45);
     let (ita, lat) = (cipher(dt.ita2(), &mut rng), cipher(dt.lat2(), &mut rng));

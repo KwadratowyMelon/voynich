@@ -1,0 +1,726 @@
+Round 58: the Naibbe-style mixture with a complete model (rust/solver naibbemarg). Scores are bits per word above
+"every word from its own frequency". "near it before polishing" counts the runs with more than 60% of the signs right
+before the final polish, which only the best run gets. "decoded" is the start of the unseen pages as the key reads them.
+
+== truth one
+bits per word above 'every word from its own frequency' (training pages): the true key, half its signs shuffled, frequency-matched keys (best of 20)
+Latin plain                         5000 words  291 signs (185 not in the tables) +1.446  -2.410  -2.111
+Latin ambiguous                     5000 words  273 signs (168 not in the tables) +1.320  -2.364  -1.953
+Italian plain                       5000 words  293 signs (187 not in the tables) +1.190  -2.440  -2.061
+Italian ambiguous                   5000 words  273 signs (166 not in the tables) +1.050  -2.421  -1.881
+German plain                        4996 words  296 signs (186 not in the tables) +1.458  -2.700  -2.222
+German ambiguous                    4998 words  278 signs (167 not in the tables) +1.349  -2.881  -2.117
+
+== truth groups=I
+bits per word above 'every word from its own frequency' (training pages): the true key, half its signs shuffled, frequency-matched keys (best of 20)
+Latin ambiguous $I=H                1708 words  277 signs (167 not in the tables) +1.358  -2.662  -1.927
+Latin ambiguous $I=B                3314 words  274 signs (167 not in the tables) +1.346  -2.726  -1.954
+Latin ambiguous $I=S                4999 words  278 signs (169 not in the tables) +1.317  -2.835  -2.159
+Italian ambiguous $I=H              1708 words  278 signs (169 not in the tables) +1.100  -2.745  -1.974
+Italian ambiguous $I=B              3314 words  276 signs (167 not in the tables) +1.136  -2.357  -1.923
+Italian ambiguous $I=S              4999 words  276 signs (169 not in the tables) +1.154  -2.599  -1.901
+German ambiguous $I=H               1707 words  282 signs (169 not in the tables) +1.480  -3.049  -2.249
+German ambiguous $I=B               3314 words  278 signs (165 not in the tables) +1.406  -2.720  -2.145
+German ambiguous $I=S               4999 words  281 signs (165 not in the tables) +1.291  -3.157  -2.139
+
+== truth groups=H
+bits per word above 'every word from its own frequency' (training pages): the true key, half its signs shuffled, frequency-matched keys (best of 20)
+Latin ambiguous $H=2                5000 words  277 signs (167 not in the tables) +1.416  -2.792  -2.016
+Latin ambiguous $H=3                5000 words  273 signs (167 not in the tables) +1.355  -2.327  -1.976
+Italian ambiguous $H=2              5000 words  278 signs (169 not in the tables) +1.174  -2.940  -2.053
+Italian ambiguous $H=3              4999 words  275 signs (167 not in the tables) +1.133  -3.230  -1.927
+German ambiguous $H=2               4999 words  283 signs (169 not in the tables) +1.515  -2.716  -2.343
+German ambiguous $H=3               4998 words  280 signs (164 not in the tables) +1.308  -3.187  -2.104
+
+== truth pages
+bits per word above 'every word from its own frequency' (each page scored on itself): the true key, half its signs shuffled, frequency-matched keys (best of 20)
+Latin ambiguous page 25              288 words  116 signs ( 23 not in the tables) -0.014  -2.993  -3.083
+Latin ambiguous page 27              418 words  138 signs ( 37 not in the tables) +0.403  -2.828  -2.909
+Latin ambiguous page 28              322 words  134 signs ( 37 not in the tables) +0.003  -3.832  -3.189
+Latin ambiguous page 29              557 words  156 signs ( 54 not in the tables) +0.696  -2.901  -2.682
+Latin ambiguous page 30              396 words  133 signs ( 35 not in the tables) +0.171  -2.980  -2.992
+Latin ambiguous page 31              314 words  123 signs ( 27 not in the tables) +0.197  -3.293  -3.206
+Latin ambiguous page 32              316 words  116 signs ( 22 not in the tables) -0.053  -3.179  -3.210
+Latin ambiguous page 33              284 words  120 signs ( 27 not in the tables) +0.036  -3.138  -3.390
+Latin ambiguous page 34              288 words  121 signs ( 23 not in the tables) +0.153  -3.024  -3.250
+Latin ambiguous page 35              380 words  144 signs ( 42 not in the tables) +0.375  -3.169  -2.950
+Latin ambiguous page 36              352 words  126 signs ( 31 not in the tables) +0.233  -2.854  -3.080
+Latin ambiguous page 37              431 words  149 signs ( 47 not in the tables) +0.472  -2.860  -2.886
+Italian ambiguous page 25            286 words  116 signs ( 23 not in the tables) -0.124  -3.705  -3.265
+Italian ambiguous page 27            417 words  137 signs ( 34 not in the tables) +0.279  -2.745  -2.930
+Italian ambiguous page 28            318 words  123 signs ( 27 not in the tables) +0.139  -3.736  -3.237
+Italian ambiguous page 29            559 words  175 signs ( 71 not in the tables) +0.483  -2.929  -2.564
+Italian ambiguous page 30            398 words  132 signs ( 32 not in the tables) +0.320  -3.072  -3.008
+Italian ambiguous page 31            318 words  121 signs ( 25 not in the tables) -0.027  -3.049  -3.230
+Italian ambiguous page 32            320 words  125 signs ( 30 not in the tables) +0.052  -2.752  -3.093
+Italian ambiguous page 33            281 words  117 signs ( 26 not in the tables) -0.107  -3.173  -3.126
+Italian ambiguous page 34            288 words  119 signs ( 24 not in the tables) -0.045  -3.180  -3.323
+Italian ambiguous page 35            379 words  136 signs ( 34 not in the tables) +0.146  -3.340  -2.802
+Italian ambiguous page 36            353 words  128 signs ( 34 not in the tables) -0.151  -2.367  -3.144
+Italian ambiguous page 37            429 words  149 signs ( 50 not in the tables) +0.424  -2.733  -2.589
+German ambiguous page 25             287 words  127 signs ( 27 not in the tables) +0.185  -3.267  -3.485
+German ambiguous page 27             414 words  139 signs ( 37 not in the tables) +0.463  -3.026  -3.182
+German ambiguous page 28             321 words  136 signs ( 30 not in the tables) +0.474  -3.670  -3.158
+German ambiguous page 29             558 words  171 signs ( 61 not in the tables) +0.750  -2.871  -2.808
+German ambiguous page 30             396 words  149 signs ( 41 not in the tables) +0.527  -3.374  -3.037
+German ambiguous page 31             318 words  119 signs ( 18 not in the tables) +0.257  -3.070  -3.557
+German ambiguous page 32             319 words  134 signs ( 31 not in the tables) +0.261  -3.646  -3.241
+German ambiguous page 33             279 words  119 signs ( 30 not in the tables) -0.119  -3.367  -3.312
+German ambiguous page 34             290 words  129 signs ( 31 not in the tables) +0.254  -3.188  -3.258
+German ambiguous page 35             375 words  137 signs ( 39 not in the tables) +0.292  -2.964  -3.017
+German ambiguous page 36             350 words  132 signs ( 32 not in the tables) +0.423  -3.270  -2.957
+German ambiguous page 37             429 words  142 signs ( 38 not in the tables) +0.504  -2.872  -2.933
+
+== solve one k/3 restarts=8 steps=20000
+Latin plain                         5000 words 291 signs | best +1.447 (next runs -0.465 -0.514 -0.569 -0.617, 1 of 8 near it before polishing) | unseen pages +1.417, word order +3.391 | dictionary words per 1000 letters 50.3 (x100.50 shuffled) | signs right 100%, true key +1.446
+                                   decoded: ttenerisarboribusincisisatqueinflexiscrebrisqueinlatitudinemramisenatisetrubissentibusqueinteriectiseffecerantutinstarmurihaesaepe
+Latin ambiguous                     5000 words 273 signs | best +1.318 (next runs -0.266 -0.440 -0.516 -0.545, 0 of 8 near it before polishing) | unseen pages +1.224, word order +2.976 | dictionary words per 1000 letters 49.5 (x197.00 shuffled) | signs right 100%, true key +1.320
+                                   decoded: rboribusincisisatqueinflexiscrebrisqueinlatitudinemimisenatisetrubissentibusqueinteriectiseffecerantutinstarmurihaesaepesmunimentu
+Italian plain                       5000 words 293 signs | best +1.189 (next runs -0.195 -0.207 -0.248 -0.312, 0 of 8 near it before polishing) | unseen pages +1.156, word order +2.989 | dictionary words per 1000 letters 51.4 (x138.33 shuffled) | signs right  99%, true key +1.190
+                                   decoded: ucaldoassaicheperparlardistintofesibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseioveggioben
+Italian ambiguous                   5000 words 273 signs | best +1.051 (next runs -0.097 -0.151 -0.205 -0.208, 0 of 8 near it before polishing) | unseen pages +1.015, word order +2.674 | dictionary words per 1000 letters 49.5 (x397.00 shuffled) | signs right  99%, true key +1.050
+                                   decoded: arconellopiucaldoassaicheperparlardistintofesibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisse
+German plain                        4996 words 296 signs | best +1.462 (next runs -0.576 -0.691 -0.721 -1.009, 1 of 8 near it before polishing) | unseen pages +1.440, word order +3.521 | dictionary words per 1000 letters 62.8 (x167.00 shuffled) | signs right 100%, true key +1.458
+                                   decoded: wissendkindbegreifenichtwaseranmirfindtabwaldundhohlefaustalleinerhabnergeistdugabstmirgabstmiralleswarumichbatduhastmirnichtumson
+German ambiguous                    4998 words 278 signs | best +1.347 (next runs -0.717 -0.844 -0.919 -0.921, 0 of 8 near it before polishing) | unseen pages +1.211, word order +3.097 | dictionary words per 1000 letters 60.1 (x240.50 shuffled) | signs right  99%, true key +1.349
+                                   decoded: munwissendkindbegreifenichtwaseranmirfindtabwaldundhohlefaustalleinerhabnergeistdugabstmirgabstmiralleswarumichbatduhastmirnichtum
+nonsense, as Latin                  4753 words 556 signs | best -0.799 (next runs -1.134 -1.135 -1.139 -1.161) | unseen pages -1.812, word order +0.004 | dictionary words per 1000 letters 1.2 (x2.25 shuffled)
+                                   decoded: ncaabperosoarimensusaristruitumsiereainseristesnimesisaemeiaisesevenentguituuecintseimmsrnttuntseostissetusdasisuipeicesstuisispre
+nonsense, as Italian                4753 words 556 signs | best -0.726 (next runs -1.062 -1.066 -1.067 -1.071) | unseen pages -1.740, word order +0.009 | dictionary words per 1000 letters 1.9 (x7.00 shuffled)
+                                   decoded: arttoieeddediarieaolecreairiirlagraioclusiedinicdoosasidrrfroniesnadoiiuoleoradorlaegadradoseedaealoriettosacceiaamoedolaedeomvias
+nonsense, as German                 4753 words 556 signs | best -0.878 (next runs -1.239 -1.249 -1.261 -1.272) | unseen pages -1.916, word order -0.005 | dictionary words per 1000 letters 4.1 (x3.50 shuffled)
+                                   decoded: steatrenierisuitenrnwerordernoldedimisenseagessikfennigawrbnerephdeesierrbieufebdimueihufswapzufmufroalkfeersdenherbneggendedrkfrr
+word-order nonsense A_K8_36, as Latin  4346 words 605 signs | best -0.625 (next runs -1.036 -1.050 -1.065 -1.082) | unseen pages -1.708, word order +0.025 | dictionary words per 1000 letters 1.5 (x5.00 shuffled)
+                                   decoded: sissealitastrelierssundrueetetmroeteetsmlpeitisciimollotuentemimolloruatutcisinaintammonecrnacautemerentinenaggetisasrisemtrmistes
+word-order nonsense A_K8_36, as Italian  4346 words 605 signs | best -0.597 (next runs -0.969 -0.970 -0.976 -0.985) | unseen pages -1.681, word order -0.021 | dictionary words per 1000 letters 1.3 (x4.50 shuffled)
+                                   decoded: mecealmeanpinaceatrescesisapiplnarimaipieermosiosheteepdaschoirteepdtssalescsnonmomaesriornonallalseelucaronlepolsengviecoidenesla
+word-order nonsense A_K8_36, as German  4346 words 605 signs | best -0.734 (next runs -1.142 -1.163 -1.163 -1.163) | unseen pages -1.807, word order +0.067 | dictionary words per 1000 letters 3.5 (x5.50 shuffled)
+                                   decoded: tesineiheanftinhetdnbiagbetstnrresinstsintmeesrmveindetnbelssdindettbrmnememwitssieicheiwiteimnandheiteeistmmhnentiowilseiemremnet
+word-order nonsense A_K8_20, as Latin  4320 words 594 signs | best -0.563 (next runs -0.953 -0.959 -0.968 -0.972) | unseen pages -1.859, word order -0.012 | dictionary words per 1000 letters 0.8 (x2.00 shuffled)
+                                   decoded: slelnmacmiusenitiarnuddunpocepeidimoerasacdragmradisodocooraomtrdemmupraetuciuraiaetlosardsestoceimsireatusactuitacheminnassessuam
+word-order nonsense A_K8_20, as Italian  4320 words 594 signs | best -0.515 (next runs -0.858 -0.917 -0.927 -0.929) | unseen pages -1.670, word order +0.018 | dictionary words per 1000 letters 1.7 (x5.50 shuffled)
+                                   decoded: rnoncuopranfaargrreapaacmtlamospettnrelllaarcerepentpilieresartraieielrealileeregragiuaresliaditatrarebiarliesusonliepacosciosolai
+word-order nonsense A_K8_20, as German  4320 words 594 signs | best -0.620 (next runs -1.035 -1.050 -1.063 -1.077) | unseen pages -1.842, word order +0.065 | dictionary words per 1000 letters 3.8 (x24.00 shuffled)
+                                   decoded: lbeinehdtrenbanernlgarbuonmrlamesolrkgonhluulettgobegrbeleigombrenlmehgondemleegonlenunbrnestbrenztengebeathosgueheandsgenninanden
+VOYNICH B, as Latin                 4490 words 470 signs | best -0.521 (next runs -0.870 -0.881 -0.887 -0.896) | unseen pages -1.435, word order +0.182 | dictionary words per 1000 letters 1.3 (x5.00 shuffled)
+                                   decoded: ersbebeulididereturtanipairerertvxeriratianieascumsateeitevosonssisimiteummsinavnumxeriiisintacldibcgcerasitamsernnaavasarsireoeeu
+VOYNICH B, as Italian               4490 words 470 signs | best -0.496 (next runs -0.763 -0.780 -0.791 -0.803) | unseen pages -1.448, word order +0.095 | dictionary words per 1000 letters 3.0 (x7.00 shuffled)
+                                   decoded: ranaipalalototelesorooratraeoataiasnmeaaasoleridleomaasaassinsanteenonodoseioalotecuatriasemmoteresapumiiontdoaaneuarhdtrleltafalm
+VOYNICH B, as German                4490 words 470 signs | best -0.653 (next runs -0.938 -0.942 -0.950 -0.962) | unseen pages -1.725, word order +0.050 | dictionary words per 1000 letters 5.4 (x6.17 shuffled)
+                                   decoded: frhsefechielelutrennesransiekrerriogunelrsfauneeudssgasrraeottendergiharhierieggslerterferissorglfhweniewaerheieggsieosinrnenieack
+VOYNICH A, as Latin                 4353 words 527 signs | best -0.589 (next runs -0.919 -0.924 -0.930 -0.931) | unseen pages -1.718, word order +0.035 | dictionary words per 1000 letters 1.2 (x9.00 shuffled)
+                                   decoded: stuitoaaesreatbaanpuseainimdatimularetuumiiinnulsotnsssibsectsucsiuncstnesiaesuinspitilniiurisattinriuattopuuisiqeedutripiaageinam
+VOYNICH A, as Italian               4353 words 527 signs | best -0.588 (next runs -0.857 -0.886 -0.889 -0.892) | unseen pages -1.679, word order +0.045 | dictionary words per 1000 letters 1.2 (x4.50 shuffled)
+                                   decoded: osmuotecoalticelalaureeodaaivinaoriaapeolamcoamomsaniremaoiiimiiiinaiiiavaeceecoilciarteiciiricoisuaaromoollotiscmdoattaanuravepaa
+VOYNICH A, as German                4353 words 527 signs | best -0.690 (next runs -1.034 -1.048 -1.049 -1.051) | unseen pages -1.866, word order +0.016 | dictionary words per 1000 letters 2.6 (x3.60 shuffled)
+                                   decoded: suhatnititeeniemndailberkertigeieimgeiliemrniergahlumearunegemaseeugteutpaeugrusnnurerninunndreurellumuaallmotwismaumtlngtsinnrnsi
+
+== solve checks k/3 restarts=8 steps=20000
+two-apart nonsense 3_spelling_K16_2, as Latin  4423 words 628 signs | best -0.679 (next runs -1.096 -1.098 -1.110 -1.113) | unseen pages -2.008, word order +0.048 | dictionary words per 1000 letters 1.3 (x3.00 shuffled)
+                                   decoded: netatnisoseexisirepseqerinereabeerisadsiretunsiamautaaaesaenumteadedrexistioieeratsireniexpeisediapisiatumuratoucaruliososeisonoev
+two-apart nonsense 3_spelling_K16_2, as Italian  4423 words 628 signs | best -0.658 (next runs -1.050 -1.068 -1.080 -1.083) | unseen pages -1.974, word order +0.009 | dictionary words per 1000 letters 1.0 (x3.50 shuffled)
+                                   decoded: cotpstulsesossisirinhioffiaeindopeucidincioaumntaiminondaiutodiocohinircondeadiocaonrshiipatolpaaranemasnladenvoslselmulsclnbalilp
+two-apart nonsense 3_spelling_K16_13, as Latin  4423 words 603 signs | best -0.606 (next runs -1.018 -1.019 -1.029 -1.041) | unseen pages -1.826, word order +0.049 | dictionary words per 1000 letters 1.6 (x11.00 shuffled)
+                                   decoded: taetuaeesceestuaresdobiaitieirenubiaiaierevevenaeveoianidveaivetuiasvecaaiesersaseraivetnuniescaausaeumiiniaremesidsuniinuieruimon
+two-apart nonsense 3_spelling_K16_13, as Italian  4423 words 603 signs | best -0.563 (next runs -0.942 -0.944 -0.951 -0.967) | unseen pages -1.757, word order +0.105 | dictionary words per 1000 letters 0.8 (x2.00 shuffled)
+                                   decoded: lpooloseanoatoncoareodvgasacahiaregasasadolelerselemaamoilesalepeteanlemosaonuvanusalenmocianrosolobotoiliooifruiiuemoiliroarteted
+two-apart nonsense 5_spelling_K32_strong_10, as Latin  4370 words 604 signs | best -0.704 (next runs -1.110 -1.111 -1.116 -1.122) | unseen pages -1.783, word order +0.041 | dictionary words per 1000 letters 0.6 (x1.67 shuffled)
+                                   decoded: ueisdesulanoeptateetentlnererattlviquiolnessetmliceulcostaeteitendaetirenntesstisosaepasdeapntepusaacthunosseptuolturittacoirtuntn
+two-apart nonsense 5_spelling_K32_strong_10, as Italian  4370 words 604 signs | best -0.619 (next runs -0.990 -0.997 -1.023 -1.032) | unseen pages -1.741, word order +0.041 | dictionary words per 1000 letters 1.0 (x1.17 shuffled)
+                                   decoded: meiheapiesofrotaeceeeiodetiveesecoaleriodesaelioltuaistueonsaeliavesspeennediollmaueosageossapohirieleliminrourorseiisiafrpsfretof
+two-apart nonsense 5_spelling_K32_strong_14, as Latin  4420 words 537 signs | best -0.556 (next runs -0.847 -0.851 -0.870 -0.900) | unseen pages -1.473, word order +0.074 | dictionary words per 1000 letters 2.1 (x4.67 shuffled)
+                                   decoded: unentouuarainunendenebcmmqasiuumdiamocemuucirbheomdseinobiiacuerantlltirfaaenaeicireimoeuiiniccdicascncdextenerinonatininadisinden
+two-apart nonsense 5_spelling_K32_strong_14, as Italian  4420 words 537 signs | best -0.525 (next runs -0.853 -0.869 -0.874 -0.882) | unseen pages -1.509, word order +0.057 | dictionary words per 1000 letters 2.0 (x6.50 shuffled)
+                                   decoded: ionearrlatmroioinsuemcasiaeuiilisoreissdirladalaohlrosasichedoeundisvealaritoesodrprorsranarmeodsnodeoseiramooldosoeeooeoeinpuraiu
+VOYNICH B, as Latin                 4490 words 470 signs | best -0.521 (next runs -0.870 -0.881 -0.887 -0.896) | unseen pages -1.435, word order +0.182 | dictionary words per 1000 letters 1.3 (x5.00 shuffled)
+                                   decoded: ersbebeulididereturtanipairerertvxeriratianieascumsateeitevosonssisimiteummsinavnumxeriiisintacldibcgcerasitamsernnaavasarsireoeeu
+VOYNICH B, as Italian               4490 words 470 signs | best -0.496 (next runs -0.763 -0.780 -0.791 -0.803) | unseen pages -1.448, word order +0.095 | dictionary words per 1000 letters 3.0 (x7.00 shuffled)
+                                   decoded: ranaipalalototelesorooratraeoataiasnmeaaasoleridleomaasaassinsanteenonodoseioalotecuatriasemmoteresapumiiontdoaaneuarhdtrleltafalm
+VOYNICH B, as German                4490 words 470 signs | best -0.653 (next runs -0.938 -0.942 -0.950 -0.962) | unseen pages -1.725, word order +0.050 | dictionary words per 1000 letters 5.4 (x6.17 shuffled)
+                                   decoded: frhsefechielelutrennesransiekrerriogunelrsfauneeudssgasrraeottendergiharhierieggslerterferissorglfhweniewaerheieggsieosinrnenieack
+
+== solve checks restarts=8 steps=20000 seed=1580 / seed=2580, only=VOYNICH B, as Latin / as Italian
+VOYNICH B, as Latin                 4490 words 470 signs | best -0.548 (next runs -0.822 -0.859 -0.870 -0.922) | unseen pages -1.551, word order +0.069 | dictionary words per 1000 letters 1.5 (x5.50 shuffled)
+                                   decoded: ergleanamieeemitentortnteorqrerrfvmtareseaneaostoinsotnefriiutiriemertimineseaotgerunumesdoslaampeinamfaminutoiusaiuninutaniitotqi
+VOYNICH B, as Italian               4490 words 470 signs | best -0.524 (next runs -0.767 -0.804 -0.815 -0.821) | unseen pages -1.384, word order +0.113 | dictionary words per 1000 letters 1.7 (x4.00 shuffled)
+                                   decoded: llasecenptededidoepiedapaleelulallsiaaloremipeaqaaprnooonelcunaurueulaegslaoraaoelloernealiocaacureotomagselaarinavitueatendegiafo
+VOYNICH B, as Latin                 4490 words 470 signs | best -0.535 (next runs -0.840 -0.844 -0.872 -0.887) | unseen pages -1.605, word order +0.135 | dictionary words per 1000 letters 2.1 (x7.50 shuffled)
+                                   decoded: ducfsprexurerosoresobeteriiunuprhdoeeiuremeossiiiruutilrtshranturnecerderiaupidaripraelapriicsipnnsaemviiaretauigifisusuoirererued
+VOYNICH B, as Italian               4490 words 470 signs | best -0.510 (next runs -0.754 -0.758 -0.784 -0.793) | unseen pages -1.482, word order +0.098 | dictionary words per 1000 letters 1.5 (x2.20 shuffled)
+                                   decoded: gnemafmnoaueuotoeedelforaeunenusmcolenelgraiqpaaetroetamalduaevesandeiausevundhanegaveanaogcefsarartuieimeduerviprtuolemindhiaiabo
+
+== solve pages k/3 restarts=8 steps=20000
+Latin ambiguous page 25              288 words 116 signs | best -0.664 (next runs -1.060 -1.088 -1.156 -1.157, 0 of 8 near it before polishing) | same page -0.664, word order +2.152 | dictionary words per 1000 letters 7.0 (x4.00 shuffled) | signs right  14%, true key -0.014
+                                   decoded: gematremisiipsocdaiscommotitarrosetiustonumeterexeoiugisdesiademsecursinecopiduumeroscipiteectumtotesipoimpradrabanthociimmodelica
+Latin ambiguous page 27              418 words 138 signs | best -0.721 (next runs -1.036 -1.122 -1.130 -1.133, 0 of 8 near it before polishing) | same page -0.721, word order +1.862 | dictionary words per 1000 letters 6.4 (x5.00 shuffled) | signs right  18%, true key +0.403
+                                   decoded: sstimonmionesonessederpervespitinestimanniarmitiotrapoelicturhunadanoeiteluteeariasusmerannuussammamrumperspraetmiiredumtrareuteat
+Latin ambiguous page 28              322 words 134 signs | best -0.580 (next runs -1.122 -1.128 -1.182 -1.196, 0 of 8 near it before polishing) | same page -0.580, word order +2.007 | dictionary words per 1000 letters 4.2 (x3.00 shuffled) | signs right  10%, true key +0.003
+                                   decoded: caudiusdiutientrorecoduanocterteapentusmanerspeermaalterusequibiugustemsearimumvicidiumvagrtutcatdteceeniaeprocireibitquiusacoelac
+Latin ambiguous page 29              557 words 156 signs | best -0.446 (next runs -1.007 -1.022 -1.038 -1.043, 0 of 8 near it before polishing) | same page -0.446, word order +1.849 | dictionary words per 1000 letters 6.1 (x6.00 shuffled) | signs right  19%, true key +0.696
+                                   decoded: tradesuobusreinemobeetsitumseeamrebataciendaviutpeiimseacculequicentirtpublitatisteetnihaesaberationestpitemperepromaiiirtmumicure
+Latin ambiguous page 30              396 words 133 signs | best -0.565 (next runs -1.024 -1.074 -1.075 -1.076, 0 of 8 near it before polishing) | same page -0.565, word order +1.789 | dictionary words per 1000 letters 5.1 (x4.00 shuffled) | signs right  17%, true key +0.171
+                                   decoded: iispetconcimbrrosdieserenumemonsuccerderearaereanisticiotiuepitigisvirittidemarigilibustendebatiumtuioacomplinequcutciumfavinctume
+Latin ambiguous page 31              314 words 123 signs | best -0.610 (next runs -1.020 -1.047 -1.058 -1.063, 0 of 8 near it before polishing) | same page -0.610, word order +1.962 | dictionary words per 1000 letters 8.5 (x5.00 shuffled) | signs right  17%, true key +0.197
+                                   decoded: tcnonesvenviciuncashariunctisinmbiauditudiestinemesserabhaecqtimortoauarmasvolunisnamoexibernupilisetpmperepersunecooiunammittitas
+Latin ambiguous page 32              316 words 116 signs | best -0.549 (next runs -1.178 -1.183 -1.211 -1.221, 0 of 8 near it before polishing) | same page -0.549, word order +2.130 | dictionary words per 1000 letters 2.1 (x2.00 shuffled) | signs right   9%, true key -0.053
+                                   decoded: tharevirueexquestisuopudhereauisrrerevatusveliusrenefaceperiiupotellicisesemitudiutditnessuoprettesalumerareminervoslarmantadcaeri
+Latin ambiguous page 33              284 words 120 signs | best -0.867 (next runs -1.065 -1.189 -1.201 -1.251, 0 of 8 near it before polishing) | same page -0.867, word order +1.964 | dictionary words per 1000 letters 0.0 (x1.00 shuffled) | signs right   7%, true key +0.036
+                                   decoded: erainerecillacusaetoacpoiiiintiatacseomninullacilironanturonipsinfinfilerovacoitibietbidcacmiudisibipsentoidepertiacientulicisderi
+Latin ambiguous page 34              288 words 121 signs | best -0.494 (next runs -1.075 -1.116 -1.141 -1.179, 0 of 8 near it before polishing) | same page -0.494, word order +2.191 | dictionary words per 1000 letters 9.2 (x5.00 shuffled) | signs right  16%, true key +0.153
+                                   decoded: quodtemmirethisasseetlabimpopulaviussecovinciactusesinesteretmesntaudictisinficiumlatuorucisprinesrecconssummtiguriociintideeriura
+Latin ambiguous page 35              380 words 144 signs | best -0.533 (next runs -0.971 -0.992 -1.023 -1.033, 0 of 8 near it before polishing) | same page -0.533, word order +2.031 | dictionary words per 1000 letters 9.1 (x6.00 shuffled) | signs right   3%, true key +0.375
+                                   decoded: iusducumuteeoscapafluatemqueeiudinesarssismorathaegraroesuatqueomiorecisciremocesueesseetetiisnaturdelioqueoptemitmaturampraesarau
+Latin ambiguous page 36              352 words 126 signs | best -0.666 (next runs -1.017 -1.073 -1.105 -1.133, 0 of 8 near it before polishing) | same page -0.666, word order +1.985 | dictionary words per 1000 letters 1.9 (x2.00 shuffled) | signs right   6%, true key +0.233
+                                   decoded: rampetmilitosstrateoveresoruasconpoputevetignisidicericcitobsinfintdorttamenamtalibanecaesbretetsibraltislatiaeiudoflumcursictocio
+Latin ambiguous page 37              431 words 149 signs | best -0.690 (next runs -1.078 -1.093 -1.113 -1.118, 0 of 8 near it before polishing) | same page -0.690, word order +1.847 | dictionary words per 1000 letters 1.6 (x2.00 shuffled) | signs right   5%, true key +0.472
+                                   decoded: ordedeseosecineitesgasinibissentduaslegreduxiposutesnolurnadexpmncsigncssitmossepaoccioriautsumparipublicusouerateprsibocebareveti
+Italian ambiguous page 25            286 words 116 signs | best -0.789 (next runs -1.122 -1.156 -1.171 -1.176, 0 of 8 near it before polishing) | same page -0.789, word order +1.748 | dictionary words per 1000 letters 9.3 (x5.00 shuffled) | signs right   6%, true key -0.124
+                                   decoded: iladocomestriinonvesbiilanimilainrcritorisaisielondoapelleismalidimanconvcosicoicolioorameintolentedealabbaiavententeneatierlamiei
+Italian ambiguous page 27            417 words 137 signs | best -0.545 (next runs -0.884 -0.952 -0.970 -1.013, 0 of 8 near it before polishing) | same page -0.545, word order +1.719 | dictionary words per 1000 letters 10.0 (x7.00 shuffled) | signs right  25%, true key +0.279
+                                   decoded: orsenstornaerlifatridoloveravollumuomoelicealfuspemutanendoguillesubbietroatemparevolascutobliafedolruiprbiavoltercoscunalsandamei
+Italian ambiguous page 28            318 words 123 signs | best -0.470 (next runs -1.003 -1.040 -1.046 -1.074, 0 of 8 near it before polishing) | same page -0.470, word order +1.914 | dictionary words per 1000 letters 11.0 (x6.00 shuffled) | signs right  23%, true key +0.139
+                                   decoded: inagliesetrsuoisarplinonveaunsulivolianicasavanoimafaverderginodispuonpenanzadedifiaevimigiropiusoeudisseralacquaepaparlomaomaioal
+Italian ambiguous page 29            559 words 175 signs | best -0.239 (next runs -0.666 -0.755 -0.778 -0.883, 0 of 8 near it before polishing) | same page -0.239, word order +1.753 | dictionary words per 1000 letters 15.0 (x13.00 shuffled) | signs right  19%, true key +0.483
+                                   decoded: idavvivedesennelafratenoisipiguinenoalisenonmaeilmsovecisanoinnnonstiadroinonetronatteeldisuperliluoesiipocomaceseaanceremeditadad
+Italian ambiguous page 30            398 words 132 signs | best -0.484 (next runs -0.790 -0.848 -0.989 -1.000, 0 of 8 near it before polishing) | same page -0.484, word order +1.856 | dictionary words per 1000 letters 11.6 (x4.00 shuffled) | signs right  23%, true key +0.320
+                                   decoded: evilcereedisiltemousapiancommondaprenpoconasidoalnavergiedovadaorimedisidandosaedicossodicomiolaguitutsanchitebrtevandimortafossio
+Italian ambiguous page 31            318 words 121 signs | best -0.555 (next runs -1.000 -1.034 -1.063 -1.074, 0 of 8 near it before polishing) | same page -0.555, word order +1.834 | dictionary words per 1000 letters 18.9 (x10.00 shuffled) | signs right  14%, true key -0.027
+                                   decoded: tosciadisserciconveservipocotedaposalivatenzasezzamhocchetemairetrinversidilnoavantiermonimmoimieedeiloaciriusciuvagialiontiasonon
+Italian ambiguous page 32            320 words 125 signs | best -0.723 (next runs -0.998 -1.034 -1.040 -1.092, 0 of 8 near it before polishing) | same page -0.723, word order +1.788 | dictionary words per 1000 letters 8.6 (x5.00 shuffled) | signs right  10%, true key +0.052
+                                   decoded: oroavalsecoearvisiontgenonileiprassonondondoeldiperapenodalbraieurisiscuifuroteaveaalciaffolaeretoraccutieinfortousangeetroeaidire
+Italian ambiguous page 33            281 words 117 signs | best -0.329 (next runs -0.946 -0.962 -0.975 -0.986, 0 of 8 near it before polishing) | same page -0.329, word order +2.131 | dictionary words per 1000 letters 4.8 (x3.00 shuffled) | signs right  26%, true key -0.107
+                                   decoded: denonvidodiediomodaidisentelapurracolgrovermasaevacuncomedatenunzatalgusivolentesodiramoaltasallofoconvoiognodivirtebandoeraccente
+Italian ambiguous page 34            288 words 119 signs | best -0.647 (next runs -1.005 -1.011 -1.015 -1.032, 0 of 8 near it before polishing) | same page -0.647, word order +1.920 | dictionary words per 1000 letters 19.0 (x9.00 shuffled) | signs right   8%, true key -0.045
+                                   decoded: amisoaecigiocuncalatesoangimaandosiarrachepiacreogoversiquequesottilpundietrovoltuossoevompeanlevolgualeosonmpurdeinpegoevoltialtt
+Italian ambiguous page 35            379 words 136 signs | best -0.370 (next runs -1.010 -1.043 -1.075 -1.078, 0 of 8 near it before polishing) | same page -0.370, word order +1.962 | dictionary words per 1000 letters 12.3 (x8.00 shuffled) | signs right  12%, true key +0.146
+                                   decoded: isovradaltofuosoffenuludepropononvergomedalpridolofareovagliarcounasnadismenuanasasperpririldrieneunatiraglintemottoedisseltridema
+Italian ambiguous page 36            353 words 128 signs | best -0.558 (next runs -1.082 -1.085 -1.110 -1.126, 0 of 8 near it before polishing) | same page -0.558, word order +2.006 | dictionary words per 1000 letters 9.4 (x6.00 shuffled) | signs right  25%, true key -0.151
+                                   decoded: unovoiettotoroofreevinsenvipiiplindisiessaterrosigliopardolperattoglieuneasmaggiadieminifaiergrindicealsesuenducondoubilanioerdinf
+Italian ambiguous page 37            429 words 149 signs | best -0.291 (next runs -0.697 -0.788 -0.865 -0.894, 0 of 8 near it before polishing) | same page -0.291, word order +1.809 | dictionary words per 1000 letters 0.0 (x1.00 shuffled) | signs right  12%, true key +0.424
+                                   decoded: attosimbraaudeessensalondoinciaochdilatasemmodoerdutiafacenneandisraeparitolatonfabrigiulosavvolinandosiancidiatessardaellaieteodi
+German ambiguous page 25             287 words 127 signs | best -0.785 (next runs -1.123 -1.129 -1.197 -1.206, 0 of 8 near it before polishing) | same page -0.785, word order +2.100 | dictionary words per 1000 letters 9.5 (x5.00 shuffled) | signs right  11%, true key +0.185
+                                   decoded: steranempfensinvoneandgarstezwieeeskindgristbranngedumirbeitebseirwiewohekoschmmneueinembuseinteihrristetetemichtgrdessenhinturddi
+German ambiguous page 27             414 words 139 signs | best -0.627 (next runs -1.115 -1.139 -1.221 -1.246, 0 of 8 near it before polishing) | same page -0.627, word order +1.919 | dictionary words per 1000 letters 11.5 (x8.00 shuffled) | signs right   6%, true key +0.463
+                                   decoded: erdieschlertentefrtmutnickestschatemeingestuhleersstihntagueifusieldelaunanfinbaubersediernichiersternthalshgdgottveunhinroteturzh
+German ambiguous page 28             321 words 136 signs | best -0.625 (next runs -1.074 -1.112 -1.134 -1.146, 0 of 8 near it before polishing) | same page -0.625, word order +2.113 | dictionary words per 1000 letters 8.6 (x5.00 shuffled) | signs right  13%, true key +0.474
+                                   decoded: retensoneinworeisetnemnisgetristdrenigottheinnihrecktrrdarnistsweinedanundigenweingderddeigezugunseinlebtmierehndallesnallahrhaler
+German ambiguous page 29             558 words 171 signs | best -0.587 (next runs -0.942 -0.973 -1.012 -1.020, 0 of 8 near it before polishing) | same page -0.587, word order +1.875 | dictionary words per 1000 letters 18.7 (x16.00 shuffled) | signs right  12%, true key +0.750
+                                   decoded: sichkeierzigeseenernristoenferhanwirkishawirerltihundtumegresenwitatgamerneudieremdeekenaubelsenrereiangesumlaolspigibahihrieressi
+German ambiguous page 30             396 words 149 signs | best -0.604 (next runs -1.094 -1.096 -1.105 -1.120, 0 of 8 near it before polishing) | same page -0.604, word order +2.054 | dictionary words per 1000 letters 10.4 (x7.00 shuffled) | signs right  11%, true key +0.527
+                                   decoded: fuhlewegenbeerronfadenziebtmieundmitmitlangsgerauilefacktsstistaufursoimmgrunseielirmusseuetztielochvenlamnstedochdastertinundvomg
+German ambiguous page 31             318 words 119 signs | best -0.925 (next runs -1.239 -1.282 -1.311 -1.326, 0 of 8 near it before polishing) | same page -0.925, word order +1.963 | dictionary words per 1000 letters 4.3 (x3.00 shuffled) | signs right  12%, true key +0.257
+                                   decoded: nkregtsomhmgenmiumdasingleignkehreiabewickunwisselfreierdseeiezwaehliederutilickteilnsetrimdirssenfstamensdasohnerrmasrelenumgoige
+German ambiguous page 32             319 words 134 signs | best -0.744 (next runs -1.101 -1.119 -1.132 -1.178, 0 of 8 near it before polishing) | same page -0.744, word order +1.959 | dictionary words per 1000 letters 17.1 (x9.00 shuffled) | signs right  10%, true key +0.261
+                                   decoded: nspuderehrenheiabtbleschrlatamensareiedcurskloreistudieotualhartmeamehmerbranndwrtmephninschraeiderineinenmiertemhauemengenaterane
+German ambiguous page 33             279 words 119 signs | best -0.732 (next runs -1.080 -1.085 -1.112 -1.186, 0 of 8 near it before polishing) | same page -0.732, word order +2.000 | dictionary words per 1000 letters 12.1 (x6.00 shuffled) | signs right  12%, true key -0.119
+                                   decoded: mgenrdriesaneglieenunkeitsaigeisaldbreteaaregnaderrerzundasdastdumirisundefieholeitzzutuckensrehrdemagfelufbalischadcemorgiffesing
+German ambiguous page 34             290 words 129 signs | best -0.631 (next runs -1.103 -1.200 -1.221 -1.230, 0 of 8 near it before polishing) | same page -0.631, word order +2.173 | dictionary words per 1000 letters 14.0 (x7.00 shuffled) | signs right  12%, true key +0.254
+                                   decoded: inlasfewigineineuetutenzunderarmannedreamitgeinerewigelderiwahreidoeinkeiirrinkeitreinenumeinderfigsollictauffrfreschdirnkenheduei
+German ambiguous page 35             375 words 137 signs | best -0.589 (next runs -0.963 -0.974 -0.991 -1.038, 0 of 8 near it before polishing) | same page -0.589, word order +1.926 | dictionary words per 1000 letters 11.2 (x7.00 shuffled) | signs right   3%, true key +0.292
+                                   decoded: saudernbaunebteigttdtteitnbangtegibtkongewennenfaugenandnsattlietslangenstdenstaufelswassenktenmbtagededeckundheregeskistenrevorkr
+German ambiguous page 36             350 words 132 signs | best -0.744 (next runs -1.059 -1.060 -1.123 -1.124, 0 of 8 near it before polishing) | same page -0.744, word order +1.764 | dictionary words per 1000 letters 12.0 (x7.00 shuffled) | signs right  13%, true key +0.423
+                                   decoded: sziehonurgebelzuihmiagnrastsgwelchttzupindannigdertattlorenaaresorennnwehenheueatendallziezueinaretbermanelestegindundldahadihretp
+German ambiguous page 37             429 words 142 signs | best -0.626 (next runs -1.021 -1.025 -1.049 -1.056, 0 of 8 near it before polishing) | same page -0.626, word order +1.687 | dictionary words per 1000 letters 13.1 (x9.00 shuffled) | signs right   6%, true key +0.504
+                                   decoded: elglusthlenunderaevordennendesmeersiesnochneglunkenweseergeilerofahrrtetrkirvorusellundersatnisintsbeiferderjugewiesenhaternsuesum
+nonsense, as Latin page 25           250 words 108 signs | best -0.016 (next runs -0.347 -0.403 -0.446 -0.510) | same page -0.016, word order +1.663 | dictionary words per 1000 letters 6.1 (x3.00 shuffled)
+                                   decoded: xilrevisaudoibirefrumtrelapitastpaeferrenteiuxtroparatpliqueicontprehiadeduiviribieumlsiaestudolliquerumeiuspertostitursinnatumcas
+nonsense, as Italian page 25         250 words 108 signs | best -0.101 (next runs -0.414 -0.443 -0.448 -0.482) | same page -0.101, word order +1.318 | dictionary words per 1000 letters 17.9 (x7.00 shuffled)
+                                   decoded: delacoloviafutunoessimafiliounpenoiaarmicosiquellisifialvispertuoalascrivamlunalorretecosspiristramarlandodursepominisidreecominco
+nonsense, as German page 25          250 words 108 signs | best -0.071 (next runs -0.493 -0.499 -0.508 -0.516) | same page -0.071, word order +1.606 | dictionary words per 1000 letters 21.1 (x8.00 shuffled)
+                                   decoded: rkleibbrineuunistgendarkissehensollernentraualsserzummwahrhordusolltfrervonalsbrieunichtarrerhiondasbohrthtaltenhererfrtgeistereia
+nonsense, as Latin page 27           400 words 110 signs | best -0.177 (next runs -0.503 -0.523 -0.538 -0.564) | same page -0.177, word order +1.110 | dictionary words per 1000 letters 11.3 (x7.00 shuffled)
+                                   decoded: omnessimoteredidesamiamnandosaltesnostrisresinamesentumerethostrevigantentineritetertisaacloluisnoverentooccaesuvisserectaincsumio
+nonsense, as Italian page 27         400 words 110 signs | best -0.269 (next runs -0.550 -0.561 -0.578 -0.584) | same page -0.269, word order +0.984 | dictionary words per 1000 letters 19.1 (x11.00 shuffled)
+                                   decoded: arrorieimardedinicolpronovaritidiandoresendetintratiemossetunoeinnaedevidinelpadreadentergatorsissifareintandaroireidiselvermairan
+nonsense, as German page 27          400 words 110 signs | best -0.407 (next runs -0.592 -0.594 -0.597 -0.628) | same page -0.407, word order +1.035 | dictionary words per 1000 letters 11.5 (x7.00 shuffled)
+                                   decoded: inanseieingemenscdefahehgeseuesdengessenereistniegtdeinunsmentfeufdergartendeingennternstundeskindietmeinarneistjemenstadudasinest
+nonsense, as Latin page 28           298 words 112 signs | best -0.093 (next runs -0.435 -0.443 -0.455 -0.507) | same page -0.093, word order +1.426 | dictionary words per 1000 letters 12.8 (x6.00 shuffled)
+                                   decoded: oexiremfactinaantmumveraudinedithumateeteritesaberusdiaemgraestruamdesereextraraesedisierulluminanccesseaioramamferentpetertesaree
+nonsense, as Italian page 28         298 words 112 signs | best -0.135 (next runs -0.468 -0.497 -0.510 -0.516) | same page -0.135, word order +1.362 | dictionary words per 1000 letters 17.8 (x8.00 shuffled)
+                                   decoded: partiimifiotenaidoiletumifordelazionfurieficiorefacediparoppaepriadiffettiiopocabiafacomiadanononessiifiguarciovradettepecooneedic
+nonsense, as German page 28          298 words 112 signs | best -0.161 (next runs -0.484 -0.510 -0.516 -0.534) | same page -0.161, word order +1.531 | dictionary words per 1000 letters 12.8 (x6.00 shuffled)
+                                   decoded: chtturmagtenrauhwindiengstpristgdawurmirengenalstruderngersrotehmeichergergretheimalgutedieundonnertfurwurmwaschmargehnnobdiensied
+nonsense, as Latin page 29           490 words 190 signs | best +0.002 (next runs -0.361 -0.421 -0.423 -0.426) | same page +0.002, word order +1.377 | dictionary words per 1000 letters 7.6 (x6.00 shuffled)
+                                   decoded: arcibasdinextruntconerateexnabatuterebessumspatutconoveratacsuefacessestquistermiseoutspexiterebastinostsuaslitereficensidiussinib
+nonsense, as Italian page 29         490 words 190 signs | best -0.004 (next runs -0.402 -0.403 -0.420 -0.433) | same page -0.004, word order +1.388 | dictionary words per 1000 letters 10.6 (x8.00 shuffled)
+                                   decoded: dicreassoesseginevantornoperadifutueageliaelettaequisancondofiguandaelsuabriconlistoverciospiustainpoifestizzimperanchioauniunamia
+nonsense, as German page 29          490 words 190 signs | best +0.022 (next runs -0.381 -0.416 -0.432 -0.466) | same page +0.022, word order +1.602 | dictionary words per 1000 letters 13.5 (x10.00 shuffled)
+                                   decoded: bettranundanztsieidjahringtbeidentatternungstvoreatmirieresantagfenhabtderrmseltevorzumentaltezumfallezahrunstorsninundiebittundch
+nonsense, as Latin page 30           373 words 127 signs | best -0.002 (next runs -0.435 -0.460 -0.482 -0.484) | same page -0.002, word order +1.395 | dictionary words per 1000 letters 10.1 (x6.00 shuffled)
+                                   decoded: gionemcromnesuaessentoresarioguracarreipriunaeretvincentatquosreverohisreiustenoinarisliortaturviscontremensacsibusestriscontopopu
+nonsense, as Italian page 30         373 words 127 signs | best -0.089 (next runs -0.380 -0.404 -0.425 -0.443) | same page -0.089, word order +1.310 | dictionary words per 1000 letters 12.1 (x7.00 shuffled)
+                                   decoded: deondelapungranneaquanomenoncostraedicesimonentovosciasepostantovisononpostilocoscuroemaintosifossicameondinonvenimentrosopasuonno
+nonsense, as German page 30          373 words 127 signs | best -0.198 (next runs -0.478 -0.484 -0.526 -0.529) | same page -0.198, word order +1.482 | dictionary words per 1000 letters 23.5 (x13.00 shuffled)
+                                   decoded: machaermaaustashitertkeistdernerstnimmendtatevonuniesehezulebaeerundaseheleeipziergeinungrettegnahdendusielnkadervielzwienwiehnuns
+nonsense, as Latin page 31           295 words 124 signs | best -0.117 (next runs -0.540 -0.545 -0.561 -0.562) | same page -0.117, word order +1.632 | dictionary words per 1000 letters 5.2 (x3.00 shuffled)
+                                   decoded: quemisessimariumfineoroeliturudumnonimodareoperespondumprodsatmaerequehostraturioimpeibinemgrisarmadiissessehossetosptbilegenerune
+nonsense, as Italian page 31         295 words 124 signs | best -0.058 (next runs -0.480 -0.503 -0.509 -0.516) | same page -0.058, word order +1.417 | dictionary words per 1000 letters 23.2 (x10.00 shuffled)
+                                   decoded: gualtromamigumapreseeltuestumaperfisieporselameerineforamitosigiadogionealeamiolutttoneoperittarmimaggiontratitievocercossernonpar
+nonsense, as German page 31          295 words 124 signs | best -0.122 (next runs -0.539 -0.546 -0.577 -0.597) | same page -0.122, word order +1.521 | dictionary words per 1000 letters 12.6 (x6.00 shuffled)
+                                   decoded: skengeteniechwenimstanctaskommteerderderuntesauchfuralleteerhersunsnichsichkrangtieltaleinemhiersientmitwennenoinderhelsgibteseumu
+nonsense, as Latin page 32           276 words 101 signs | best -0.047 (next runs -0.408 -0.449 -0.469 -0.481) | same page -0.047, word order +1.249 | dictionary words per 1000 letters 10.9 (x5.00 shuffled)
+                                   decoded: nitegrenteferelvetillarunitionporematenumveoresferescoperfaculiromanumagnoslingisocaespraexperscomoadminficissuumseantetinhoseseiu
+nonsense, as Italian page 32         276 words 101 signs | best -0.108 (next runs -0.466 -0.485 -0.489 -0.522) | same page -0.108, word order +1.184 | dictionary words per 1000 letters 28.3 (x11.00 shuffled)
+                                   decoded: seaveniamberocopiuneranontctusocanimapoforoedelmincheelfiumancordifroceondecoteltrolucendolcalunomementeedovedalchettorditeedenavo
+nonsense, as German page 32          276 words 101 signs | best -0.076 (next runs -0.398 -0.457 -0.466 -0.470) | same page -0.076, word order +1.399 | dictionary words per 1000 letters 21.9 (x9.00 shuffled)
+                                   decoded: isiebinprachwennurfabeselalpufftdieabweberollenzikannnibanngefangerfabrausenblankerichbergebranigkennichsletmanlerinsnichhaterdier
+nonsense, as Latin page 33           246 words 101 signs | best -0.060 (next runs -0.344 -0.359 -0.370 -0.385) | same page -0.060, word order +1.486 | dictionary words per 1000 letters 21.7 (x8.00 shuffled)
+                                   decoded: xitetsexpetioreutisadpuderatoretaddumimpeterexproppublateomanumimporturantdupliumuperumadumpoteperpatparteruantuminanteonarmquitac
+nonsense, as Italian page 33         246 words 101 signs | best +0.048 (next runs -0.330 -0.367 -0.377 -0.390) | same page +0.048, word order +1.608 | dictionary words per 1000 letters 22.7 (x8.00 shuffled)
+                                   decoded: primoseponeconquestisurgiudelnudiquachisposinferracooverlocospirarcormaestachorgeperivoacciartimobanoistolformacciasiarsicontuavia
+nonsense, as German page 33          246 words 101 signs | best +0.085 (next runs -0.355 -0.443 -0.461 -0.501) | same page +0.085, word order +1.801 | dictionary words per 1000 letters 15.5 (x6.00 shuffled)
+                                   decoded: einesgegeneschengrotbraumherlohnjammeigeristoneflamagststenverstchesvollichzumsiemeinermimalfdemendabnenihnbestrienasmarenkamzeine
+nonsense, as Latin page 34           275 words 111 signs | best -0.124 (next runs -0.447 -0.471 -0.505 -0.518) | same page -0.124, word order +1.544 | dictionary words per 1000 letters 8.1 (x4.00 shuffled)
+                                   decoded: sslocaesxvirgustestestaremisiquascarentiumabortremeconatoeortilllusproiectotuequraltutiumextremumfecoepideeostrismiussiperitaretpe
+nonsense, as Italian page 34         275 words 111 signs | best -0.123 (next runs -0.484 -0.516 -0.528 -0.544) | same page -0.123, word order +1.356 | dictionary words per 1000 letters 11.0 (x5.00 shuffled)
+                                   decoded: oorridefruincherinostagnetuterrorivoletterzocochesildiceontieldatocoetunoealarosilandofarochelessecometaeretaentiinfeiceogneceamea
+nonsense, as German page 34          275 words 111 signs | best -0.046 (next runs -0.544 -0.553 -0.574 -0.580) | same page -0.046, word order +1.528 | dictionary words per 1000 letters 21.6 (x9.00 shuffled)
+                                   decoded: iigebengertzumustichanefreifensieaufdasichnienentlabsgehnektoffeingderwarwennwinnerreganfahtirgolerteufauuntzundgutwieenndeeinanme
+nonsense, as Latin page 35           362 words 127 signs | best -0.072 (next runs -0.482 -0.541 -0.613 -0.617) | same page -0.072, word order +1.461 | dictionary words per 1000 letters 12.9 (x3.50 shuffled)
+                                   decoded: taduoiusseradutiuntereturosriisventerfacbarvulgaectrauriberentibatiopultietudeseransireiustimaessettetinentremfamipsesnerimerimant
+nonsense, as Italian page 35         362 words 127 signs | best -0.196 (next runs -0.508 -0.549 -0.619 -0.620) | same page -0.196, word order +1.270 | dictionary words per 1000 letters 19.6 (x10.00 shuffled)
+                                   decoded: adaspiravillumiquesttendaposciaroppoigiugnaradiomisifasstesefiutaeffetudirlastateromosipiuermartomaianoalpersolgnaeubiopoimieritad
+nonsense, as German page 35          362 words 127 signs | best -0.142 (next runs -0.519 -0.552 -0.565 -0.579) | same page -0.142, word order +1.599 | dictionary words per 1000 letters 12.6 (x7.00 shuffled)
+                                   decoded: nseinhichtmirslichtesitchennihreitundmirdihrtihrgarnngstetfautentfeutgeperrensierendimstihrlihderbarliereintendiezeitesgeinddiemau
+nonsense, as Latin page 36           314 words 112 signs | best -0.023 (next runs -0.361 -0.372 -0.380 -0.389) | same page -0.023, word order +1.266 | dictionary words per 1000 letters 11.9 (x6.00 shuffled)
+                                   decoded: imumtravitatisnaidsemiuncisprudenrhonostaredquomisuteperetvitatumemordinequametantatqueruntetiiratuturbivadissisinoviiiunacissirce
+nonsense, as Italian page 36         314 words 112 signs | best -0.102 (next runs -0.389 -0.405 -0.410 -0.420) | same page -0.102, word order +1.176 | dictionary words per 1000 letters 17.2 (x8.00 shuffled)
+                                   decoded: ntonvireciocomoltealliantiaduoltatonepeanimialarsospiracrivolteeainnacquestrranistornastuoarernoambitachaderlittardaristachedioila
+nonsense, as German page 36          314 words 112 signs | best -0.074 (next runs -0.386 -0.419 -0.436 -0.467) | same page -0.074, word order +1.378 | dictionary words per 1000 letters 9.4 (x5.00 shuffled)
+                                   decoded: sernogierhahlradedureloundmusdsinchdaihrweihmoleredergotschunesweinitoderspchehallendhirnbensinurichshrhatdierwasjetderbarundtdons
+nonsense, as Latin page 37           390 words 151 signs | best +0.075 (next runs -0.347 -0.361 -0.386 -0.389) | same page +0.075, word order +1.584 | dictionary words per 1000 letters 7.7 (x5.00 shuffled)
+                                   decoded: miniscutonfinseosexcitentimperangresqustrisdefieritostreinteminimabathominciamfamieturiusnoneverentamatanonforesintdivitandioretno
+nonsense, as Italian page 37         390 words 151 signs | best +0.098 (next runs -0.362 -0.384 -0.385 -0.421) | same page +0.098, word order +1.386 | dictionary words per 1000 letters 16.0 (x4.50 shuffled)
+                                   decoded: ressegnolesseeatocchannasuoimostantochelfonssonelleicomeienonduelliarincisolorandoinventembiantrosaestosanoifarloglieralefuachesto
+nonsense, as German page 37          390 words 151 signs | best +0.089 (next runs -0.361 -0.378 -0.397 -0.420) | same page +0.089, word order +1.633 | dictionary words per 1000 letters 19.0 (x11.00 shuffled)
+                                   decoded: inenastundeisieuntrumessembunsockhdasschingtdernderausounendbetutentbemortaufvondungeschenescutubefastdumpultengelesdemdoktonensou
+word-order nonsense A_K8_36, as Latin page 25   181 words 120 signs | best +0.576 (next runs +0.070 +0.056 +0.023 -0.007) | same page +0.576, word order +2.073 | dictionary words per 1000 letters 11.7 (x4.00 shuffled)
+                                   decoded: unusinopauconoponstiutiermaniomniurimlegetosinsiexispremestiquaelantreliquissiproximisstumocegonatemesaccepiamanipotuesarmineropte
+word-order nonsense A_K8_36, as Italian page 25   181 words 120 signs | best +0.536 (next runs -0.016 -0.017 -0.038 -0.040) | same page +0.536, word order +1.977 | dictionary words per 1000 letters 16.3 (x2.50 shuffled)
+                                   decoded: litotrichemachioeogliatiriditoroedisprontuttogiaduelnerchelmondichisudiluiletealucecolenzanoudifosseoeasommedirubatoilmioparlopera
+word-order nonsense A_K8_36, as German page 25   181 words 120 signs | best +0.488 (next runs -0.001 -0.048 -0.122 -0.123) | same page +0.488, word order +2.362 | dictionary words per 1000 letters 19.8 (x6.00 shuffled)
+                                   decoded: ichsostwierhlichinewerbhaihrschdiewelerlcheganndweiezueigtsiebenftgrenbrarindienindinopherrfaugengedelslitauserlogiindhiereildermi
+word-order nonsense A_K8_36, as Latin page 27   330 words 137 signs | best -0.052 (next runs -0.491 -0.494 -0.504 -0.544) | same page -0.052, word order +1.648 | dictionary words per 1000 letters 10.9 (x6.00 shuffled)
+                                   decoded: xmanitraatsuetulsiermsilaxareoutrinostenierircaesarebiugutelegnuscuiussubsuisuaquronssitibiliomnxisintexhomnireillainiimpetimpetur
+word-order nonsense A_K8_36, as Italian page 27   330 words 137 signs | best -0.044 (next runs -0.446 -0.478 -0.484 -0.492) | same page -0.044, word order +1.654 | dictionary words per 1000 letters 6.4 (x4.00 shuffled)
+                                   decoded: gregnatosciuevedesovrandigsllavolgndogiolavanzialeinsumeasseposembetrenedaunaelegiaevegatamoalaquesalinghialaquesolenndononlecomec
+word-order nonsense A_K8_36, as German page 27   330 words 137 signs | best -0.128 (next runs -0.527 -0.528 -0.579 -0.591) | same page -0.128, word order +1.819 | dictionary words per 1000 letters 4.3 (x3.00 shuffled)
+                                   decoded: rihnmautzieeruhmnireitehdrzeesurnniesinsregenstetnichlieblutztbcherlebstehtleingderbeintegeisenratvonweieenundwirvonienemmteuekrae
+word-order nonsense A_K8_36, as Latin page 28   271 words 119 signs | best +0.066 (next runs -0.389 -0.430 -0.459 -0.493) | same page +0.066, word order +1.889 | dictionary words per 1000 letters 7.7 (x4.00 shuffled)
+                                   decoded: adecrassummessegapraemmittentinumperaetentumcerentiorumtempusliudineincasuoadgroshaecaesarcianeeieconvocincilliuntetlacflectosmint
+word-order nonsense A_K8_36, as Italian page 28   271 words 119 signs | best -0.054 (next runs -0.416 -0.471 -0.484 -0.513) | same page -0.054, word order +1.661 | dictionary words per 1000 letters 7.9 (x4.00 shuffled)
+                                   decoded: petupercantarvegiupernoiverresucanteresteluioatleluipriequellaormiodistieduropsdeepaostorisenzasuriunferefriramioibelastrartifebbe
+word-order nonsense A_K8_36, as German page 28   271 words 119 signs | best -0.153 (next runs -0.482 -0.501 -0.539 -0.557) | same page -0.153, word order +1.809 | dictionary words per 1000 letters 10.4 (x2.50 shuffled)
+                                   decoded: iehalsiehexmachirnihnsieschonsfretmansuelesterauststadrotliestderjedenbochochgretenihtitaucseeunderusbungewigegenubegihrzuensualei
+word-order nonsense A_K8_36, as Latin page 29   461 words 193 signs | best +0.045 (next runs -0.399 -0.404 -0.415 -0.489) | same page +0.045, word order +1.698 | dictionary words per 1000 letters 4.7 (x4.00 shuffled)
+                                   decoded: misimmaritamalloremurosadixpeioculorectuticpacereduxercisconductunotrantesideroexeromoactipiburborueburiorumtedominiuelleessnmgert
+word-order nonsense A_K8_36, as Italian page 29   461 words 193 signs | best +0.099 (next runs -0.428 -0.432 -0.443 -0.448) | same page +0.099, word order +1.624 | dictionary words per 1000 letters 9.7 (x7.00 shuffled)
+                                   decoded: eaceetisostontomentuifumatutteneuernatondeiperafortuttapenacsanzalorateelmotantealbospirivaebevepiambeepreonpionmidisecoquavidelve
+word-order nonsense A_K8_36, as German page 29   461 words 193 signs | best +0.118 (next runs -0.430 -0.437 -0.473 -0.482) | same page +0.118, word order +1.743 | dictionary words per 1000 letters 18.7 (x13.00 shuffled)
+                                   decoded: infindezudezuhasisiesversliebichtetnalleppelspangebosehinsmorfnllendaerngeersonntiefelrgebhauchlegehesangensieerstesvalenfeuehrabu
+word-order nonsense A_K8_36, as Latin page 30   322 words 150 signs | best -0.017 (next runs -0.395 -0.401 -0.443 -0.448) | same page -0.017, word order +1.738 | dictionary words per 1000 letters 4.4 (x3.00 shuffled)
+                                   decoded: raveranstredimpossoadfligiliscereipsigereoposdoruexovigionibarritoprpaeniteconprosentobereiectorurdeiisutatacpeturesarentatqpesuar
+word-order nonsense A_K8_36, as Italian page 30   322 words 150 signs | best +0.213 (next runs -0.345 -0.374 -0.379 -0.402) | same page +0.213, word order +1.766 | dictionary words per 1000 letters 29.0 (x14.00 shuffled)
+                                   decoded: stoancentralinvelimostrapeneiocchioperavienfinelmioperlioinoimandadoveduefinesprelunonestantafuosisteedalaoscitasuabolsperchetuonp
+word-order nonsense A_K8_36, as German page 30   322 words 150 signs | best +0.020 (next runs -0.468 -0.500 -0.501 -0.522) | same page +0.020, word order +1.972 | dictionary words per 1000 letters 27.5 (x13.00 shuffled)
+                                   decoded: hzualeintettersteinsfurschonenallenschwertheszutzetcheuchmeseelvonjenenlaniantheishoftbogenbilchltagfuhrhimirlebtihmsauftsisterneh
+word-order nonsense A_K8_36, as Latin page 31   253 words 129 signs | best +0.170 (next runs -0.336 -0.393 -0.448 -0.449) | same page +0.170, word order +1.856 | dictionary words per 1000 letters 8.4 (x4.00 shuffled)
+                                   decoded: osducoscerumeposinsissearbiospareetponiaegatescaestiuspeexprehabsimmexdiniumcondumoveteratudineoruntmoterinononterenatiademsesetri
+word-order nonsense A_K8_36, as Italian page 31   253 words 129 signs | best -0.010 (next runs -0.389 -0.449 -0.471 -0.494) | same page -0.010, word order +1.657 | dictionary words per 1000 letters 31.2 (x12.00 shuffled)
+                                   decoded: averparlacondisslungagnoialanoscondiequodotanterlsugiornoandisconvennotendissiliolpadreamochentraltraintelleepassiamaidilduaenonoi
+word-order nonsense A_K8_36, as German page 31   253 words 129 signs | best +0.131 (next runs -0.424 -0.440 -0.451 -0.458) | same page +0.131, word order +2.127 | dictionary words per 1000 letters 11.7 (x5.00 shuffled)
+                                   decoded: nfdientaussinieugtwiesorenglaussemzuhistodotfaubehaglesokuspiegesonsockursprsinnasfindirunsindnausosphandeewenneeichnesehrlenabihm
+word-order nonsense A_K8_36, as Latin page 32   231 words 125 signs | best +0.305 (next runs -0.233 -0.234 -0.243 -0.265) | same page +0.305, word order +1.914 | dictionary words per 1000 letters 15.9 (x6.00 shuffled)
+                                   decoded: ostrisgresuseperarpaceuiaferebussetfacepectisimiamadhoiectiquirhenumexanitullaetignitlegarteidemcapitentunumenteamoreeanturumnumoe
+word-order nonsense A_K8_36, as Italian page 32   231 words 125 signs | best +0.267 (next runs -0.228 -0.233 -0.252 -0.263) | same page +0.267, word order +1.863 | dictionary words per 1000 letters 16.2 (x6.00 shuffled)
+                                   decoded: asciainipersocanticomanimirarizioaunamanimostraumifendonessochenonstatorlentroappressetroppastadivoipaluchentutalmantendochelannel
+word-order nonsense A_K8_36, as German page 32   231 words 125 signs | best +0.330 (next runs -0.238 -0.244 -0.264 -0.279) | same page +0.330, word order +2.197 | dictionary words per 1000 letters 12.9 (x5.00 shuffled)
+                                   decoded: usgewachdasichenschneuihrechterdhierdahehnfestmirstungegebetchengrerzuschkapenvonertrophnnihrankinesderfrosmuernutzequiemudistelte
+word-order nonsense A_K8_36, as Latin page 33   222 words 105 signs | best +0.299 (next runs -0.231 -0.275 -0.297 -0.370) | same page +0.299, word order +1.711 | dictionary words per 1000 letters 19.7 (x7.00 shuffled)
+                                   decoded: subliquiisesareidnenduitandumsolapturiisedieeiudineumperitesquiasuderelerimusquibellihaemexiiitenclanturscaesaraturobelitiausacspe
+word-order nonsense A_K8_36, as Italian page 33   222 words 105 signs | best +0.172 (next runs -0.280 -0.283 -0.317 -0.345) | same page +0.172, word order +1.528 | dictionary words per 1000 letters 16.7 (x6.00 shuffled)
+                                   decoded: paocononlmaeandalagridelaperquelmesavittroaveataaleguietrontristoefierefuturiailafacqueormitevoliarsidibioepiuvannosemandormichoil
+word-order nonsense A_K8_36, as German page 33   222 words 105 signs | best +0.230 (next runs -0.273 -0.299 -0.301 -0.312) | same page +0.230, word order +1.805 | dictionary words per 1000 letters 19.2 (x7.00 shuffled)
+                                   decoded: teaunmanndurchenichsehikerlieundlichbindestreuigesesteinschandreesprechenensieseidedandetweiemalefragtenlosgedaseingenstillenfurch
+word-order nonsense A_K8_36, as Latin page 34   194 words 119 signs | best +0.205 (next runs -0.271 -0.296 -0.317 -0.333) | same page +0.205, word order +2.447 | dictionary words per 1000 letters 6.9 (x3.00 shuffled)
+                                   decoded: ssetlegaregerentnonduxerarenttripienditderetssetextotiasgerademethienumiisindumagitesuaedifressetarcerciirtutertesproaccurrentatit
+word-order nonsense A_K8_36, as Italian page 34   194 words 119 signs | best +0.319 (next runs -0.269 -0.292 -0.309 -0.340) | same page +0.319, word order +2.176 | dictionary words per 1000 letters 3.5 (x2.00 shuffled)
+                                   decoded: didilnomelamirivadoveggirosononfoconcreftdaltrigntaiochelchiparviavapriceveggicheracaliedistacorenzesurdinonvoibonteadubitedisiino
+word-order nonsense A_K8_36, as German page 34   194 words 119 signs | best +0.189 (next runs -0.414 -0.439 -0.452 -0.462) | same page +0.189, word order +2.291 | dictionary words per 1000 letters 10.5 (x1.00 shuffled)
+                                   decoded: sserjasolangnuilljuchnungeisterdeinstnichhlihtinureibederzugundliebliedigwieengewildesnemkeltsisiesehimerfrienspiesehsehrufwifurin
+word-order nonsense A_K8_36, as Latin page 35   272 words 143 signs | best +0.227 (next runs -0.352 -0.370 -0.379 -0.415) | same page +0.227, word order +2.066 | dictionary words per 1000 letters 10.9 (x5.00 shuffled)
+                                   decoded: osmonimoautlonescivinconstrisconnulocomapudacconfinicommodubiuscummodicatdieaminummitilliscsatierelitexloqusobsignatiisintquitiosu
+word-order nonsense A_K8_36, as Italian page 35   272 words 143 signs | best +0.343 (next runs -0.288 -0.343 -0.346 -0.354) | same page +0.343, word order +1.916 | dictionary words per 1000 letters 16.0 (x7.00 shuffled)
+                                   decoded: lvoltolucefronatuteserraeanelmossosplauscovaplorardavassestrafugrasponoaquelnugilfogatonaognodechiafondazzolardoquadirleotucrranch
+word-order nonsense A_K8_36, as German page 35   272 words 143 signs | best +0.258 (next runs -0.298 -0.343 -0.399 -0.415) | same page +0.258, word order +2.024 | dictionary words per 1000 letters 23.8 (x5.00 shuffled)
+                                   decoded: undundusprotesthundklatterstaullenquilllebluhaigbeinkteklandseinstsosteilsindstundeserstorhistjegeistnureunddawirwahrhinauchwannti
+word-order nonsense A_K8_36, as Latin page 36   276 words 140 signs | best +0.088 (next runs -0.345 -0.398 -0.398 -0.429) | same page +0.088, word order +1.797 | dictionary words per 1000 letters 13.2 (x6.00 shuffled)
+                                   decoded: miciexagrarecognisscupremultinoscedesrisquammagossetibustodeitiumesointcumosmetrontesupushosquopleareeorabimulegiumsuptusumnumprim
+word-order nonsense A_K8_36, as Italian page 36   276 words 140 signs | best +0.185 (next runs -0.370 -0.374 -0.388 -0.405) | same page +0.185, word order +1.752 | dictionary words per 1000 letters 19.0 (x8.00 shuffled)
+                                   decoded: umarivoltremaofratpneoinavaquelfiovaveampiedellafievedungranaperocesempoconnurodiconfossenonpresicomontrarloprimagrnoeintialloalag
+word-order nonsense A_K8_36, as German page 36   276 words 140 signs | best +0.117 (next runs -0.325 -0.326 -0.375 -0.403) | same page +0.117, word order +1.847 | dictionary words per 1000 letters 18.1 (x8.00 shuffled)
+                                   decoded: ibbegranzuschnerundetenzeinioseturmeingutehisterwermaufdemhauenndieehrwardielmiedenetriebtmitjetonsindhabnesadannndemganzundsgesic
+word-order nonsense A_K8_36, as Latin page 37   295 words 158 signs | best +0.249 (next runs -0.156 -0.230 -0.246 -0.268) | same page +0.249, word order +1.775 | dictionary words per 1000 letters 2.4 (x2.00 shuffled)
+                                   decoded: tiamissexoppetrisetconstigallursinalliaeginquabatquiteraesabindemnosimularumsuctemcastespopealtituiomietnactosquedatumineornuloetu
+word-order nonsense A_K8_36, as Italian page 37   295 words 158 signs | best +0.378 (next runs -0.126 -0.195 -0.207 -0.233) | same page +0.378, word order +1.878 | dictionary words per 1000 letters 12.2 (x6.00 shuffled)
+                                   decoded: neeverasplentereatrisponnelalialtirestoperquivanzilungiostavarialdiacalladiilvismutoneconoabbitodiinanneglauntostamenticoletuestiz
+word-order nonsense A_K8_36, as German page 37   295 words 158 signs | best +0.405 (next runs -0.273 -0.290 -0.295 -0.298) | same page +0.405, word order +2.139 | dictionary words per 1000 letters 7.1 (x4.00 shuffled)
+                                   decoded: inburbenhadamalselledeinddasansihramandweihnieerdesacheinsagibdunduratzufmerstiforgtnachmitzengeichunseicheinelesgocubisheimzudenf
+word-order nonsense A_K8_20, as Latin page 25   216 words 126 signs | best +0.247 (next runs -0.217 -0.291 -0.304 -0.334) | same page +0.247, word order +2.067 | dictionary words per 1000 letters 6.6 (x3.00 shuffled)
+                                   decoded: tcioniexperquomaiomcrietconciatatqusciisrecarenturumaeratisferatadeuosqusvusitransflainaviietiiamillegatoineuodmustitproansideraur
+word-order nonsense A_K8_20, as Italian page 25   216 words 126 signs | best +0.297 (next runs -0.166 -0.216 -0.229 -0.295) | same page +0.297, word order +1.778 | dictionary words per 1000 letters 13.4 (x2.50 shuffled)
+                                   decoded: pimaisurcheltuoindisortittantochesicomecollociotifinonfaaziontoeilsedichiiipeeracomiocommipiafavandifortiasedeneepiuttolmaestoeiol
+word-order nonsense A_K8_20, as German page 25   216 words 126 signs | best +0.355 (next runs -0.222 -0.303 -0.312 -0.318) | same page +0.355, word order +2.271 | dictionary words per 1000 letters 6.7 (x3.00 shuffled)
+                                   decoded: inunseidfaustdiebtnunfantveraerutinkenmallearvisibersolkebohralhinemuteinnglaufgebteufenglieesletorpefrantwieerrenitochnehmerichst
+word-order nonsense A_K8_20, as Latin page 27   322 words 149 signs | best +0.110 (next runs -0.350 -0.404 -0.483 -0.519) | same page +0.110, word order +1.917 | dictionary words per 1000 letters 2.2 (x2.00 shuffled)
+                                   decoded: tianterespicaessimumessenspeiuspmparsuxorumignonduoseteligemanigaliacastanteliisopiafueretoshostratiibritissarectisbtiorumperereum
+word-order nonsense A_K8_20, as Italian page 27   322 words 149 signs | best +0.112 (next runs -0.316 -0.368 -0.368 -0.387) | same page +0.112, word order +1.680 | dictionary words per 1000 letters 11.2 (x6.00 shuffled)
+                                   decoded: delcomenoichannatuamanelnonemiraltuttofallaiutoalavearrelicivellamortipoivoleggimaiodellorchalmomastilameeacomespirpocomersolcedis
+word-order nonsense A_K8_20, as German page 27   322 words 149 signs | best +0.085 (next runs -0.380 -0.435 -0.442 -0.473) | same page +0.085, word order +1.826 | dictionary words per 1000 letters 9.1 (x5.00 shuffled)
+                                   decoded: interrendachrenindrinekundendnufchichofftinohemerinfeuntageimmersohsindeinnddasmargdundsiesisvostlaesinnurervontdassohrlieguterune
+word-order nonsense A_K8_20, as Latin page 28   246 words 110 signs | best +0.073 (next runs -0.266 -0.293 -0.312 -0.357) | same page +0.073, word order +1.484 | dictionary words per 1000 letters 2.9 (x2.00 shuffled)
+                                   decoded: aquamprehosseinarinueshaesarempususadcarrostraducteintiavusiismaesiuvissetiadinarntrisissiexissiperetdiestucosorumesnerusestremeum
+word-order nonsense A_K8_20, as Italian page 28   246 words 110 signs | best +0.075 (next runs -0.243 -0.277 -0.312 -0.325) | same page +0.075, word order +1.467 | dictionary words per 1000 letters 12.0 (x5.00 shuffled)
+                                   decoded: egnoorivantocellienquivennetrochirimhambraidiedechiealavendirtilevorridorledeerlaroividicogliofatosiilnonrimentraisarerirtoanonrip
+word-order nonsense A_K8_20, as German page 28   246 words 110 signs | best +0.058 (next runs -0.321 -0.358 -0.405 -0.494) | same page +0.058, word order +1.625 | dictionary words per 1000 letters 25.8 (x5.00 shuffled)
+                                   decoded: stunwaltmeitsosselschlemspistteuchtauchaftdichsgebossenfureineilesenmalltdeinunesstrebejederdieichtlansehnmmeinfallerschtmdiittelc
+word-order nonsense A_K8_20, as Latin page 29   430 words 195 signs | best +0.204 (next runs -0.361 -0.383 -0.429 -0.429) | same page +0.204, word order +1.842 | dictionary words per 1000 letters 5.1 (x4.00 shuffled)
+                                   decoded: spresibiconanapiendiisirmanesarerepostrescirmarbitrarteraiectantredonemergaveruntnullorimumreeniveliogecoequelgaltoequegionfeoppid
+word-order nonsense A_K8_20, as Italian page 29   430 words 195 signs | best +0.116 (next runs -0.340 -0.367 -0.374 -0.402) | same page +0.116, word order +1.678 | dictionary words per 1000 letters 12.0 (x8.00 shuffled)
+                                   decoded: alivincuiustupuranpassoeaddioggiapertorcadisseperivenderaccoelducaltorsenterevernacomediochesineconferopensondarefedefroppiediceon
+word-order nonsense A_K8_20, as German page 29   430 words 195 signs | best +0.268 (next runs -0.362 -0.387 -0.482 -0.495) | same page +0.268, word order +1.960 | dictionary words per 1000 letters 25.0 (x16.00 shuffled)
+                                   decoded: rkhergargvorgrckheratterwegnerweikannwohntviederingeweiemitgrinwasinnesweidenerndempfadmeibundzundtzudenzumzufunddickeduderkuchkra
+word-order nonsense A_K8_20, as Latin page 30   306 words 138 signs | best +0.294 (next runs -0.247 -0.247 -0.288 -0.308) | same page +0.294, word order +1.595 | dictionary words per 1000 letters 7.2 (x4.00 shuffled)
+                                   decoded: toadedefortiaedaineagnantrendesinnantariveneamiciaconsperviinturohorinosnoneibratumexmiliorenterimocibanacutisredomnionstcaesascog
+word-order nonsense A_K8_20, as Italian page 30   306 words 138 signs | best +0.214 (next runs -0.173 -0.217 -0.252 -0.254) | same page +0.214, word order +1.565 | dictionary words per 1000 letters 14.3 (x7.00 shuffled)
+                                   decoded: alleinonpiunhainselevainoofalesselavolariseralastoequannatocchistascalainfortitornancoluigiunagenfluirospianconcesiangolmeudichelu
+word-order nonsense A_K8_20, as German page 30   306 words 138 signs | best +0.059 (next runs -0.301 -0.321 -0.342 -0.352) | same page +0.059, word order +1.689 | dictionary words per 1000 letters 17.0 (x8.00 shuffled)
+                                   decoded: inierndergetrundanngihnhaberderbenehenfreineiennuyiegenunissedewenntmeerenspielverdesmorandnaserkrupeinefloheinksehreckunszurkihre
+word-order nonsense A_K8_20, as Latin page 31   218 words 124 signs | best +0.283 (next runs -0.143 -0.163 -0.186 -0.196) | same page +0.283, word order +2.048 | dictionary words per 1000 letters 10.0 (x4.00 shuffled)
+                                   decoded: tiammamiisstuntnemfiequishelvisquaestemclegallehumacaeliquiiusmillicilisuperistumilibusissillluiereeiuisoccedibusmamiposfinianorso
+word-order nonsense A_K8_20, as Italian page 31   218 words 124 signs | best +0.214 (next runs -0.211 -0.215 -0.234 -0.258) | same page +0.214, word order +1.873 | dictionary words per 1000 letters 23.3 (x8.00 shuffled)
+                                   decoded: dellalaltrelasutuestiogitiavvigiusassfralabelmagiucuratorseisifempoelatendepiantemenzialemmalnesiasentiincacunpostacompuniinconpre
+word-order nonsense A_K8_20, as German page 31   218 words 124 signs | best +0.295 (next runs -0.195 -0.208 -0.220 -0.254) | same page +0.295, word order +1.968 | dictionary words per 1000 letters 20.2 (x7.00 shuffled)
+                                   decoded: isseinsensieinemlanrezunnerzenzunteitndtristeinenundgollberhannstmissenddasmanchrstechonistttestgrtschnaparmichvertausfaufdierthea
+word-order nonsense A_K8_20, as Latin page 32   254 words 111 signs | best +0.225 (next runs -0.252 -0.313 -0.334 -0.367) | same page +0.225, word order +1.706 | dictionary words per 1000 letters 0.0 (x1.00 shuffled)
+                                   decoded: sfacmampermanisnonsedeaompedinsibigaliainproseragribuserismaiociromminprovincompromoverboroinlocaciulterettatuturiabanorumsumesari
+word-order nonsense A_K8_20, as Italian page 32   254 words 111 signs | best +0.143 (next runs -0.232 -0.265 -0.303 -0.308) | same page +0.143, word order +1.606 | dictionary words per 1000 letters 5.9 (x3.00 shuffled)
+                                   decoded: guesascrisannurgiobricessichiglilefacchicarolaceandoladoichtandottuticosifascoecomipacriardovedoddegiadididelducampenettiondelcono
+word-order nonsense A_K8_20, as German page 32   254 words 111 signs | best +0.099 (next runs -0.283 -0.296 -0.297 -0.318) | same page +0.099, word order +1.619 | dictionary words per 1000 letters 11.4 (x5.00 shuffled)
+                                   decoded: ilauerenserrlwasheingtgroergtbesohorweltbendinetrachzuerdetowardenschendietwindasuchwasfenstnurandendvertehehichttrewiedmeistichsi
+word-order nonsense A_K8_20, as Latin page 33   235 words 113 signs | best +0.068 (next runs -0.329 -0.340 -0.405 -0.446) | same page +0.068, word order +1.895 | dictionary words per 1000 letters 6.2 (x3.00 shuffled)
+                                   decoded: atuaprandationeaneistrumunitumetituructsariorutratunaeoppidsieruntempetetcastlocognumcumtrisvoleintaetitusquentcaessentratrendicur
+word-order nonsense A_K8_20, as Italian page 33   235 words 113 signs | best +0.026 (next runs -0.396 -0.402 -0.434 -0.448) | same page +0.026, word order +1.603 | dictionary words per 1000 letters 12.5 (x5.00 shuffled)
+                                   decoded: cosseidisiturbasitalsaccoridurofaceconvillacracchtsialalialtacreinvolfaestadirloneattostodiapeadunoenonhailasottenciatuttdarealopr
+word-order nonsense A_K8_20, as German page 33   235 words 113 signs | best +0.103 (next runs -0.394 -0.453 -0.546 -0.552) | same page +0.103, word order +1.787 | dictionary words per 1000 letters 15.6 (x6.00 shuffled)
+                                   decoded: swideerliegedreisiebnenseistsieinsesteufelensinenskninnnubergeistsiefeuenbeiunddrautwertutdurchtschanneswirwiezeugihressuangtziemu
+word-order nonsense A_K8_20, as Latin page 34   215 words 111 signs | best +0.099 (next runs -0.299 -0.352 -0.360 -0.413) | same page +0.099, word order +1.960 | dictionary words per 1000 letters 16.3 (x6.00 shuffled)
+                                   decoded: dimpmcaetlabreslenisomniaarmanetictaocopiitemtratendiscremnuosscumgeretreculespereeibirteumiunesarerutpuereifacerecositdenonumsess
+word-order nonsense A_K8_20, as Italian page 34   215 words 111 signs | best +0.163 (next runs -0.348 -0.387 -0.394 -0.399) | same page +0.163, word order +1.811 | dictionary words per 1000 letters 0.0 (x1.00 shuffled)
+                                   decoded: unchettanzaperadigrimanessechedicotasulafrocoinsiiopoaleatormostrubitrimaladiareigiaepologirinseasuagrgerritandelatilmioppiuaguisi
+word-order nonsense A_K8_20, as German page 34   215 words 111 signs | best +0.100 (next runs -0.371 -0.391 -0.409 -0.489) | same page +0.100, word order +1.982 | dictionary words per 1000 letters 6.6 (x3.00 shuffled)
+                                   decoded: intuoserauroffestubeitvollftunctasseltdassesauilliebusedfrobtihrstenesfihrdasmeuelerindgutittenfirrealtwutfurnorddastdieteumfaurer
+word-order nonsense A_K8_20, as Latin page 35   285 words 134 signs | best +0.136 (next runs -0.394 -0.411 -0.441 -0.471) | same page +0.136, word order +1.981 | dictionary words per 1000 letters 14.7 (x7.00 shuffled)
+                                   decoded: xpulumiteraeeraapartererepulsoetlegemnefineaquibuscumhoslegalturonaepaceresratiscrepopinitatatquosariconfinescederefrumdegasibipen
+word-order nonsense A_K8_20, as Italian page 35   285 words 134 signs | best +0.148 (next runs -0.385 -0.413 -0.420 -0.421) | same page +0.148, word order +1.876 | dictionary words per 1000 letters 17.5 (x8.00 shuffled)
+                                   decoded: quanoechibuoibeavachelpopiugaviradisplenonoeunforzaancestifuinfostediviisicuisalioaccitttoeimamieietrarcaegrezanifisidipalliartiri
+word-order nonsense A_K8_20, as German page 35   285 words 134 signs | best -0.024 (next runs -0.477 -0.525 -0.532 -0.548) | same page -0.024, word order +1.829 | dictionary words per 1000 letters 5.0 (x3.00 shuffled)
+                                   decoded: hzuduwirerzowerzesisteizukurztmehchmubrigkeitdendwirwuortenerdbendwantesierstdersaloalleneitwieweibenichaftaltonglalalaufderberlim
+word-order nonsense A_K8_20, as Latin page 36   280 words 137 signs | best +0.087 (next runs -0.447 -0.463 -0.465 -0.522) | same page +0.087, word order +1.821 | dictionary words per 1000 letters 7.8 (x4.00 shuffled)
+                                   decoded: iutinaafellatioidessedineipediovissepotersusperfeconexpeditsestantfortibelvellipederissequioexmuruntsedducibusesseaniammmeadiximes
+word-order nonsense A_K8_20, as Italian page 36   280 words 137 signs | best -0.044 (next runs -0.451 -0.494 -0.503 -0.520) | same page -0.044, word order +1.755 | dictionary words per 1000 letters 15.3 (x3.50 shuffled)
+                                   decoded: seresseinversuandominandaminchecomperitaeasantevenfreinolafosseunolordendeessitocomovendermaltroecealsottuemorecinvenimaseeclitoro
+word-order nonsense A_K8_20, as German page 36   280 words 137 signs | best +0.095 (next runs -0.364 -0.471 -0.474 -0.536) | same page +0.095, word order +1.997 | dictionary words per 1000 letters 7.8 (x4.00 shuffled)
+                                   decoded: lesicnnichwahrliebtichkeitschinmaihmichegteueuchedahimgeibraumeindieausttontomilchihngrundeewgergregebaneineutenendenwimmiteilglei
+word-order nonsense A_K8_20, as Latin page 37   330 words 164 signs | best +0.142 (next runs -0.401 -0.465 -0.465 -0.497) | same page +0.142, word order +1.845 | dictionary words per 1000 letters 4.3 (x3.00 shuffled)
+                                   decoded: odecococonequicamurhacclivetispagnissimisextrarbiterationerexpamforeccosverserrellaadmisripaenessiirarbarosentesecutresseoblevides
+word-order nonsense A_K8_20, as Italian page 37   330 words 164 signs | best +0.096 (next runs -0.409 -0.434 -0.450 -0.451) | same page +0.096, word order +1.796 | dictionary words per 1000 letters 4.4 (x3.00 shuffled)
+                                   decoded: affeeledeccatonmaestuiumeevaantofrataprimasaproltemmiratomipredigrrarolloeddierzaeciocoltitorincettomaidisistadentoangsltinmendoch
+word-order nonsense A_K8_20, as German page 37   330 words 164 signs | best +0.204 (next runs -0.370 -0.425 -0.442 -0.452) | same page +0.204, word order +2.047 | dictionary words per 1000 letters 26.1 (x13.00 shuffled)
+                                   decoded: insuberirdiesedernachverrgehnschtzufmephenewirdurchsherrchumicktegetdedrublundichsihrwozumarthinansinnhiehnhierubeidenbrushenbeich
+VOYNICH B, as Latin page 25          193 words 100 signs | best +0.018 (next runs -0.284 -0.306 -0.373 -0.448) | same page +0.018, word order +1.931 | dictionary words per 1000 letters 3.5 (x2.00 shuffled)
+                                   decoded: xbusentarantrahabeseodedeliumedisinusccasueseumlocadqueiiiretcreliaeumdeduissetfineulpiebaessatenetsititiseductoprantabnonesnecabt
+VOYNICH B, as Italian page 25        193 words 100 signs | best +0.116 (next runs -0.300 -0.326 -0.373 -0.394) | same page +0.116, word order +1.956 | dictionary words per 1000 letters 10.4 (x4.00 shuffled)
+                                   decoded: giolonmicommivenpriaridiquadisulescorridoiominatirofococosermincioardoriochenonfanguineflaialtriedamaludisuaeaggidognnerodiastanov
+VOYNICH B, as German page 25         193 words 100 signs | best +0.165 (next runs -0.400 -0.415 -0.477 -0.503) | same page +0.165, word order +2.233 | dictionary words per 1000 letters 13.4 (x5.00 shuffled)
+                                   decoded: raldieselbinihzusctedlenkenirneichrdamendereslensindrelaliebengtdieweelehilfreinabennwiresundrocktenissinsterschaftdichtausehtistg
+VOYNICH B, as Latin page 27          338 words 111 signs | best +0.001 (next runs -0.302 -0.312 -0.339 -0.369) | same page +0.001, word order +1.319 | dictionary words per 1000 letters 4.3 (x3.00 shuffled)
+                                   decoded: teneriprinuaebatumeruoseocolentseutisnuntiaditpilamtsequiscoribraxonadmiectisquanobsidummpronectissiuncsupartermannusisadrenthiset
+VOYNICH B, as Italian page 27        338 words 111 signs | best -0.078 (next runs -0.312 -0.346 -0.349 -0.357) | same page -0.078, word order +1.181 | dictionary words per 1000 letters 10.9 (x3.00 shuffled)
+                                   decoded: altierpirpirailsemcoescniadeimandscononsifendelettaealianovastalamiadritancenonarubeatutierquchemononlavostunasciariseifondeelilal
+VOYNICH B, as German page 27         338 words 111 signs | best -0.087 (next runs -0.352 -0.366 -0.404 -0.425) | same page -0.087, word order +1.367 | dictionary words per 1000 letters 12.9 (x7.00 shuffled)
+                                   decoded: mlbewennsterfreldheucschnbisosaunessiesiespiteiliebenimsinvielaubeiicheltdesinkorbvodiabertunddiebsingenenfrittraunerrtutspielsall
+VOYNICH B, as Latin page 28          263 words 110 signs | best -0.112 (next runs -0.398 -0.410 -0.424 -0.432) | same page -0.112, word order +1.693 | dictionary words per 1000 letters 5.7 (x1.50 shuffled)
+                                   decoded: xequeconfpraoppinisomniquasuodatevaatiumprosidiutautaccessesesseulatihaedimumiumspeduicocerecosextidconeiquefruntasagnonpotesquatu
+VOYNICH B, as Italian page 28        263 words 110 signs | best -0.004 (next runs -0.287 -0.328 -0.354 -0.383) | same page -0.004, word order +1.366 | dictionary words per 1000 letters 16.7 (x7.00 shuffled)
+                                   decoded: dimafugnedombbedaognelamaesedatradursiquealtravoivorristrapentaeilevolefruaceaconlalaquellianotefuqueloaluisivinolaondconneunsuald
+VOYNICH B, as German page 28         263 words 110 signs | best -0.098 (next runs -0.379 -0.385 -0.417 -0.435) | same page -0.098, word order +1.674 | dictionary words per 1000 letters 25.4 (x10.00 shuffled)
+                                   decoded: rliebarwegenernahzugtmeinemwerfreippelmirvomiegartefuhindiealstitasgingeringerbebereinsalleucheiistsinmanheradheuchesegliltearmagd
+VOYNICH B, as Latin page 29          474 words 161 signs | best -0.066 (next runs -0.428 -0.443 -0.453 -0.487) | same page -0.066, word order +1.449 | dictionary words per 1000 letters 6.2 (x5.00 shuffled)
+                                   decoded: moriromnibulatinhostuererencastigisesereodeconsidiemilitamespexxsuprtibuerminuminteromoexcitursuprausagistetobsissuitieasratitrine
+VOYNICH B, as Italian page 29        474 words 161 signs | best +0.053 (next runs -0.466 -0.483 -0.486 -0.532) | same page +0.053, word order +1.397 | dictionary words per 1000 letters 15.6 (x11.00 shuffled)
+                                   decoded: diriridalaltebontranellilodovedisomluuunamioinefecofradamiacquelpestifulavalapoisinchioeroecchentroporcosiingiaedioedisecolascarie
+VOYNICH B, as German page 29         474 words 161 signs | best +0.027 (next runs -0.481 -0.534 -0.545 -0.585) | same page +0.027, word order +1.653 | dictionary words per 1000 letters 20.0 (x14.00 shuffled)
+                                   decoded: nihrhinubeieselgarunddasteinfrerdichihreueinichuldemderschhanthigwidrumsuttesichmenhentgutnotungeteowerieloldnehmichngenderachzums
+VOYNICH B, as Latin page 30          319 words 123 signs | best -0.163 (next runs -0.468 -0.478 -0.500 -0.528) | same page -0.163, word order +1.459 | dictionary words per 1000 letters 10.9 (x6.00 shuffled)
+                                   decoded: ogrederemoatsocontibursesximmissimuroiemfecomasaeessenesineortuinumincasmentidissesetorissuetuosaedefecucumdictutebateoditinstaceu
+VOYNICH B, as Italian page 30        319 words 123 signs | best +0.058 (next runs -0.349 -0.449 -0.479 -0.502) | same page +0.058, word order +1.719 | dictionary words per 1000 letters 8.8 (x5.00 shuffled)
+                                   decoded: giaperangiasottilsorcosegnoilvegghioaprididuebaluciairmimenticolmocienestaschiaauroglisavelleeineetantaecodoinelvisulaltasraesetal
+VOYNICH B, as German page 30         319 words 123 signs | best -0.199 (next runs -0.542 -0.547 -0.589 -0.607) | same page -0.199, word order +1.736 | dictionary words per 1000 letters 24.3 (x6.00 shuffled)
+                                   decoded: ineketsieinenerrnstehnderertihneuzeihrihmwalhieiheinfuenerspieinsschfuhenfuenneinenwomirtuitwohnufeldelreibebuhlundgenundrstvielta
+VOYNICH B, as Latin page 31          254 words 100 signs | best +0.048 (next runs -0.301 -0.302 -0.333 -0.337) | same page +0.048, word order +1.655 | dictionary words per 1000 letters 8.5 (x4.00 shuffled)
+                                   decoded: iisupplicauuminthorusmuniriosnoscraseamrentinebanitconsuamniummaercituserutiatominerexcatessiturfaccedesquaquoniabsessumtranimente
+VOYNICH B, as Italian page 31        254 words 100 signs | best +0.064 (next runs -0.296 -0.304 -0.306 -0.308) | same page +0.064, word order +1.447 | dictionary words per 1000 letters 20.2 (x8.00 shuffled)
+                                   decoded: unchevivolreeseinontoedisiosemdaltasaperoroaitudigrtuttedisereseosicolestisadelaediscuscelniduestulaghisomesedepeepochetoreecageil
+VOYNICH B, as German page 31         254 words 100 signs | best -0.017 (next runs -0.350 -0.351 -0.358 -0.398) | same page -0.017, word order +1.669 | dictionary words per 1000 letters 25.9 (x10.00 shuffled)
+                                   decoded: gesppichwieaberstlienierttageergeleskindenktdeinauftliebeisnielzwinanliegtehtstdundzehndkeustwerbeundsgemeintendumsohiesnrobwiedun
+VOYNICH B, as Latin page 32          248 words  90 signs | best -0.084 (next runs -0.317 -0.346 -0.357 -0.363) | same page -0.084, word order +1.179 | dictionary words per 1000 letters 14.4 (x6.00 shuffled)
+                                   decoded: ntionvititiuseariectaenereiusesebatquecneinarmantranitepotoprantantatamilicantentempemsupaventetiataaealulatquentatemcdeisuteommor
+VOYNICH B, as Italian page 32        248 words  90 signs | best -0.032 (next runs -0.375 -0.380 -0.388 -0.404) | same page -0.032, word order +1.353 | dictionary words per 1000 letters 24.9 (x9.00 shuffled)
+                                   decoded: ssaimacceillegrlosufattenullicosofoseamentenaertoimiglisittidenesonaltargomeangelatalaquielorpreschiarcridotteparteaddionerligioma
+VOYNICH B, as German page 32         248 words  90 signs | best -0.086 (next runs -0.374 -0.427 -0.456 -0.481) | same page -0.086, word order +1.297 | dictionary words per 1000 letters 30.6 (x12.00 shuffled)
+                                   decoded: indugeninddangmatistmiteisfaustwetchenmalnienmeindihdidorminitderkeitnmenisieohllertotimimensieesinnauewenichbehereistsieinweilded
+VOYNICH B, as Latin page 33          228 words  97 signs | best +0.153 (next runs -0.370 -0.385 -0.396 -0.400) | same page +0.153, word order +1.631 | dictionary words per 1000 letters 9.5 (x4.00 shuffled)
+                                   decoded: agmentsinemagebanumtrantsindecaudeditiommummaremiamabatutempraeseipeteocivictadvesignosimemsorieobsidieduimonocestequisnadecrareni
+VOYNICH B, as Italian page 33        228 words  97 signs | best +0.081 (next runs -0.266 -0.300 -0.308 -0.337) | same page +0.081, word order +1.443 | dictionary words per 1000 letters 12.9 (x2.50 shuffled)
+                                   decoded: fissentesserifulospurssolegelchogeorseinseinvisiesemenoschenosievostropiundetequalchelliincisidienzaplesseacicolagiorsiincielmiadd
+VOYNICH B, as German page 33         228 words  97 signs | best +0.168 (next runs -0.298 -0.300 -0.373 -0.376) | same page +0.168, word order +1.777 | dictionary words per 1000 letters 25.3 (x4.50 shuffled)
+                                   decoded: rentageristehewandetfaustallemitundiahtielattesteiteleirstkeindeteabelschonbegvomboldngteinkeieinfunflamanundennmeitundengenunghin
+VOYNICH B, as Latin page 34          243 words  96 signs | best -0.128 (next runs -0.467 -0.489 -0.520 -0.543) | same page -0.128, word order +1.696 | dictionary words per 1000 letters 5.9 (x3.00 shuffled)
+                                   decoded: tmaspextrelatioruitaesocumaiumquounueconcentpueeantibidoprostursinonpotraretreprogasariterinoctisescumminpotumquodulebeapptimpedum
+VOYNICH B, as Italian page 34        243 words  96 signs | best -0.232 (next runs -0.466 -0.475 -0.533 -0.553) | same page -0.232, word order +1.466 | dictionary words per 1000 letters 12.4 (x5.00 shuffled)
+                                   decoded: ttoritutrannosanteonofarcatamrgaasegmafanzaadunerbencontesiilsoliuostrtrovidiorvitansiefuorliocosseinelatroquaopenulistumesicelaon
+VOYNICH B, as German page 34         243 words  96 signs | best -0.116 (next runs -0.519 -0.531 -0.536 -0.599) | same page -0.116, word order +1.785 | dictionary words per 1000 letters 11.6 (x5.00 shuffled)
+                                   decoded: ndrinkendegerhandtanzehnverweltfauteglumepatteerrwastsctundienendierderandrundendmachrdeneinfuentriegendenschelandirgeistztnhllenh
+VOYNICH B, as Latin page 35          302 words 129 signs | best -0.030 (next runs -0.388 -0.402 -0.420 -0.425) | same page -0.030, word order +1.658 | dictionary words per 1000 letters 0.0 (x1.00 shuffled)
+                                   decoded: niinonmarbispritiontausaussumminumeststanontiamproshostremaiinsotipsqueceabustterinolaturumenerequovulissuisimittendintemopterfuit
+VOYNICH B, as Italian page 35        302 words 129 signs | best +0.091 (next runs -0.320 -0.326 -0.340 -0.352) | same page +0.091, word order +1.687 | dictionary words per 1000 letters 17.1 (x8.00 shuffled)
+                                   decoded: tialtrurtofecheagnechenzaepessaperseemeliorrogiuchevidiiperosalemmandesnelpoeleinpardigrazitronliravolgiuasetradilelubrodisitrasic
+VOYNICH B, as German page 35         302 words 129 signs | best -0.009 (next runs -0.432 -0.459 -0.461 -0.489) | same page -0.009, word order +1.791 | dictionary words per 1000 letters 26.1 (x12.00 shuffled)
+                                   decoded: nueinubrboredetaukollietiteidhimowohesanzuerweleserumdeinehonweretedassensoverstandzahlannenvalenobosezogdereichnundnambegroherrei
+VOYNICH B, as Latin page 36          277 words 113 signs | best +0.075 (next runs -0.269 -0.292 -0.293 -0.310) | same page +0.075, word order +1.553 | dictionary words per 1000 letters 15.8 (x7.00 shuffled)
+                                   decoded: cconspetiterantinaincumquitantidestamilliatucosabutretiaeantnebaeroximoenagriastraquitummatipsosubsissetenertesiventiuinthosretone
+VOYNICH B, as Italian page 36        277 words 113 signs | best +0.096 (next runs -0.251 -0.256 -0.272 -0.275) | same page +0.096, word order +1.378 | dictionary words per 1000 letters 10.5 (x5.00 shuffled)
+                                   decoded: sicomificiarellannoasperracanceovrattitossipiolunalicolacriceantodilupercaohaperistapervivolonepoilelumeravedellielizioniinqullung
+VOYNICH B, as German page 36         277 words 113 signs | best +0.088 (next runs -0.310 -0.324 -0.375 -0.382) | same page +0.088, word order +1.694 | dictionary words per 1000 letters 17.5 (x8.00 shuffled)
+                                   decoded: ndfastalterwunseesfruhbreaufenfeusmagihrberbelnltgutschnsaftinweiferhulelischongestalzuferaltgruendendiannktansiogenellesstesangam
+VOYNICH B, as Latin page 37          358 words 127 signs | best -0.053 (next runs -0.399 -0.439 -0.448 -0.459) | same page -0.053, word order +1.640 | dictionary words per 1000 letters 12.1 (x7.00 shuffled)
+                                   decoded: nibravatisitessuisconposcioniileresneadsummilitudiisquerentinctumdiscenerantibsidigiservilsarresiresliberoibitrauciebuiseseinoetsi
+VOYNICH B, as Italian page 37        358 words 127 signs | best -0.078 (next runs -0.354 -0.422 -0.422 -0.445) | same page -0.078, word order +1.679 | dictionary words per 1000 letters 26.7 (x14.00 shuffled)
+                                   decoded: ubichisoindoleilpesaeapiafeeruotearranotdobiettquditepiuopondiptopiustonemortaceicorsciaceperotemeivienocarioreederaimicontitoreac
+VOYNICH B, as German page 37         358 words 127 signs | best -0.043 (next runs -0.473 -0.493 -0.495 -0.500) | same page -0.043, word order +1.648 | dictionary words per 1000 letters 17.8 (x3.33 shuffled)
+                                   decoded: rdembwieruhreitnuttabechtiusdengeseineswiehneversinnenfaufmittredlebtmichneinemlewehkeindiebstindweidemiteignerbstieundverzimmlein
+
+== solve groups=I k/3 restarts=8 steps=20000
+Latin ambiguous $I=H                1708 words 277 signs | best -0.180 (next runs -0.472 -0.506 -0.525 -0.615, 0 of 8 near it before polishing) | unseen pages -1.486, word order +0.545 | dictionary words per 1000 letters 0.7 (x3.00 shuffled) | signs right  19%, true key +1.358
+                                   decoded: cacubisremrebderaesteremsfinontabremuieusnusetisretabtusemumisiacuhibacissemicliaerderuennelifeditotsidersnotserifoumeepisnibubamn
+Latin ambiguous $I=B                3314 words 274 signs | best -0.314 (next runs -0.545 -0.551 -0.573 -0.610, 0 of 8 near it before polishing) | unseen pages -1.039, word order +0.678 | dictionary words per 1000 letters 0.7 (x1.33 shuffled) | signs right  20%, true key +1.346
+                                   decoded: simissussasesosupodelitatemseltamminsabsesouttatecisesibideobicreelidiseomnsioerospopritdieealindumsaessepebiredepurancumeragnitoa
+Latin ambiguous $I=S                4999 words 278 signs | best -0.291 (next runs -0.543 -0.571 -0.580 -0.582, 0 of 8 near it before polishing) | unseen pages -0.821, word order +0.901 | dictionary words per 1000 letters 4.3 (x34.00 shuffled) | signs right  33%, true key +1.317
+                                   decoded: tlaassimmtaltinumtimiorertusimenerimqueciutimuorcasaustitudosaomtetumareisanumtibaditaniquerassedtetsiloetaenessilasuiinasontelate
+Italian ambiguous $I=H              1708 words 278 signs | best +1.047 (next runs -0.293 -0.315 -0.319 -0.329, 0 of 8 near it before polishing) | unseen pages +0.912, word order +2.752 | dictionary words per 1000 letters 53.6 (x75.50 shuffled) | signs right  94%, true key +1.100
+                                   decoded: nellopiucaldoassaicheperparlardistintofesibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseiove
+Italian ambiguous $I=B              3314 words 276 signs | best +1.135 (next runs -0.166 -0.173 -0.191 -0.300, 0 of 8 near it before polishing) | unseen pages +1.089, word order +2.844 | dictionary words per 1000 letters 48.9 (x230.00 shuffled) | signs right  96%, true key +1.136
+                                   decoded: gnelchelasciaillattedelasuamadreesempliceelascivosecomedesmoasuopiacercombattecosibeatriceamecomioscrivopoisirivolsetuttadisiantea
+Italian ambiguous $I=S              4999 words 276 signs | best +1.154 (next runs -0.275 -0.393 -0.421 -0.469, 0 of 8 near it before polishing) | unseen pages +1.117, word order +2.778 | dictionary words per 1000 letters 54.3 (x147.00 shuffled) | signs right  99%, true key +1.154
+                                   decoded: adonnamiachividifarpiubellaecomeinfiammafavillasivedeecomeinvocevocesidiscernequandunaefermaealtravaeriedevidioinessalucealtreluce
+German ambiguous $I=H               1707 words 282 signs | best -0.393 (next runs -0.693 -0.706 -0.728 -0.765, 0 of 8 near it before polishing) | unseen pages -1.890, word order +0.426 | dictionary words per 1000 letters 1.1 (x2.00 shuffled) | signs right  19%, true key +1.480
+                                   decoded: uemdonndmendiehminditelbnielesdnenwodiosteetuararatteesirfantennetnrlashiirlanaralbtteseleiehmmhditmehmednenehibunsshzinlatnguinen
+German ambiguous $I=B               3314 words 278 signs | best +1.406 (next runs -0.228 -0.562 -0.601 -0.615, 1 of 8 near it before polishing) | unseen pages +1.328, word order +3.378 | dictionary words per 1000 letters 59.8 (x140.00 shuffled) | signs right 100%, true key +1.406
+                                   decoded: nichtdieheilgensakramentefaustichehresiemargaretedochohneverlangenzurmessezurbeichtebistduungenichtgegangenglaubstduangottfaustmei
+German ambiguous $I=S               4999 words 281 signs | best +1.293 (next runs -0.619 -0.705 -0.743 -0.883, 0 of 8 near it before polishing) | unseen pages +1.312, word order +3.243 | dictionary words per 1000 letters 55.5 (x147.33 shuffled) | signs right 100%, true key +1.291
+                                   decoded: inbruderwelcherhollenpeinvalentinichsageladietranenseindadudichsprachstderehrelosgabstmirdenschwerstenherzensstoichgehedurchdentod
+nonsense, as Latin $I=H             1585 words 348 signs | best -0.161 (next runs -0.555 -0.566 -0.585 -0.594) | unseen pages -1.836, word order -0.033 | dictionary words per 1000 letters 0.4 (x2.00 shuffled)
+                                   decoded: onpasdietiopltiteteramennuniarepiuditcpuwpretiaabecerengsesiestertinenunaineusunnupaugwpumentigabesdderetuccawpittummedefcluettita
+nonsense, as Italian $I=H           1585 words 348 signs | best -0.181 (next runs -0.536 -0.548 -0.555 -0.559) | unseen pages -1.793, word order +0.056 | dictionary words per 1000 letters 1.3 (x2.00 shuffled)
+                                   decoded: ocserendedupbozeomareatiadronerleltoiwioalrivecoteneadasolasemolachtiadachveucaciaewivehalativedroseattiwizaeppettdancoziatinsucal
+nonsense, as German $I=H            1585 words 348 signs | best -0.191 (next runs -0.568 -0.601 -0.611 -0.638) | unseen pages -1.725, word order +0.011 | dictionary words per 1000 letters 3.6 (x4.50 shuffled)
+                                   decoded: uozidhistehtenktunekerzeteiteneieiuttgtydinduskemisdhbbinannehanueiteiiunacwueusriydcheienalskebuseirutsydirduhreseltwisterksndasi
+nonsense, as Latin $I=B             3100 words 429 signs | best -0.473 (next runs -0.746 -0.788 -0.790 -0.831) | unseen pages -1.981, word order -0.057 | dictionary words per 1000 letters 0.5 (x1.50 shuffled)
+                                   decoded: tsmasccdaaputisncdaeabapeiapanerniuniutedumessconpustamutotrurummicdercattiretcostasuxdnbemteapustremabreetnnpmperutnruetteosstomn
+nonsense, as Italian $I=B           3100 words 429 signs | best -0.439 (next runs -0.752 -0.753 -0.760 -0.787) | unseen pages -1.921, word order +0.047 | dictionary words per 1000 letters 1.6 (x7.00 shuffled)
+                                   decoded: ooastgesiasiaogeeonadietisioattaidiealalnaondiomiaeneatavivisanigertionadovonniitannoaheiorcanassistosacomoralsennopnnsviadervonan
+nonsense, as German $I=B            3100 words 429 signs | best -0.485 (next runs -0.811 -0.841 -0.860 -0.865) | unseen pages -2.136, word order +0.044 | dictionary words per 1000 letters 3.1 (x4.33 shuffled)
+                                   decoded: ndroefmlmmskonmlisiestnaleststoalosenrendignieeiwieimereinbrgigkleiemlerewetndgetabitstenqliedefrsirrskrrrenlendeurddneihehnsdgktt
+nonsense, as Latin $I=S             4642 words 627 signs | best -0.773 (next runs -1.151 -1.166 -1.167 -1.190) | unseen pages -2.330, word order +0.022 | dictionary words per 1000 letters 0.5 (x2.00 shuffled)
+                                   decoded: mclttuiverecoistemibnoiemtastsuiserereenecreetererecasibctrisitribonqniisneeiecassiqioetermisiiqnsgertiiodrtodneqnsgtioutiitetaesg
+nonsense, as Italian $I=S           4642 words 627 signs | best -0.754 (next runs -1.097 -1.100 -1.138 -1.140) | unseen pages -2.332, word order -0.039 | dictionary words per 1000 letters 1.6 (x3.67 shuffled)
+                                   decoded: nnslsiegeranodasateviapitaerauuteleprsoenertoeievedarnmodooaonintonsannoeiodidadalodritinoeeratadioilontinoeaivainardertoernepannt
+nonsense, as German $I=S            4642 words 627 signs | best -0.841 (next runs -1.248 -1.253 -1.263 -1.265) | unseen pages -2.534, word order +0.048 | dictionary words per 1000 letters 2.4 (x3.20 shuffled)
+                                   decoded: egesahnznkrtnerrnaaturrsrennniesesenenkrerrenaerkerenherthshzwehserrennsnineedrufushnvnkrhoneiindreshnvlubdierdseinnvreessefulrkin
+word-order nonsense A_K8_36, as Latin $I=H  1432 words 394 signs | best -0.013 (next runs -0.511 -0.540 -0.567 -0.575) | unseen pages -2.001, word order +0.084 | dictionary words per 1000 letters 2.0 (x5.00 shuffled)
+                                   decoded: uaremuracratederirfreemfuuruscuunirurnlduromiiioifisreliiorfuesempmioamsntradmiasoagmesolimetnrenasartuasrramesieraomaeunitosamrui
+word-order nonsense A_K8_36, as Italian $I=H  1432 words 394 signs | best +0.020 (next runs -0.478 -0.485 -0.492 -0.495) | unseen pages -1.879, word order +0.040 | dictionary words per 1000 letters 3.0 (x3.50 shuffled)
+                                   decoded: ealeprialatacietoillallasaraciesiarddtertuileolocldiletlsecrrpeiaeissiatoasiasepecoditusacaiailascpoteloeiacpaealueilreoiliairlpmr
+word-order nonsense A_K8_36, as German $I=H  1432 words 394 signs | best -0.107 (next runs -0.580 -0.631 -0.641 -0.647) | unseen pages -2.291, word order +0.057 | dictionary words per 1000 letters 3.0 (x2.33 shuffled)
+                                   decoded: edemeindudrdrubtuentruniaiineeehialclzaolihheuemaacihhuunasintittfiesmeetiltddfieimsircirrheungdmitlebinstirneertiwttreehheraebeng
+word-order nonsense A_K8_36, as Latin $I=B  2860 words 488 signs | best -0.365 (next runs -0.789 -0.792 -0.840 -0.851) | unseen pages -1.761, word order +0.006 | dictionary words per 1000 letters 0.9 (x4.00 shuffled)
+                                   decoded: esqubraeacmebubrecuaeatelatmsesfuanareosuantpisontealtisupepninnexrestniestutateutpeoispastastsbruontifrantlrilapudespeoderuiesiac
+word-order nonsense A_K8_36, as Italian $I=B  2860 words 488 signs | best -0.431 (next runs -0.773 -0.773 -0.801 -0.804) | unseen pages -1.757, word order -0.087 | dictionary words per 1000 letters 1.2 (x2.50 shuffled)
+                                   decoded: saenrosiniaminonrosmadiritevangaeladigitaladibiulaneiateinanessaledigicoraiueaaimntodarerrnasaniunlasanaitcodiselneifnaesaslaiohno
+word-order nonsense A_K8_36, as German $I=B  2860 words 488 signs | best -0.496 (next runs -0.908 -0.911 -0.914 -0.922) | unseen pages -1.890, word order -0.010 | dictionary words per 1000 letters 2.7 (x5.00 shuffled)
+                                   decoded: ifubetietensneubenwnlebennatusinsehlgenseinenstfthusshinesdiehhlegsumiesdrisinewigwssestwisfsaduudttesersdiehunfiesirudewurbiexede
+word-order nonsense A_K8_36, as Latin $I=S  4461 words 557 signs | best -0.622 (next runs -0.907 -0.944 -0.974 -0.980) | unseen pages -1.870, word order +0.041 | dictionary words per 1000 letters 0.5 (x4.00 shuffled)
+                                   decoded: umcaavinapapsavaurnotinaoaursnpugutabesnotatsmauctanssetuatadnaenoamnaaeitanifiltusnautditpiiadeiiaitimeneiirptitapiisetnereraburn
+word-order nonsense A_K8_36, as Italian $I=S  4461 words 557 signs | best -0.566 (next runs -0.882 -0.885 -0.897 -0.915) | unseen pages -1.824, word order +0.054 | dictionary words per 1000 letters 1.8 (x4.00 shuffled)
+                                   decoded: atoendoararandulietalriocolnvorllpuoralodvooilolosibrallitemietiasilietalosclacterauoronocaeetureaeedieriornrdpuesnivelliarneioaiv
+word-order nonsense A_K8_36, as German $I=S  4461 words 557 signs | best -0.669 (next runs -1.016 -1.050 -1.060 -1.069) | unseen pages -2.054, word order -0.001 | dictionary words per 1000 letters 3.4 (x2.75 shuffled)
+                                   decoded: pfhinbiswswlnbrwldiedderesesleenwlluieegssgenempchssiuhlslierimteodrmmtetssenzuroesliereinneimeenmsheieoezrltgraierdensienermernde
+word-order nonsense A_K8_20, as Latin $I=H  1404 words 370 signs | best +0.060 (next runs -0.351 -0.358 -0.380 -0.387) | unseen pages -1.935, word order +0.026 | dictionary words per 1000 letters 1.1 (x3.00 shuffled)
+                                   decoded: rmlinmreamaeernovisonunaorcasnuhctanumontcatnusnonuereneratdantmarusseatainiisaimgrdiugotapranssodpuitatneisseciebeiispeiouitenaoc
+word-order nonsense A_K8_20, as Italian $I=H  1404 words 370 signs | best +0.106 (next runs -0.298 -0.304 -0.332 -0.343) | unseen pages -2.008, word order +0.050 | dictionary words per 1000 letters 0.0 (x1.00 shuffled)
+                                   decoded: carazitedmoiatouenolcorrnataccorkidcorpinisoreloratervarenlairvadroscualnnepmaenneuordeiodacorsleadafarficinalsioavliamanoveueoeod
+word-order nonsense A_K8_20, as German $I=H  1404 words 370 signs | best +0.081 (next runs -0.430 -0.464 -0.464 -0.466) | unseen pages -2.061, word order +0.009 | dictionary words per 1000 letters 4.7 (x5.00 shuffled)
+                                   decoded: chhnlerateinneeizwlirmibarzewnmibnwemibudeseribshibeestirredeuteddahetreviedarrleufftdozeendchenchaumertneureleeinenannurdnghinunz
+word-order nonsense A_K8_20, as Latin $I=B  2908 words 489 signs | best -0.330 (next runs -0.682 -0.710 -0.729 -0.734) | unseen pages -1.811, word order +0.150 | dictionary words per 1000 letters 0.6 (x3.00 shuffled)
+                                   decoded: ersinipatesetniorsosemeiubanseoutoaerinucincatioosueusdesrerunamluiteiusesemlenfeinliacapesuossesntfeeriristnteribtnotibimdnsrsier
+word-order nonsense A_K8_20, as Italian $I=B  2908 words 489 signs | best -0.245 (next runs -0.654 -0.682 -0.684 -0.692) | unseen pages -1.869, word order +0.043 | dictionary words per 1000 letters 1.9 (x2.33 shuffled)
+                                   decoded: eptaedodemersoasemiseettusaaldanesiaartetoainsieannaadaccerossstoveepenselesseroveopsopenemainteeaprveepicomtprolamaimadioscanraep
+word-order nonsense A_K8_20, as German $I=B  2908 words 489 signs | best -0.405 (next runs -0.843 -0.851 -0.862 -0.880) | unseen pages -2.034, word order -0.008 | dictionary words per 1000 letters 3.1 (x11.00 shuffled)
+                                   decoded: efinslwieershflrtunelelohihreueeresoenndnitfluseiennaleamniglachdieastulargdeebaehnieesesiolbbdeebmeiwbbeiisdrnudirselroseleeijaer
+word-order nonsense A_K8_20, as Latin $I=S  4398 words 649 signs | best -0.690 (next runs -1.098 -1.099 -1.102 -1.116) | unseen pages -1.889, word order +0.044 | dictionary words per 1000 letters 1.2 (x2.67 shuffled)
+                                   decoded: remuseiurialisseaalmioirmosseeumrteinistatuuaudedepatleitasuruucdegdonstavebitredeasroallerattnnootmonnioteesrsuisiingoeisaepreldi
+word-order nonsense A_K8_20, as Italian $I=S  4398 words 649 signs | best -0.627 (next runs -1.011 -1.015 -1.017 -1.027) | unseen pages -1.929, word order +0.041 | dictionary words per 1000 letters 1.5 (x3.33 shuffled)
+                                   decoded: prlioonsanrircnnrveinccreetailcdrploscunnilcatalunpalacaonsniccrelorlionhaiecittaleicanrpapupocdpatorcdutandiciisgobosierneteircen
+word-order nonsense A_K8_20, as German $I=S  4398 words 649 signs | best -0.780 (next runs -1.178 -1.183 -1.207 -1.212) | unseen pages -2.055, word order +0.045 | dictionary words per 1000 letters 2.3 (x7.50 shuffled)
+                                   decoded: edlrrestmesnieelsneidhelaentleudhegermterzterzmtiesernntmerotdadiesentzetierierdiessnieeoelfesummfleseimmeldiesrgninwbiinlineintie
+VOYNICH B, as Latin $I=H            1398 words 355 signs | best +0.026 (next runs -0.411 -0.415 -0.418 -0.441) | unseen pages -2.189, word order +0.080 | dictionary words per 1000 letters 1.0 (x3.00 shuffled)
+                                   decoded: evenfacecicitedruriaeadeererdduecritehidennaaetoutsedeinatiebrebdduusnaniauenonemendeullcvsgipvshnsnetautectelsueunentuunlunpiueea
+VOYNICH B, as Italian $I=H          1398 words 355 signs | best -0.007 (next runs -0.382 -0.386 -0.398 -0.411) | unseen pages -2.137, word order -0.021 | dictionary words per 1000 letters 1.0 (x3.00 shuffled)
+                                   decoded: earmhaihenepomiiocodiuitovooniiplecoeluddeoiuacevelmcnclopoagoenainotirasseiorfamboeiosirmenalvtrprollairaceisuorcmomrnnolieerdure
+VOYNICH B, as German $I=H           1398 words 355 signs | best +0.024 (next runs -0.448 -0.476 -0.483 -0.496) | unseen pages -1.956, word order +0.066 | dictionary words per 1000 letters 4.8 (x5.50 shuffled)
+                                   decoded: ebicktegegetesersinerieunenlpieenesrerelueiteteestepluhrimchenemblgcheutereimirlasihrgerliotebiifargerleuichioeitmafesirichchilrgr
+VOYNICH B, as Latin $I=B            3038 words 391 signs | best -0.343 (next runs -0.644 -0.650 -0.668 -0.668) | unseen pages -1.463, word order +0.121 | dictionary words per 1000 letters 1.6 (x7.00 shuffled)
+                                   decoded: ntendeumstacpemisusceupotdinaudumcumcasmenlbestiuiriteolscureaidebgidebtseindunotuitunautdesboitarumfilsereserannesacelasiomiueset
+VOYNICH B, as Italian $I=B          3038 words 391 signs | best -0.281 (next runs -0.518 -0.556 -0.557 -0.568) | unseen pages -1.329, word order +0.145 | dictionary words per 1000 letters 3.4 (x14.00 shuffled)
+                                   decoded: stselsegscoagadascenintiebegispadegasareavfalsouspiagioselteersiesegioedelesaedomioidrocresetustasedosdebonemallappesoloudcoapatet
+VOYNICH B, as German $I=B           3038 words 391 signs | best -0.370 (next runs -0.675 -0.691 -0.715 -0.721) | unseen pages -1.623, word order +0.046 | dictionary words per 1000 letters 5.7 (x11.50 shuffled)
+                                   decoded: ndustetiligonnnunwundadirupuckremiesucieheibtenuneerhmilleeieilderrnerhzmahmeiersfistdieeitritreenheregtuchereirestessefigrerinees
+VOYNICH B, as Latin $I=S            4411 words 528 signs | best -0.749 (next runs -1.076 -1.080 -1.081 -1.089) | unseen pages -1.849, word order +0.059 | dictionary words per 1000 letters 0.8 (x6.00 shuffled)
+                                   decoded: eeniamasseduesuissedocetnactusemortiaeasrsatsupprinenocmtnaenrutiieaueinataciadesiaesuaenerisederoestguasssucudenecrstatutvoniradm
+VOYNICH B, as Italian $I=S          4411 words 528 signs | best -0.694 (next runs -1.005 -1.016 -1.024 -1.025) | unseen pages -1.753, word order +0.079 | dictionary words per 1000 letters 2.0 (x7.00 shuffled)
+                                   decoded: ialaclticcorcisosareqrealedameellisalatcoreicaimarnieerrimltomamaercleoseburartontoseraloroerareosaitanioierdornofargagralpeciedea
+VOYNICH B, as German $I=S           4411 words 528 signs | best -0.788 (next runs -1.177 -1.178 -1.190 -1.199) | unseen pages -1.859, word order +0.063 | dictionary words per 1000 letters 3.9 (x5.40 shuffled)
+                                   decoded: teahnaleinandenandietueshamfelentinellmfdedeiegtannetensisraiiallberenelnlagdiesgetandeliedandideriendeuenehmzifeibtdtlahutteerhta
+
+== solve groups=H k/3 restarts=8 steps=20000
+Latin ambiguous $H=2                5000 words 277 signs | best +1.416 (next runs -0.540 -0.640 -0.683 -0.683, 0 of 8 near it before polishing) | unseen pages +1.392, word order +3.214 | dictionary words per 1000 letters 51.7 (x413.00 shuffled) | signs right  96%, true key +1.416
+                                   decoded: erisarboribusincisisatqueinflexiscrebrisqueinlatitudinemramisenatisetrubissentibusqueinteriectiseffecerantutinstarmurihaesaepesmun
+Latin ambiguous $H=3                5000 words 273 signs | best +1.356 (next runs -0.332 -0.486 -0.525 -0.550, 1 of 8 near it before polishing) | unseen pages +1.290, word order +3.119 | dictionary words per 1000 letters 42.7 (x342.00 shuffled) | signs right  99%, true key +1.355
+                                   decoded: bitumbellumingalliaeoortumesteiusbellihaecfuitcausapcrassusadulescenseumlegionevideproximusmareodeeanuminandibushiemabatisquodinhi
+Italian ambiguous $H=2              5000 words 278 signs | best +1.135 (next runs -0.102 -0.208 -0.235 -0.263, 1 of 8 near it before polishing) | unseen pages +1.096, word order +2.834 | dictionary words per 1000 letters 52.9 (x141.67 shuffled) | signs right  95%, true key +1.174
+                                   decoded: nellopiucaldoassaicheperparlardistintofesibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseiove
+Italian ambiguous $H=3              4999 words 275 signs | best +1.080 (next runs +0.038 -0.200 -0.264 -0.266, 2 of 8 near it before polishing) | unseen pages +1.072, word order +2.726 | dictionary words per 1000 letters 53.0 (x211.50 shuffled) | signs right  95%, true key +1.133
+                                   decoded: dintornoeminascondequasanimaldisuasetafasciatoassaimamastieavestipenondechesiofossigiustatoiotimostravadimioamorpiuoltrechelefrond
+German ambiguous $H=2               4999 words 283 signs | best +1.512 (next runs -0.328 -0.791 -0.805 -0.805, 1 of 8 near it before polishing) | unseen pages +1.403, word order +3.458 | dictionary words per 1000 letters 58.6 (x67.43 shuffled) | signs right  96%, true key +1.515
+                                   decoded: ssendkindbegreifenichtwaseranmirfindtabwaldundhohlefaustalleinerhabnergeistdugabstmirgabstmiralleswarumichbatduhastmirnichtumsonst
+German ambiguous $H=3               4998 words 280 signs | best +1.305 (next runs -0.206 -0.434 -0.475 -0.963, 1 of 8 near it before polishing) | unseen pages +1.272, word order +3.290 | dictionary words per 1000 letters 49.3 (x99.00 shuffled) | signs right 100%, true key +1.308
+                                   decoded: ituiduidlatetadparebitnilinultumremanebitgretchenmirwirdsoengdiemauernpfeilerbefangenmichdasgewolbedrangtmichluftbosergeistverbirg
+nonsense, as Latin $H=2             4753 words 531 signs | best -0.689 (next runs -1.001 -1.010 -1.013 -1.049) | unseen pages -1.874, word order +0.025 | dictionary words per 1000 letters 1.2 (x3.00 shuffled)
+                                   decoded: tbaeapestumitosrortenmareebemieunoteditseostdmanmtetormatisosocoseesomiebehaeesomiaeerueensismaneestanmtidpotarsabentamentgscesont
+nonsense, as Italian $H=2           4753 words 531 signs | best -0.681 (next runs -0.952 -0.963 -0.985 -0.990) | unseen pages -1.807, word order +0.024 | dictionary words per 1000 letters 1.8 (x4.33 shuffled)
+                                   decoded: ptocoiaiofalfounprorotalortectrettorarosctomestomttionpoetrostalamarobamaonaredicaesonavtpontononoververatodorpoptlorompoertaeelof
+nonsense, as German $H=2            4753 words 531 signs | best -0.812 (next runs -1.122 -1.123 -1.134 -1.144) | unseen pages -2.105, word order +0.040 | dictionary words per 1000 letters 3.9 (x4.50 shuffled)
+                                   decoded: nelumiemirnnotwetnahrjueilefileisereudenfriesedmuggnueseuneinsinbaschnfiuaecuchneenmchuchgertdeernuselggnndieempugprreirunmutnahge
+nonsense, as Latin $H=3             4608 words 628 signs | best -0.831 (next runs -1.202 -1.222 -1.222 -1.232) | unseen pages -2.220, word order +0.029 | dictionary words per 1000 letters 0.8 (x6.00 shuffled)
+                                   decoded: egnceicsanulortqtuccaeittotituisicgnmattitiaseitqacmacfsvatucuumeqrsdsnidsreseitiniagtgnqrtcnattopirettotgnricestagneitutritnastrt
+nonsense, as Italian $H=3           4608 words 628 signs | best -0.667 (next runs -1.122 -1.131 -1.151 -1.178) | unseen pages -1.985, word order -0.002 | dictionary words per 1000 letters 1.2 (x4.50 shuffled)
+                                   decoded: aquaseaagiabsienentaeardllerdonaqiquneasergeardagiannateuntantaanreuoaleuorcardquacmtqunieaoraescecaentqurqiaadiquardmemntudetaciu
+nonsense, as German $H=3            4608 words 628 signs | best -0.809 (next runs -1.277 -1.305 -1.340 -1.344) | unseen pages -2.270, word order -0.072 | dictionary words per 1000 letters 2.6 (x4.50 shuffled)
+                                   decoded: edeeuneesrnkeotipaeeelshitlsaeshodeipiftsseelsieeiectzendendieihereennrehselshetkkddeioteoritesnenkaddehhoeesldeelshteedesethirhez
+word-order nonsense A_K8_36, as Latin $H=2  4320 words 608 signs | best -0.626 (next runs -1.035 -1.061 -1.064 -1.076) | unseen pages -1.795, word order +0.053 | dictionary words per 1000 letters 0.6 (x2.50 shuffled)
+                                   decoded: ossatetmsntarelbermesutcterrciteueoftribieuereatrinueousatariglccxairoexariglscneodiooiecirtareeauciecoteoericussiaretatanonieoteg
+word-order nonsense A_K8_36, as Italian $H=2  4320 words 608 signs | best -0.577 (next runs -0.984 -1.023 -1.027 -1.027) | unseen pages -1.660, word order -0.003 | dictionary words per 1000 letters 1.0 (x2.33 shuffled)
+                                   decoded: riosorinovoaeileteivifieenofarusurnposiustaateoosanditesaarcnfplegveosaarcifesarancnnioparimaeutiocoaroaqurermalaoffgrimoisosimona
+word-order nonsense A_K8_36, as German $H=2  4320 words 608 signs | best -0.677 (next runs -1.090 -1.122 -1.122 -1.143) | unseen pages -1.857, word order +0.062 | dictionary words per 1000 letters 3.7 (x2.00 shuffled)
+                                   decoded: dentisdehugetlstdresbelieglairishhreuirnngzuearenfezuenslmilrttsdedenslmslahsensneeennnilgerseeisshsenswunseitfrreseileierielenier
+word-order nonsense A_K8_36, as Latin $H=3  3983 words 558 signs | best -0.540 (next runs -0.965 -0.997 -0.998 -1.015) | unseen pages -1.614, word order +0.113 | dictionary words per 1000 letters 1.3 (x8.00 shuffled)
+                                   decoded: minaristrossestcitingeonusiimitioeoinasrimsaaactusesdaabgnissinnbribusesareilioaceeaapotianiumiasntpsmotpssesmutiallseeoppeuemoeii
+word-order nonsense A_K8_36, as Italian $H=3  3983 words 558 signs | best -0.494 (next runs -0.875 -0.886 -0.887 -0.901) | unseen pages -1.561, word order +0.123 | dictionary words per 1000 letters 0.9 (x2.00 shuffled)
+                                   decoded: sseonvmmenonlaceenestoaulantoreoetaulilinsornotaagneomtiabrloloneedilretunanoretiiperiiauioodissonaunnatunnmoataioolelenalneesetua
+word-order nonsense A_K8_36, as German $H=3  3983 words 558 signs | best -0.667 (next runs -1.075 -1.082 -1.084 -1.089) | unseen pages -1.770, word order +0.045 | dictionary words per 1000 letters 2.3 (x2.00 shuffled)
+                                   decoded: seigerahreteseirutdesdehernttetinsdzeieunhegrombulteneimgrengeideherdebetiierinderzildhntmenhstemdumaedumentaehhnterkeilmdrbrederw
+word-order nonsense A_K8_20, as Latin $H=2  4289 words 615 signs | best -0.643 (next runs -1.035 -1.039 -1.059 -1.068) | unseen pages -1.570, word order +0.105 | dictionary words per 1000 letters 0.5 (x1.00 shuffled)
+                                   decoded: ncerpqttuspuntuartubaspuonuinreolriscnaeaearibihobenesrissororuumrionnioriuacuamasetsicrastassevuterurioetcsismifnineriainnessuode
+word-order nonsense A_K8_20, as Italian $H=2  4289 words 615 signs | best -0.586 (next runs -0.952 -0.987 -0.991 -1.009) | unseen pages -1.517, word order +0.055 | dictionary words per 1000 letters 1.0 (x3.50 shuffled)
+                                   decoded: foaaiocioentilrnlmtitigitutitaitecugmipstiilcirmiterutitiermiaocmimesesmietemomipenelanstooseainiirinisioreilsoadeisoonohroroleaqu
+word-order nonsense A_K8_20, as German $H=2  4289 words 615 signs | best -0.739 (next runs -1.136 -1.145 -1.148 -1.177) | unseen pages -1.839, word order +0.038 | dictionary words per 1000 letters 4.5 (x7.00 shuffled)
+                                   decoded: wieienubsbinesrinurtnibiedlnrdeneinelurmeunbggnnrmineliwnwlrmeibazarbenurmennirmunmormentikurbesmtwerssenstialieorsitehihnnhineeer
+word-order nonsense A_K8_20, as Latin $H=3  3986 words 593 signs | best -0.603 (next runs -1.037 -1.039 -1.052 -1.059) | unseen pages -1.772, word order +0.089 | dictionary words per 1000 letters 1.1 (x3.50 shuffled)
+                                   decoded: dimandirtriieciriiiiduresdnosteitunesusilisitatntinitasoeiltatexeoterieoicsonosedaeqisalictatpriododicideodioadraucidumiamanosodan
+word-order nonsense A_K8_20, as Italian $H=3  3986 words 593 signs | best -0.578 (next runs -0.964 -0.965 -0.967 -0.988) | unseen pages -1.768, word order +0.030 | dictionary words per 1000 letters 0.9 (x2.00 shuffled)
+                                   decoded: cssemmolediiilsaintocoesinlaleeinteaunonaiotaleletaropeansiitideamilonmoioconasiioraseioisimagcesattrtsuatosttpaltnesuitonperecont
+word-order nonsense A_K8_20, as German $H=3  3986 words 593 signs | best -0.604 (next runs -1.079 -1.135 -1.135 -1.144) | unseen pages -1.878, word order +0.087 | dictionary words per 1000 letters 4.3 (x6.25 shuffled)
+                                   decoded: eagssichsfseittaeindieweaudiomsrauiauruudisueevisiunrtadevengebinichbifwneaheuzirtdifielnsandudidinadraudiridaanodemttntudeiudnudr
+VOYNICH B, as Latin $H=2            4524 words 453 signs | best -0.536 (next runs -0.875 -0.877 -0.886 -0.898) | unseen pages -1.499, word order +0.107 | dictionary words per 1000 letters 0.9 (x3.50 shuffled)
+                                   decoded: inegamcqtereroetpieroseiesseentntscseunodcoraralsciseiiracutiueoelissitesatorcstanimipitstiuicumeneatricresciicoprtutpoicttauiiami
+VOYNICH B, as Italian $H=2          4524 words 453 signs | best -0.442 (next runs -0.759 -0.775 -0.780 -0.786) | unseen pages -1.322, word order +0.157 | dictionary words per 1000 letters 1.7 (x6.00 shuffled)
+                                   decoded: gneiatrbovaviiediaealadieamoononantttinolaricaeicmirgnoidaturiepraracittrireoltadtmpantoalialteorititetoosenrereraetaiespalaliriil
+VOYNICH B, as German $H=2           4524 words 453 signs | best -0.592 (next runs -0.891 -0.907 -0.926 -0.933) | unseen pages -1.566, word order +0.079 | dictionary words per 1000 letters 4.8 (x4.12 shuffled)
+                                   decoded: esacimicutzezearbeessresimisnsudzsusmlevesiaunihnenneenizjaeptewaebdnisktumgaidusaltiusamnaummdrindevaskicheaerfarpinentichinahnei
+VOYNICH B, as Latin $H=3            4416 words 529 signs | best -0.713 (next runs -1.036 -1.053 -1.060 -1.062) | unseen pages -1.705, word order +0.092 | dictionary words per 1000 letters 1.5 (x11.00 shuffled)
+                                   decoded: leminibrimilpelamiusisirmmegataaoectitesecelrecarsceiioplduetosciilitoteaecatacaupeatteiediteirentaomuscumessanuteiiilvatilatremer
+VOYNICH B, as Italian $H=3          4416 words 529 signs | best -0.725 (next runs -0.998 -1.009 -1.009 -1.022) | unseen pages -1.719, word order +0.067 | dictionary words per 1000 letters 1.4 (x2.50 shuffled)
+                                   decoded: oenoerpodevfiasquluroileequrarogilelieelipiunoesiioaiposellililtoliliriberacaivegpliiicellepellaripautiansamtlieeludetaretariociqe
+VOYNICH B, as German $H=3           4416 words 529 signs | best -0.826 (next runs -1.156 -1.174 -1.182 -1.206) | unseen pages -1.917, word order +0.100 | dictionary words per 1000 letters 2.2 (x3.00 shuffled)
+                                   decoded: seannedanszuknienuuegoeusietrenrnninihionunhomeineusrumasdiranentuirihnenersustfeihihehenstningttuletiusaneisgiieunniasowstelnbten
+
+== solve groups=I restarts=20 steps=40000 only=<job>: the four section ciphers that had not broken, then Voynich B's same sections
+Latin ambiguous $I=S                4999 words 278 signs | best +1.317 (next runs +0.656 +0.624 +0.566 +0.562, 11 of 20 near it before polishing) | unseen pages +1.269, word order +3.151 | dictionary words per 1000 letters 46.5 (x373.00 shuffled) | signs right  99%, true key +1.317
+                                   decoded: tqueomnemspemsalutisinvirtuteponerentquodiussisuntfaciuntacsubitoomnibusportiseruptionefactanequecognoscendiquiabieretnequesuicoll
+Latin ambiguous $I=B                3314 words 274 signs | best +1.342 (next runs +0.178 -0.032 -0.043 -0.241, 4 of 20 near it before polishing) | unseen pages +1.313, word order +3.163 | dictionary words per 1000 letters 48.2 (x225.00 shuffled) | signs right  97%, true key +1.346
+                                   decoded: timappellatisreliquoscohortatusmilitessignainferreetmanipuloslaxareiussitquofaciliusgladiisutipossentcuiusadventuspeinlatamilitibu
+Latin ambiguous $I=H                1708 words 277 signs | best +1.356 (next runs -0.140 -0.217 -0.285 -0.292, 0 of 20 near it before polishing) | unseen pages +1.071, word order +3.044 | dictionary words per 1000 letters 56.8 (x159.00 shuffled) | signs right  96%, true key +1.358
+                                   decoded: erisoboribusincisaatqueinflexiscrebrisqueinlatitudinemramisenatisetrubissentibusqueinteriectiseffecerantutinstarmurihaesaepesmunim
+German ambiguous $I=H               1707 words 282 signs | best +1.478 (next runs -0.243 -0.307 -0.380 -0.384, 0 of 20 near it before polishing) | unseen pages +1.139, word order +3.337 | dictionary words per 1000 letters 53.5 (x37.50 shuffled) | signs right  98%, true key +1.480
+                                   decoded: ssendkindbegreifenichtwaseranmirfindtabwaldundhohlefaustalleinerhabnergeistdugastmirgabstmiralleswarumichbatduhastmirnichtumsonstd
+VOYNICH B, as Latin $I=S            4411 words 528 signs | best -0.680 (next runs -0.908 -0.910 -0.914 -0.918) | unseen pages -1.690, word order +0.128 | dictionary words per 1000 letters 1.0 (x4.00 shuffled)
+                                   decoded: eletsustostentitudinecissmsaheribetntiiisbrassidemsiciacroistelaesitesstitineccoetitationiteditemodelonsmudunctebestemfrasemateagn
+VOYNICH B, as Latin $I=B            3038 words 391 signs | best -0.317 (next runs -0.503 -0.533 -0.538 -0.540) | unseen pages -1.468, word order +0.121 | dictionary words per 1000 letters 1.0 (x2.50 shuffled)
+                                   decoded: psperpendlocmaderiteiseodebuismacemlemfrosdubminoematerumiiiaenesuonesbetenseniseteriibiessiiisresinteiteisprsesaocinortisiisassis
+VOYNICH B, as Latin $I=H            1398 words 355 signs | best +0.134 (next runs -0.254 -0.265 -0.274 -0.281) | unseen pages -1.847, word order +0.013 | dictionary words per 1000 letters 0.9 (x1.50 shuffled)
+                                   decoded: ebrlsetutuneseseorttitearertasegrereruteamniaiaonseatipsiiireudtlciasereibtertintometudrogbunuitaleraiarasoitmanisesprccsaulcisort
+VOYNICH B, as German $I=H           1398 words 355 signs | best +0.092 (next runs -0.270 -0.275 -0.278 -0.288) | unseen pages -1.852, word order +0.168 | dictionary words per 1000 letters 1.4 (x4.00 shuffled)
+                                   decoded: dmimdrgrilllebsteiessremewseinrednritheheiumedmensglaffulbfekonndreiuerenarmlrebtewmgeanenmnnnnichlmheontegergichornnktnnuieninnnl
+
+== solve groups=I restarts=20 steps=40000 only=<job>: the meaningless herbal texts, as Latin and as German
+nonsense, as Latin $I=H             1585 words 348 signs | best -0.094 (next runs -0.389 -0.404 -0.416 -0.417) | unseen pages -1.758, word order +0.001 | dictionary words per 1000 letters 0.4 (x1.00 shuffled)
+                                   decoded: umexcdeateooteretsimcumtoseearuiteromoklturigtdutursuspiditarirbarialtatoseqialtappevmaltumuklaistaseriitdudtctuleotkletrescunuxob
+word-order nonsense A_K8_36, as Latin $I=H  1432 words 394 signs | best +0.037 (next runs -0.362 -0.372 -0.374 -0.378) | unseen pages -2.012, word order +0.099 | dictionary words per 1000 letters 2.0 (x5.00 shuffled)
+                                   decoded: iusibrasutacutimicrsesitteraaaseisiaaupauaemgeoureeaampeoucetaesemnmiuapasronhisnuarsimesupetitsceruaannostoterhosmeinttutatairses
+word-order nonsense A_K8_20, as Latin $I=H  1404 words 370 signs | best +0.110 (next runs -0.192 -0.206 -0.212 -0.214) | unseen pages -2.107, word order +0.020 | dictionary words per 1000 letters 0.5 (x2.00 shuffled)
+                                   decoded: svgeacturosscoisotsastosprtdinnosprecosplieretspususpoiuetestautiireurimiortabsarcittbigentaapecaescemriturtuecitalusebetiademitus
+nonsense, as German $I=H            1585 words 348 signs | best -0.200 (next runs -0.460 -0.468 -0.476 -0.484) | unseen pages -1.820, word order +0.079 | dictionary words per 1000 letters 5.8 (x4.67 shuffled)
+                                   decoded: dhtninstersemfgdieserdieheuwesesiehnwoiehwyarabezegerecisndnienniesenneieuwebnexensdestjaeneyaenhieennrezedoeerndobeyasahreidbunte
+word-order nonsense A_K8_36, as German $I=H  1432 words 394 signs | best +0.015 (next runs -0.443 -0.448 -0.462 -0.465) | unseen pages -2.315, word order -0.042 | dictionary words per 1000 letters 6.4 (x14.00 shuffled)
+                                   decoded: esfaintbisgpnirahansthiidiinelnidznszduebefehendenbefihedlimsutenbernltabstrelnbeialipnbdrliersnbamflierabfanenabnugnamerfebtderfa
+word-order nonsense A_K8_20, as German $I=H  1404 words 370 signs | best +0.125 (next runs -0.234 -0.257 -0.257 -0.262) | unseen pages -2.092, word order +0.048 | dictionary words per 1000 letters 3.2 (x7.00 shuffled)
+                                   decoded: tiaeregrmeistotlnclhimnfhgflrdanfqasnfstsiegnfchanftlcheieigegnuhigsitminnennheeigtshsettoichinsetzheitteteigereaeieruereitrudeure
+
+== solve one restarts=8 steps=20000 only=ambiguous share=0.2, then share=0.6 (test ciphers with 20% and 60% one-letter words)
+Latin ambiguous, 20% one-letter     5000 words 274 signs | best +1.413 (next runs -0.500 -0.537 -0.593 -0.616, 0 of 8 near it before polishing) | unseen pages +1.272, word order +3.165 | dictionary words per 1000 letters 51.4 (x457.00 shuffled) | signs right 100%, true key +1.416
+                                   decoded: einflexisrebrisqueinlatitudinemramisenatisetrubissentibusqueinteriectiseffecerantutinstarmurihaesaeptismulerumpraeberentquononmodo
+Italian ambiguous, 20% one-letter   5000 words 274 signs | best +1.126 (next runs -0.200 -0.258 -0.352 -0.470, 0 of 8 near it before polishing) | unseen pages +1.041, word order +2.835 | dictionary words per 1000 letters 50.4 (x150.00 shuffled) | signs right 100%, true key +1.125
+                                   decoded: heperparlardistintofesibeatricequalfedaniellonabuccodonosorlevandodirachelaveafattoingiustamentefelloedisseioveggiobencometitiraun
+German ambiguous, 20% one-letter    4996 words 278 signs | best +1.400 (next runs -0.566 -0.590 -0.698 -0.844, 0 of 8 near it before polishing) | unseen pages +1.296, word order +3.399 | dictionary words per 1000 letters 61.5 (x137.50 shuffled) | signs right 100%, true key +1.399
+                                   decoded: iegreifenichtwaseranmirfindtabwaldundhohlefaustalleinerabnergeistdugabstmirgabtmiralleswarumichbatduhastmirnichtumsonstdeinangesic
+Latin ambiguous, 60% one-letter     5000 words 273 signs | best +1.030 (next runs -0.441 -0.550 -0.632 -0.651, 0 of 8 near it before polishing) | unseen pages +0.909, word order +2.584 | dictionary words per 1000 letters 50.0 (x87.50 shuffled) | signs right 100%, true key +1.030
+                                   decoded: entimpedirenttenerisarboribusincisisatqueinflexisrebrisqueinlatitudinemramisenatisetrubissentibusqueinteriectiseffecerantutinstarm
+Italian ambiguous, 60% one-letter   5000 words 273 signs | best +0.846 (next runs -0.283 -0.291 -0.413 -0.474, 0 of 8 near it before polishing) | unseen pages +0.781, word order +2.407 | dictionary words per 1000 letters 50.5 (x357.00 shuffled) | signs right  99%, true key +0.846
+                                   decoded: meranelvisoeldimandarconellopiucaldoassaicheperparlardistintofesibeatricequalfedaniellonabuccodonoselevandodirachelaveafattoingius
+German ambiguous, 60% one-letter    4998 words 277 signs | best +1.026 (next runs -0.706 -0.746 -0.784 -0.897, 0 of 8 near it before polishing) | unseen pages +1.017, word order +2.832 | dictionary words per 1000 letters 60.9 (x429.00 shuffled) | signs right  99%, true key +1.024
+                                   decoded: iensachenbindocheinarmunwissendkindbegreifenichtwaseranmirfindtabwaldundhohlefaustalleinerhabnergeistdugabstmirgabstmiralleswarumb
+
+== solve one restarts=8 steps=20000 "only=VOYNICH B" one=0.2, then one=0.6 (the model assumes 20% and 60% one-letter words)
+VOYNICH B, as Latin                 4490 words 470 signs | best -0.821 (next runs -1.111 -1.112 -1.131 -1.141) | unseen pages -1.800, word order +0.081 | dictionary words per 1000 letters 0.6 (x2.50 shuffled)
+                                   decoded: mrseuntonsededisitesnexistiergrurrxdineariqusuaaituesittsuxrodeorereleroeaoaniditqurutitatenpoluanigcusaclaaotopeieiiasisosanenate
+VOYNICH B, as Italian               4490 words 470 signs | best -0.680 (next runs -1.018 -1.037 -1.047 -1.069) | unseen pages -1.520, word order +0.207 | dictionary words per 1000 letters 2.6 (x6.67 shuffled)
+                                   decoded: ccrgabcohipopilioonopeceromeocdcnsulipecegorraeergiasiaosausunnifromosiutuinefagensamalacrermebugualemoietucinaaerepeliopacomuehib
+VOYNICH B, as German                4490 words 470 signs | best -0.828 (next runs -1.132 -1.210 -1.216 -1.227) | unseen pages -1.717, word order +0.148 | dictionary words per 1000 letters 6.3 (x7.67 shuffled)
+                                   decoded: chrwemnapsmemadaseielzunungahshehhkmaluhhelkanelartdenrusnekendirnenelehumnbdengruunsiehhesiewenhierlumsoeedliklnbndiueigllidreteo
+VOYNICH B, as Latin                 4490 words 470 signs | best -0.496 (next runs -0.774 -0.780 -0.801 -0.817) | unseen pages -1.591, word order +0.089 | dictionary words per 1000 letters 1.3 (x9.00 shuffled)
+                                   decoded: ianvicmmatevevitiosupesueuaiaiadgniueadeommeiocduuesuicsiganmissidinsmiperauopaotiriadnamcaecsmsuenerosmmmmaentosntiiuamnneeiougim
+VOYNICH B, as Italian               4490 words 470 signs | best -0.420 (next runs -0.675 -0.726 -0.736 -0.737) | unseen pages -1.370, word order +0.161 | dictionary words per 1000 letters 2.4 (x4.00 shuffled)
+                                   decoded: ssrvonnttalelitiemiegamieasssedcsisasemepimoaiuggieraoorocoretiesediunpaedefiggoedoammoedaatbanevaotanepanpnteieaualattosonuueoiso
+VOYNICH B, as German                4490 words 470 signs | best -0.531 (next runs -0.858 -0.868 -0.868 -0.905) | unseen pages -1.751, word order +0.071 | dictionary words per 1000 letters 2.5 (x2.12 shuffled)
+                                   decoded: mmotupgkcigegunuenueinnsamamridtuseamstehnusadneaneeunudaregeerneiwersdersghndumkunmrrinerrapfitidstelsrsgeehanlsnndgiseegeessfwai

@@ -30,7 +30,7 @@ To count as solved, a reading also needs all of these:
 
 ## Where we are
 
-57 rounds of tests so far (December 2026).
+58 rounds of tests so far (December 2026).
 
 - **It isn't random.** The words follow strict rules, and how a word looks depends on where it sits in the line.
 - **It isn't Latin, Italian or German with the letters swapped.** The text is far too predictable for that.
@@ -42,7 +42,7 @@ So we don't know yet whether there's a message in it. When we say something is r
 ## Still open
 
 - **A new cipher table on every page.** There's too little text per table for our tests.
-- **Decoy words.** If a fifth or more of the words are fakes, our codebreaker can't even crack our own test cipher.
+- **Decoy words.** If half or more of the words are fakes, our codebreaker can't reliably crack even our own test cipher. Up to 40% fakes is ruled out.
 - **Big codebooks,** beyond the 1,000 most common words.
 - **Other languages and dialects,** including medieval Italian and German.
 - **Nonsense on purpose.** Nobody can prove that from the text alone, but a better nonsense machine would still tell us something.

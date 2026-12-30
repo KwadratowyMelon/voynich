@@ -11,7 +11,7 @@
 //! or eight signs a letter in each place, used unequally: about 170 and 320 signs, where Voynichese has 280 to 340.
 //! Usage: nullmarg <data_dir> truth
 //!        nullmarg <data_dir> solve [k/n] [restarts=20] [steps=40000] [words=5000] [t0=50] [only=<text in the job name>]
-use solver::{dec::*, letters::K, setup::*, *};
+use solver::{dec::*, letters::K, marg::*, setup::*, *};
 use std::collections::HashMap;
 
 const D: usize = 5; // a kept word looks back at most this far for the kept word before it
@@ -19,15 +19,6 @@ const EPS: f64 = 0.3;
 const NONE: u16 = u16::MAX;
 /// a cipher text ready to score: signs of each word (front or NONE, back), the word's own frequency, counts per sign
 struct Text { w: Vec<[u16; 2]>, inv: Vec<f64>, cnt: Vec<f64>, class: Vec<u8> }
-/// P(new | x, b, c) with the oldest letter x last in memory: p[new + K c + K^2 b][x]; q is the same without x
-struct Model { p: Vec<[f32; K]>, q: Vec<f32> }
-#[inline] fn at(b: usize, c: usize, new: usize) -> usize { (b * K + c) * K + new }
-impl Model {
-    fn new(lm: &Lm) -> Model {
-        let n = K * K * K; let p: Vec<[f32; K]> = (0..n).map(|i| std::array::from_fn(|x| lm.l[x * n + i].exp2() as f32)).collect();
-        let q = p.iter().map(|r| r.iter().zip(&lm.p1).map(|(a, b)| a * *b as f32).sum()).collect(); Model { p, q }
-    }
-}
 /// the prefix + suffix cut; words of the many-sign test cipher say themselves where to cut ("12.7")
 fn units(w: &str, suf: &[&str]) -> Vec<String> { w.split_once('.').map_or_else(|| ps_units(w, suf), |(a, b)| vec![format!("{a}-"), format!("-{b}")]) }
 /// signs numbered from the training words; words with a sign seen once are left out
@@ -41,13 +32,8 @@ fn text(words: &[String], vi: &HashMap<String, usize>, freq: &HashMap<&String, u
     }
     t
 }
-/// share of its letter's signs that each sign takes, front, back and single signs apart
-fn emission(t: &Text, key: &[u8]) -> Vec<f64> {
-    let mut s = vec![0.0; 3 * K]; for (i, &k) in key.iter().enumerate() { s[t.class[i] as usize * K + k as usize] += t.cnt[i]; }
-    key.iter().enumerate().map(|(i, &k)| t.cnt[i] / s[t.class[i] as usize * K + k as usize].max(1.0)).collect()
-}
 /// log2 P(text | key) - log2 P(text | all nulls); a kept word looks back at most `dm` words for the kept word before it
-fn score_d(t: &Text, m: &Model, key: &[u8], em: &[f64], eps: f64, dm: usize) -> f64 {
+fn score_d(t: &Text, m: &Lm4, key: &[u8], em: &[f64], eps: f64, dm: usize) -> f64 {
     let n = t.w.len() + 2; let e = (b'e' - b'a') as usize;
     let mut a = vec![[e, e]; 2]; a.extend(t.w.iter().map(|w| [if w[0] == NONE { K } else { key[w[0] as usize] as usize }, key[w[1] as usize] as usize]));
     let mut f = vec![[0f64; D + 1]; n]; f[1][1] = 1.0; let (mut scale, mut pe) = (0.0, [1.0; D + 1]);
@@ -69,41 +55,11 @@ fn score_d(t: &Text, m: &Model, key: &[u8], em: &[f64], eps: f64, dm: usize) -> 
     }
     scale + (0..dm).map(|q| f[n - 1 - q].iter().sum::<f64>() * eps.powi(q as i32)).sum::<f64>().log2()
 }
-fn score(t: &Text, m: &Model, key: &[u8], em: &[f64], eps: f64) -> f64 { score_d(t, m, key, em, eps, D) }
-fn total(t: &Text, m: &Model, key: &[u8]) -> f64 { score(t, m, key, &emission(t, key), EPS) }
+fn score(t: &Text, m: &Lm4, key: &[u8], em: &[f64], eps: f64) -> f64 { score_d(t, m, key, em, eps, D) }
+fn emission_t(t: &Text, key: &[u8]) -> Vec<f64> { emission(&t.cnt, &t.class, key) }
+fn total(t: &Text, m: &Lm4, key: &[u8]) -> f64 { score(t, m, key, &emission_t(t, key), EPS) }
 /// the search looks back less far, which is quicker
-fn quick(t: &Text, m: &Model, key: &[u8]) -> f64 { score_d(t, m, key, &emission(t, key), EPS, 3) }
-/// first key: signs of each class dealt to letters by frequency, several signs to a common letter
-fn start(t: &Text, p1: &[f64], rng: &mut Rng) -> Vec<u8> {
-    let mut key = vec![0u8; t.cnt.len()];
-    for cl in 0..3 {
-        let mut s: Vec<usize> = (0..key.len()).filter(|&i| t.class[i] == cl).collect(); s.sort_by(|&a, &b| t.cnt[b].total_cmp(&t.cnt[a]));
-        let n: f64 = s.iter().map(|&i| t.cnt[i]).sum(); let mut room: Vec<f64> = p1.iter().map(|p| p * n * (0.7 + 0.6 * rng.unit())).collect();
-        for i in s { let l = (0..K).max_by(|&a, &b| room[a].total_cmp(&room[b])).unwrap(); key[i] = l as u8; room[l] -= t.cnt[i]; }
-    }
-    key
-}
-fn solve(t: &Text, m: &Model, p1: &[f64], mut key: Vec<u8>, steps: usize, t0: f64, rng: &mut Rng) -> (f64, Vec<u8>) {
-    let nu = key.len(); let mut s = quick(t, m, &key); let mut best = (s, key.clone());
-    for step in 0..steps {
-        let temp = t0 * (1.0f64 / t0).powf(step as f64 / steps as f64);
-        let (i, old) = (rng.below(nu), key.clone());
-        if rng.unit() < 0.5 { key[i] = rng.pick(p1) as u8; } else { let j = rng.below(nu); if t.class[j] != t.class[i] { continue; } key.swap(i, j); }
-        if key == old { continue; }
-        let n = quick(t, m, &key);
-        if n >= s || rng.unit() < ((n - s) / temp).exp() { s = n; if s > best.0 { best = (s, key.clone()); } } else { key = old; }
-    }
-    best
-}
-fn polish(t: &Text, m: &Model, mut best: (f64, Vec<u8>)) -> (f64, Vec<u8>) {
-    let nu = best.1.len();
-    loop {
-        let before = best.0;
-        for i in 0..nu { for l in 0..K as u8 { let mut k = best.1.clone(); if k[i] == l { continue; } k[i] = l; let n = total(t, m, &k); if n > best.0 + 1e-6 { best = (n, k); } } }
-        for i in 0..nu { for j in 0..i { if t.class[i] == t.class[j] && best.1[i] != best.1[j] { let mut k = best.1.clone(); k.swap(i, j); let n = total(t, m, &k); if n > best.0 + 1e-6 { best = (n, k); } } } }
-        if best.0 < before + 1.0 { return best; }
-    }
-}
+fn quick(t: &Text, m: &Lm4, key: &[u8]) -> f64 { score_d(t, m, key, &emission_t(t, key), EPS, 3) }
 struct Job { name: String, pages: Pages, lm: &'static str, truth: Option<HashMap<String, usize>> }
 fn jobs(dt: &Data, shares: &[f64]) -> Vec<Job> {
     let mut v = Vec::new();
@@ -139,10 +95,10 @@ fn main() {
     if a[2] == "truth" {
         println!("bits per word above 'all nulls', first {words} training words: the true key, the true key with half its signs shuffled, frequency-matched keys (best of 20)");
         for j in jobs(&dt, &[0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6]) {
-            let (t, _, vi) = split(&j, words); let lm = &dt.lms[j.lm]; let m = Model::new(lm); let mut rng = Rng(57);
+            let (t, _, vi) = split(&j, words); let lm = &dt.lms[j.lm]; let m = Lm4::new(lm); let mut rng = Rng(57);
             let mut k = vec![4u8; vi.len()]; for (u, &i) in &vi { k[i] = *j.truth.as_ref().unwrap().get(u).unwrap_or(&4) as u8; }
             let mut h = k.clone(); for cl in 0..2 { let s: Vec<usize> = (0..k.len()).filter(|&i| t.class[i] == cl && rng.unit() < 0.5).collect(); let mut l: Vec<u8> = s.iter().map(|&i| k[i]).collect(); rng.shuffle(&mut l); for (i, l) in s.iter().zip(l) { h[*i] = l; } }
-            let r = (0..20).map(|_| total(&t, &m, &start(&t, &lm.p1, &mut rng))).fold(f64::MIN, f64::max); let n = t.w.len() as f64;
+            let r = (0..20).map(|_| total(&t, &m, &start(&t.cnt, &t.class, &lm.p1, &mut rng))).fold(f64::MIN, f64::max); let n = t.w.len() as f64;
             println!("{:34} {:+.3}  {:+.3}  {:+.3}", j.name, total(&t, &m, &k) / n, total(&t, &m, &h) / n, r / n);
         }
         return;
@@ -157,12 +113,12 @@ fn main() {
     }
     for (q, j) in js.iter().filter(|j| only.map_or(true, |o| j.name.contains(o))).enumerate() {
         if q % nparts != part { continue; }
-        let (t, te, vi) = split(j, words); let lm = &dt.lms[j.lm]; let m = Model::new(lm); let n = t.w.len() as f64;
+        let (t, te, vi) = split(j, words); let lm = &dt.lms[j.lm]; let m = Lm4::new(lm); let n = t.w.len() as f64;
         let tk = j.truth.as_ref().map(|tm| { let mut k = vec![4u8; vi.len()]; for (u, &i) in &vi { k[i] = *tm.get(u).unwrap_or(&4) as u8; } k });
-        let mut runs: Vec<(f64, Vec<u8>)> = (0..restarts).map(|r| { let mut rng = Rng(570 + r as u64); let k = start(&t, &lm.p1, &mut rng); solve(&t, &m, &lm.p1, k, steps, arg("t0=", 50) as f64, &mut rng) }).collect();
+        let mut runs: Vec<(f64, Vec<u8>)> = (0..restarts).map(|r| { let mut rng = Rng(570 + r as u64); let k = start(&t.cnt, &t.class, &lm.p1, &mut rng); anneal(&t.class, &lm.p1, k, steps, arg("t0=", 50) as f64, &mut rng, &|k| quick(&t, &m, k)) }).collect();
         runs.sort_by(|a, b| b.0.total_cmp(&a.0)); let share = |key: &[u8]| tk.as_ref().map(|k| (0..k.len()).filter(|&i| k[i] == key[i]).map(|i| t.cnt[i]).sum::<f64>() / t.cnt.iter().sum::<f64>());
         let hit = if tk.is_some() { format!(", {} of {restarts} found it", runs.iter().filter(|r| share(&r.1).unwrap() > 0.6).count()) } else { String::new() };
-        runs[0] = polish(&t, &m, runs[0].clone()); let key = &runs[0].1; let em = emission(&t, key);
+        runs[0] = polish(&t.class, &vec![true; t.cnt.len()], runs[0].clone(), &|k| total(&t, &m, k)); let key = &runs[0].1; let em = emission_t(&t, key);
         // word order on unseen pages: score in order against the mean of 10 shuffles
         let real = score(&te, &m, key, &em, EPS); let mut rng = Rng(5777); let nt = te.w.len();
         let sh: f64 = (0..10).map(|_| { let mut o: Vec<usize> = (0..nt).collect(); rng.shuffle(&mut o); score(&Text { w: o.iter().map(|&i| te.w[i]).collect(), inv: o.iter().map(|&i| te.inv[i]).collect(), cnt: vec![], class: vec![] }, &m, key, &em, EPS) }).sum::<f64>() / 10.0;

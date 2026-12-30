@@ -11,6 +11,7 @@ pub mod setup;
 pub mod edges;
 pub mod cb;
 pub mod crib;
+pub mod marg;
 pub struct Rng(pub u64);
 impl Rng {
     pub fn next(&mut self) -> u64 { // splitmix64
